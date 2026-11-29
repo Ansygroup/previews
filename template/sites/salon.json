@@ -1,0 +1,409 @@
+{
+ "slug": "salon",
+ "name": "Sample Hair Atelier",
+ "short": "Sample Atelier",
+ "kind": "Hair salon & barber",
+ "title": "Sample Hair Atelier: cuts, colour and barbering in Anytown",
+ "desc": "Sample design: cuts, colour, barbering and treatments with sample prices, booking requests and gift cards.",
+ "fonts": [
+  [
+   "Bodoni Moda",
+   "bodoni-500",
+   500
+  ],
+  [
+   "Bodoni Moda",
+   "bodoni-400",
+   400
+  ],
+  [
+   "Manrope",
+   "manrope-400",
+   400
+  ],
+  [
+   "Manrope",
+   "manrope-600",
+   600
+  ]
+ ],
+ "display": "'Bodoni Moda', 'Didot', Georgia, serif",
+ "dw": 500,
+ "dls": "-0.02em",
+ "text": "'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+ "colors": {
+  "bg": "#f3f1ec",
+  "surface": "#ffffff",
+  "ink": "#191c1b",
+  "muted": "#545b58",
+  "brand": "#065f46",
+  "brand_hover": "#044a37",
+  "brand_text": "#065f46",
+  "on_brand": "#ffffff",
+  "soft": "#dcebe4",
+  "soft_bg": "#e9e6df",
+  "line": "#dcd8cf",
+  "line_strong": "#b3ada0",
+  "field_line": "#8a857a",
+  "focus": "#065f46",
+  "shadow": "rgba(6,95,70,.4)",
+  "dark": "#1a1e1d",
+  "on_dark": "#f1efe9",
+  "on_dark_muted": "#b3bbb7",
+  "on_dark_accent": "#8fd6b8",
+  "dark_field": "#252a28",
+  "accent": "#065f46",
+  "on_accent": "#ffffff",
+  "chat_bg": "#1a1e1d",
+  "chat_ink": "#f1efe9",
+  "head_bg": "rgba(26,30,29,.94)",
+  "head_ink": "#f1efe9",
+  "head_muted": "#b3bbb7",
+  "foot_bg": "#111413",
+  "foot_ink": "#f1efe9",
+  "foot_muted": "#b3bbb7",
+  "foot_line": "rgba(241,239,233,.16)"
+ },
+ "radius": "0px",
+ "radius_btn": "0px",
+ "mark": "<svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" fill=\"#065f46\"/><path d=\"M11 6v20M16 6v20M21 6v20\" stroke=\"#f1efe9\" stroke-width=\"1.4\"/><path d=\"M6 16h20\" stroke=\"#8fd6b8\" stroke-width=\"1.4\"/></svg>",
+ "nav": [
+  [
+   "Services",
+   "#services"
+  ],
+  [
+   "Prices",
+   "#prices"
+  ],
+  [
+   "Gift cards",
+   "#gift"
+  ],
+  [
+   "Book",
+   "#book"
+  ]
+ ],
+ "cta": [
+  "Book a chair",
+  "#book"
+ ],
+ "eyebrow": "Hair salon and barber",
+ "h1": "Precise cuts, honest colour, unhurried time",
+ "lede": "Cuts, colour, barbering and treatments in a calm studio. Every appointment starts with a proper conversation about what you want.",
+ "hero_btns": [
+  [
+   "Book a chair",
+   "#book",
+   "calendar",
+   "primary"
+  ],
+  [
+   "Call (555) 555-0104",
+   "tel:+15555550104",
+   "phone",
+   "ghost"
+  ]
+ ],
+ "hero_note": [
+  "Consultation with every visit",
+  "Walk-in barber slots when free",
+  "Gift cards available"
+ ],
+ "hero_dark": true,
+ "services_title": "Services",
+ "services_lede": "Four disciplines under one roof. Sample prices below are for this design only.",
+ "services": [
+  [
+   "scissors",
+   "Cuts",
+   "Restyles, maintenance cuts and fringe trims, finished with a blow-dry.",
+   "From $45"
+  ],
+  [
+   "drop",
+   "Colour",
+   "Single process, highlights and gloss, after a strand test where needed.",
+   "From $80"
+  ],
+  [
+   "comb",
+   "Barber",
+   "Clipper and scissor cuts, skin fades and beard shaping.",
+   "From $32"
+  ],
+  [
+   "sparkle",
+   "Treatments",
+   "Conditioning and scalp treatments to add shine and repair.",
+   "From $30"
+  ]
+ ],
+ "slider": {
+  "id": "prices",
+  "cls": "",
+  "eyebrow": "Price list",
+  "title": "Sample prices, clearly laid out",
+  "lede": "Sample prices for this design. Swipe or use the arrows.",
+  "slides": [
+   [
+    "Cuts",
+    "Cut and finish",
+    [
+     [
+      "Restyle cut and blow-dry",
+      "$65"
+     ],
+     [
+      "Maintenance cut",
+      "$45"
+     ],
+     [
+      "Fringe trim",
+      "$12"
+     ]
+    ]
+   ],
+   [
+    "Colour",
+    "Colour",
+    [
+     [
+      "Single process",
+      "$80"
+     ],
+     [
+      "Partial highlights",
+      "$110"
+     ],
+     [
+      "Gloss and tone",
+      "$45"
+     ]
+    ]
+   ],
+   [
+    "Barber",
+    "Barbering",
+    [
+     [
+      "Classic cut",
+      "$32"
+     ],
+     [
+      "Skin fade",
+      "$38"
+     ],
+     [
+      "Beard shape",
+      "$18"
+     ]
+    ]
+   ],
+   [
+    "Treatments",
+    "Care",
+    [
+     [
+      "Deep conditioning",
+      "$30"
+     ],
+     [
+      "Scalp treatment",
+      "$35"
+     ],
+     [
+      "Blow-dry only",
+      "$35"
+     ]
+    ]
+   ]
+  ],
+  "menu": true
+ },
+ "steps_id": "how",
+ "steps_title": "Your appointment",
+ "steps_lede": "Three steps, never rushed.",
+ "steps_dark": true,
+ "steps": [
+  [
+   "Request a time",
+   "Choose a service and a preferred day. We confirm by phone or message."
+  ],
+  [
+   "Talk it through",
+   "Your stylist asks about your hair, your routine and what you want to change."
+  ],
+  [
+   "Leave with a routine",
+   "You get the cut or colour, plus simple tips to keep it looking right at home."
+  ]
+ ],
+ "hours_title": "Hours and location",
+ "hours": [
+  [
+   "Monday",
+   "Closed"
+  ],
+  [
+   "Tuesday",
+   "10:00 am – 7:00 pm"
+  ],
+  [
+   "Wednesday",
+   "10:00 am – 7:00 pm"
+  ],
+  [
+   "Thursday",
+   "10:00 am – 8:00 pm"
+  ],
+  [
+   "Friday",
+   "10:00 am – 8:00 pm"
+  ],
+  [
+   "Saturday",
+   "9:00 am – 5:00 pm"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "form": {
+  "id": "book",
+  "title": "Request a booking",
+  "lede": "Pick a service and a preferred day. We confirm your time.",
+  "fields": [
+   [
+    "name",
+    "Name",
+    "text",
+    "name"
+   ],
+   [
+    "phone",
+    "Phone",
+    "tel",
+    "tel"
+   ],
+   [
+    "service",
+    "Service",
+    "select",
+    [
+     "Cut and finish",
+     "Colour",
+     "Barber cut",
+     "Beard shape",
+     "Treatment",
+     "Not sure, need advice"
+    ]
+   ],
+   [
+    "day",
+    "Preferred day",
+    "select",
+    [
+     "Any day",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ]
+   ],
+   [
+    "message",
+    "Message",
+    "textarea",
+    ""
+   ]
+  ],
+  "button": "Send booking request",
+  "type": "booking",
+  "email_field": true
+ },
+ "chat": [
+  [
+   "Do you take walk-ins?",
+   "Barber walk-ins are welcome when a chair is free. Colour needs a booking. (Demo answer.)"
+  ],
+  [
+   "How much is a cut?",
+   "Sample prices start at $45 for a cut and $32 for a barber cut. (Sample prices.)"
+  ],
+  [
+   "Do you sell gift cards?",
+   "Yes, gift cards are available in the studio. See the gift card section. (Demo answer.)"
+  ],
+  [
+   "When are you open?",
+   "Tuesday to Saturday. Monday and Sunday closed. (Sample hours.)"
+  ]
+ ],
+ "hero_art": "\n<div class=\"hero-art\" aria-hidden=\"true\">\n  <svg class=\"stripes\" viewBox=\"0 0 440 520\" preserveAspectRatio=\"xMidYMid slice\">\n    <rect width=\"440\" height=\"520\" fill=\"#065f46\"/>\n    <g stroke=\"#f1efe9\" stroke-opacity=\".22\">\n      <path d=\"M40 0v520M80 0v520M120 0v520M160 0v520M200 0v520M240 0v520M280 0v520M320 0v520M360 0v520M400 0v520\"/>\n    </g>\n    <circle cx=\"220\" cy=\"250\" r=\"150\" fill=\"#1a1e1d\"/>\n    <circle cx=\"220\" cy=\"250\" r=\"150\" fill=\"none\" stroke=\"#8fd6b8\" stroke-width=\"1.2\"/>\n    <path d=\"M70 250h300\" stroke=\"#8fd6b8\" stroke-width=\"1.2\"/>\n    <text x=\"220\" y=\"236\" text-anchor=\"middle\" font-family=\"Bodoni Moda, Georgia, serif\" font-size=\"64\" fill=\"#f1efe9\">Cut</text>\n    <text x=\"220\" y=\"300\" text-anchor=\"middle\" font-family=\"Bodoni Moda, Georgia, serif\" font-size=\"40\" font-style=\"normal\" fill=\"#8fd6b8\">&amp; colour</text>\n  </svg>\n  <div class=\"ticket\">\n    <p>Sample prices</p>\n    <ul><li><span>Cut &amp; finish</span><span>from $45</span></li><li><span>Barber cut</span><span>from $32</span></li><li><span>Colour</span><span>from $80</span></li></ul>\n  </div>\n</div>",
+ "extra_css": "\n.site-head .btn-primary{background:#f1efe9;color:#1a1e1d}\n.site-head .btn-primary:hover{background:#fff}\n.menu summary{border-color:rgba(241,239,233,.3)}\n.hero h1{font-size:44px;font-weight:500;max-width:12ch;letter-spacing:-.025em}\n.hero .btn-primary{background:#f1efe9;color:#1a1e1d}\n.hero .btn-primary:hover{background:#fff}\n.hero-art{position:relative;min-height:360px}\n.stripes{width:100%;height:100%;min-height:360px;position:absolute;inset:0}\n.ticket{position:absolute;right:16px;bottom:-24px;background:#f1efe9;color:#1a1e1d;padding:20px 24px;width:min(280px,80%);display:grid;gap:10px;box-shadow:0 24px 48px -24px rgba(0,0,0,.6)}\n.ticket p{font:600 12px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:#065f46}\n.ticket ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}\n.ticket li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #d6d1c6;padding-bottom:8px}\n.ticket li span:last-child{font-weight:600}\n.card{border:0;border-top:1px solid var(--ink);background:transparent;padding:24px 0}\n.card:hover{transform:none;box-shadow:none}\n.card .ico{background:transparent;border:1px solid var(--ink);border-radius:50%;color:var(--ink)}\n.card .price{border-top-style:solid}\n.gift{display:grid;gap:32px;align-items:center}\n.gcard{aspect-ratio:1.6;max-width:420px;width:100%;background:#065f46;color:#f1efe9;padding:28px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}\n.gcard::after{content:\"\";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,rgba(241,239,233,.12) 38px 39px)}\n.gcard b{font:500 30px/1 var(--display);position:relative;z-index:1}\n.gcard span{position:relative;z-index:1;font-size:14px;letter-spacing:.12em;text-transform:uppercase}\n.amounts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}\n.amounts li{border:1px solid var(--ink);padding:10px 16px;font-weight:600}\n.field input,.field select,.field textarea,.chat-qs button{border-radius:0}\n@media (max-width:767px){.hero-art{display:grid;min-height:0}.stripes{position:relative;min-height:0;height:320px}.ticket{position:relative;right:auto;bottom:auto;justify-self:end;margin:-48px 16px 0 0}}\n@media (min-width:768px){.hero h1{font-size:64px}.gift{grid-template-columns:1fr 1fr}.grid.c4{grid-template-columns:repeat(2,1fr);column-gap:40px}}\n@media (min-width:1200px){.hero h1{font-size:80px}.hero-art{min-height:520px}.grid.c4{grid-template-columns:repeat(4,1fr);column-gap:32px}}\n",
+ "extra_html": "<section id=\"gift\" class=\"soft\" aria-labelledby=\"gift-h\"><div class=\"wrap gift\"><div class=\"gcard rv\" aria-hidden=\"true\"><b>Gift card</b><span>Sample Hair Atelier</span></div><div class=\"rv\" style=\"display:grid;gap:20px\"><span class=\"eyebrow\">Gift cards</span><h2 id=\"gift-h\">Give a good haircut</h2><p class=\"lede\">Gift cards can be used for any service and are available in the studio. Ask at the desk or call us to arrange one.</p><ul class=\"amounts\" aria-label=\"Sample gift card amounts\"><li>$25</li><li>$50</li><li>$100</li><li>Any amount</li></ul><p class=\"small muted\">Sample amounts for this design.</p><div class=\"btns\"><a class=\"btn btn-primary\" href=\"tel:+15555550104\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h3.5l1.5 4-2 1.5a11 11 0 0 0 6.5 6.5l1.5-2 4 1.5V19a1.5 1.5 0 0 1-1.6 1.5A16 16 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z\"/></svg><span>Ask about gift cards</span></a></div></div></div></section>",
+ "contact": {
+  "phone": "(555) 555-0104",
+  "tel": "+15555550104",
+  "whatsapp": "15555550104",
+  "address": [
+   "200 Oak Avenue",
+   "Anytown, USA"
+  ],
+  "email": null,
+  "instagram": null
+ },
+ "demo": true,
+ "three": {
+  "shape": "scissors",
+  "colors": [
+   "#065f46",
+   "#8fd6b8",
+   "#e8eceb"
+  ],
+  "offset": [
+   0,
+   0.25
+  ],
+  "scale": 0.85,
+  "css": ".hero-art.is3d{background:radial-gradient(circle at 50% 40%,#0b7a5a,#06402f 70%)}.hero-art.is3d>.stripes{visibility:hidden}"
+ },
+ "work": {
+  "eyebrow": "Looks",
+  "title": "Sample looks from the chair",
+  "lede": "Styles this sample salon offers. Shown as shapes and words, not photos of people.",
+  "items": [
+   [
+    "Soft layered cut",
+    "Movement without the fuss, shaped to how you style at home.",
+    "Cut"
+   ],
+   [
+    "Gloss and tone",
+    "Shine and a fresher shade, between full colour visits.",
+    "Colour"
+   ],
+   [
+    "Event blow-dry",
+    "Smooth or full volume for an evening out.",
+    "Finish"
+   ],
+   [
+    "Classic barber cut",
+    "Clippers and scissors, with a hot towel finish.",
+    "Barber"
+   ]
+  ]
+ },
+ "lead": {
+  "endpoint": null,
+  "turnstile_sitekey": null,
+  "cf_analytics_token": null,
+  "events_endpoint": null,
+  "mode": "demo"
+ }
+}
