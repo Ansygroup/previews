@@ -29,3 +29,7 @@ footer{padding:32px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 @media(min-width:1200px){h1{font-size:60px}h2{font-size:42px}body{font-size:18px}section{padding:96px 0}.hero{padding:96px 0}.hero-grid{grid-template-columns:1.1fr .9fr}}
 @media(max-width:520px){nav{display:none}}
 @media(prefers-reduced-motion:no-preference){.card,.steps li{transition:transform .25s ease-out}.card:hover{transform:translateY(-3px)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.alt-contact{margin:14px 0 0;font-size:16px;color:var(--mut)}.alt-contact a{color:var(--brand);font-weight:700;text-underline-offset:3px}
+#contact .lead a{color:var(--brand);text-underline-offset:3px}
+@media(max-width:400px){header .btn{padding:0 16px;font-size:15px;min-height:44px}.brand{font-size:15px}}
