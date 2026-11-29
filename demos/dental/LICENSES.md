@@ -2,7 +2,11 @@
 
 ## Images
 
-No photos or raster images are used. All visuals (hero art, icons, logo mark) are hand-written inline SVG shapes made for this page.
+No photos or raster images. All visuals (hero art, work thumbnails, icons, logo mark) are hand-written inline SVG made for this page.
+
+## 3D hero
+
+`../_shared/hero3d.js` bundles three.js r170 (MIT, Copyright (c) 2010-2024 three.js authors; full text in `../_shared/three-LICENSE.txt`). It loads only on capable devices, once the hero is visible.
 
 ## Fonts
 
