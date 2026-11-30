@@ -1,0 +1,25 @@
+// Example config for the Stash Camp lead Worker. Copy to wrangler.jsonc, fill in, then deploy yourself.
+// Nothing here is deployed by the template. Secrets go in with `wrangler secret put`, never in this file.
+{
+  "name": "stashcamp-leads-CLIENT",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-11-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "stashcamp-leads-CLIENT", "database_id": "REPLACE_AFTER_wrangler_d1_create" }
+  ],
+  // Owner notification e-mail (Cloudflare Email Routing must be on for the sending domain and
+  // NOTIFY_TO must be a verified destination address).
+  "send_email": [
+    { "name": "EMAIL", "destination_address": "owner@client-domain.example" }
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://client.pages.dev,https://www.client-domain.example",
+    "ALLOWED_SITES": "client-slug",
+    "RATE_LIMIT": "5",
+    "MIN_MS": "2500",
+    "NOTIFY_FROM": "leads@client-domain.example",
+    "NOTIFY_TO": "owner@client-domain.example",
+    "CHATORA_RELAY": "off"
+  }
+  // Secrets: ADMIN_TOKEN (24+ chars), RATE_SALT, optional TURNSTILE_SECRET, optional CHATORA_API_KEY
+}

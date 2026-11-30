@@ -1,0 +1,359 @@
+{
+ "slug": "law",
+ "name": "Sample Law Group",
+ "short": "Sample Law",
+ "kind": "Attorneys at law",
+ "title": "Sample Law Group: clear legal help for families and small businesses",
+ "desc": "Sample design: family law, wills and estates, small business, injury and immigration. Book a free first call.",
+ "fonts": [
+  [
+   "Cormorant Garamond",
+   "cormorant-500",
+   500
+  ],
+  [
+   "Cormorant Garamond",
+   "cormorant-600",
+   600
+  ],
+  [
+   "Source Sans 3",
+   "sourcesans-400",
+   400
+  ],
+  [
+   "Source Sans 3",
+   "sourcesans-600",
+   600
+  ]
+ ],
+ "display": "'Cormorant Garamond', Garamond, Georgia, serif",
+ "dw": 600,
+ "dls": "-0.005em",
+ "text": "'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+ "colors": {
+  "bg": "#f7f5f0",
+  "surface": "#ffffff",
+  "ink": "#13233a",
+  "muted": "#4b5566",
+  "brand": "#1e3a5f",
+  "brand_hover": "#162c49",
+  "brand_text": "#1e3a5f",
+  "on_brand": "#ffffff",
+  "soft": "#ece6d8",
+  "soft_bg": "#efebe2",
+  "line": "#e0dacd",
+  "line_strong": "#b9ae96",
+  "field_line": "#8f8670",
+  "focus": "#1e3a5f",
+  "shadow": "rgba(30,58,95,.45)",
+  "dark": "#14273f",
+  "on_dark": "#f4f0e7",
+  "on_dark_muted": "#bcc6d4",
+  "on_dark_accent": "#d9bf8c",
+  "dark_field": "#1b3352",
+  "accent": "#d9bf8c",
+  "on_accent": "#14273f",
+  "chat_bg": "#1e3a5f",
+  "chat_ink": "#ffffff",
+  "head_bg": "rgba(20,39,63,.94)",
+  "head_ink": "#f4f0e7",
+  "head_muted": "#bcc6d4",
+  "foot_bg": "#0f1e31",
+  "foot_ink": "#f4f0e7",
+  "foot_muted": "#bcc6d4",
+  "foot_line": "rgba(217,191,140,.28)"
+ },
+ "radius": "4px",
+ "radius_btn": "2px",
+ "mark": "<svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\".75\" y=\".75\" width=\"30.5\" height=\"30.5\" fill=\"none\" stroke=\"#d9bf8c\" stroke-width=\"1.5\"/><path d=\"M9 23h14M10.5 21V12.5M16 21V12.5M21.5 21V12.5M8.5 11 16 7l7.5 4\" fill=\"none\" stroke=\"#d9bf8c\" stroke-width=\"1.6\" stroke-linecap=\"square\"/></svg>",
+ "nav": [
+  [
+   "Practice areas",
+   "#services"
+  ],
+  [
+   "How we work",
+   "#how"
+  ],
+  [
+   "Hours",
+   "#hours"
+  ],
+  [
+   "Contact",
+   "#contact"
+  ]
+ ],
+ "cta": [
+  "Free first call",
+  "#contact"
+ ],
+ "eyebrow": "Attorneys for families and small businesses",
+ "h1": "Clear answers when the law gets personal",
+ "lede": "Family matters, wills, small business questions, injuries and immigration. We listen first, then explain your options in plain English.",
+ "hero_btns": [
+  [
+   "Book a free first call",
+   "#contact",
+   "calendar",
+   "accent"
+  ],
+  [
+   "Call (555) 555-0102",
+   "tel:+15555550102",
+   "phone",
+   "ghost"
+  ]
+ ],
+ "hero_note": [
+  "Free first call",
+  "Plain-English advice",
+  "Fees explained in writing"
+ ],
+ "hero_dark": true,
+ "services_title": "Practice areas",
+ "services_lede": "Five practice areas, one calm approach. We understand the situation, explain the options and agree the next step with you.",
+ "services": [
+  [
+   "house",
+   "Family",
+   "Separation, custody and support arrangements, handled with care for everyone involved."
+  ],
+  [
+   "doc",
+   "Wills and estates",
+   "Wills, trusts and powers of attorney, plus help for families settling an estate."
+  ],
+  [
+   "brief",
+   "Small business",
+   "Setting up, contracts, leases and the everyday questions owners face."
+  ],
+  [
+   "pulse",
+   "Injury",
+   "Help after an accident, from the first conversation to dealing with insurers."
+  ],
+  [
+   "globe",
+   "Immigration",
+   "Visas, family applications and status questions, explained step by step."
+  ]
+ ],
+ "slider": {
+  "id": "questions",
+  "cls": "",
+  "eyebrow": "Before you call",
+  "title": "Questions people ask on a first call",
+  "lede": "Short, honest answers. Swipe or use the arrows.",
+  "slides": [
+   [
+    "First call",
+    "Is the first call really free?",
+    "Yes. It is a short conversation to understand your situation and tell you whether we can help."
+   ],
+   [
+    "Preparation",
+    "What should I have ready?",
+    "Any letters, dates and documents you already have. If you have nothing yet, that is fine too."
+   ],
+   [
+    "Fees",
+    "How are fees explained?",
+    "Before any paid work starts, you receive the fee arrangement in writing, so there are no surprises."
+   ],
+   [
+    "Privacy",
+    "Is what I say kept private?",
+    "Yes. What you share is treated as confidential from the first conversation."
+   ],
+   [
+    "Next steps",
+    "What happens after the call?",
+    "You get a summary of your options. You decide whether to go ahead, with no pressure either way."
+   ]
+  ]
+ },
+ "steps_id": "how",
+ "steps_title": "How we work",
+ "steps_lede": "Three steps, the same for every matter.",
+ "steps_dark": false,
+ "steps": [
+  [
+   "A free first call",
+   "Tell us what is happening. We listen and ask the questions that matter."
+  ],
+  [
+   "Your options, in writing",
+   "We explain the realistic paths and what each one involves, including fees."
+  ],
+  [
+   "A clear next step",
+   "If you go ahead, you always know who is handling your matter and what comes next."
+  ]
+ ],
+ "hours_title": "Office hours",
+ "hours": [
+  [
+   "Monday",
+   "9:00 am – 5:30 pm"
+  ],
+  [
+   "Tuesday",
+   "9:00 am – 5:30 pm"
+  ],
+  [
+   "Wednesday",
+   "9:00 am – 5:30 pm"
+  ],
+  [
+   "Thursday",
+   "9:00 am – 5:30 pm"
+  ],
+  [
+   "Friday",
+   "9:00 am – 4:00 pm"
+  ],
+  [
+   "Saturday",
+   "Calls by appointment"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "form": {
+  "id": "contact",
+  "title": "Book a free first call",
+  "lede": "Share a few details and choose a topic. We will call you back to arrange a time.",
+  "fields": [
+   [
+    "name",
+    "Full name",
+    "text",
+    "name"
+   ],
+   [
+    "phone",
+    "Phone",
+    "tel",
+    "tel"
+   ],
+   [
+    "topic",
+    "Topic",
+    "select",
+    [
+     "Family",
+     "Wills and estates",
+     "Small business",
+     "Injury",
+     "Immigration",
+     "Not sure yet"
+    ]
+   ],
+   [
+    "time",
+    "Best time to call",
+    "select",
+    [
+     "Morning",
+     "Midday",
+     "Afternoon"
+    ]
+   ],
+   [
+    "message",
+    "Briefly, what is happening?",
+    "textarea",
+    ""
+   ]
+  ],
+  "button": "Request my free call",
+  "type": "callback",
+  "email_field": true
+ },
+ "chat": [
+  [
+   "Is the first call free?",
+   "Yes, the first call is free and carries no obligation. (Demo answer.)"
+  ],
+  [
+   "Which areas do you cover?",
+   "Family, wills and estates, small business, injury and immigration. (Demo answer.)"
+  ],
+  [
+   "What should I prepare?",
+   "Any letters, dates or documents you have. Nothing is required for a first call. (Demo answer.)"
+  ],
+  [
+   "How do I book?",
+   "Use the form on this page or call (555) 555-0102. (Demo answer.)"
+  ]
+ ],
+ "hero_art": "\n<div class=\"hero-art\" aria-hidden=\"true\">\n  <div class=\"pillars\">\n    <svg viewBox=\"0 0 440 420\" preserveAspectRatio=\"xMidYMid meet\">\n      <g fill=\"none\" stroke=\"#d9bf8c\" stroke-width=\"1.2\">\n        <path d=\"M40 110 220 30l180 80\"/>\n        <path d=\"M30 118h380M30 128h380\" stroke-opacity=\".7\"/>\n        <path d=\"M70 140v220M110 140v220M200 140v220M240 140v220M330 140v220M370 140v220\" stroke-opacity=\".55\"/>\n        <path d=\"M30 372h380M20 386h400\" stroke-opacity=\".8\"/>\n      </g>\n      <circle cx=\"220\" cy=\"84\" r=\"10\" fill=\"none\" stroke=\"#d9bf8c\" stroke-width=\"1.2\"/>\n    </svg>\n  </div>\n  <ol class=\"areas\">\n    <li><span>01</span>Family</li><li><span>02</span>Wills &amp; estates</li><li><span>03</span>Small business</li><li><span>04</span>Injury</li><li><span>05</span>Immigration</li>\n  </ol>\n</div>",
+ "extra_css": "\n.site-head{border-bottom-color:rgba(217,191,140,.22)}\n.site-head .btn-primary{background:var(--accent);color:var(--on-accent)}\n.site-head .btn-primary:hover{background:#e6d0a6}\n.menu summary{border-color:rgba(217,191,140,.4)}\n.hero{background:radial-gradient(ellipse at 80% 20%,#1f3b61 0%,#14273f 60%)}\n.hero h1{font-size:46px;font-weight:600;max-width:14ch}\n.hero-art{display:grid;gap:24px;align-content:center}\n.pillars{max-width:420px;width:100%;opacity:.95}\n.areas{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid rgba(217,191,140,.35);max-width:420px}\n.areas li{display:flex;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid rgba(217,191,140,.35);font:600 24px/1.2 var(--display);color:var(--on-dark)}\n.areas span{font:600 13px/1 var(--text);letter-spacing:.12em;color:var(--on-dark-accent)}\n.card{border-top:3px solid var(--brand)}\n.card .ico{background:transparent;border:1px solid var(--line-strong);border-radius:2px}\n.steps li::before{color:#8a6a36}\n.eyebrow{color:#7a5c2c}\n.dark .eyebrow,.hero .eyebrow{color:var(--on-dark-accent)}\n.slide .k{color:#7a5c2c}\n.band{background:var(--brand);color:var(--on-dark);padding:56px 0}\n.band .wrap{display:grid;gap:24px;align-items:center}\n.band h2{font-size:34px;max-width:28ch}\n.band p{color:var(--on-dark-muted);max-width:56ch}\n.band .rule{width:64px;height:2px;background:var(--accent)}\n@media (min-width:768px){.hero h1{font-size:64px}.band .wrap{grid-template-columns:1.4fr auto}.band h2{font-size:44px}}\n@media (min-width:1200px){.hero h1{font-size:76px}.hero .wrap{grid-template-columns:1.15fr .85fr}}\n",
+ "extra_html": "<section class=\"band\" aria-labelledby=\"band-h\"><div class=\"wrap rv\"><div style=\"display:grid;gap:16px\"><span class=\"rule\" aria-hidden=\"true\"></span><h2 id=\"band-h\">Not sure if you need a lawyer? Start with a free first call.</h2><p>A short conversation to understand what is happening and whether we can help. No obligation, and no fee for the call.</p></div><div class=\"btns\"><a class=\"btn btn-accent\" href=\"#contact\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.5\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg><span>Book a free first call</span></a></div></div></section>",
+ "contact": {
+  "phone": "(555) 555-0102",
+  "tel": "+15555550102",
+  "whatsapp": "15555550102",
+  "address": [
+   "200 Oak Avenue",
+   "Anytown, USA"
+  ],
+  "email": null,
+  "instagram": null
+ },
+ "demo": true,
+ "three": {
+  "shape": "columns",
+  "colors": [
+   "#1e3a5f",
+   "#d9bf8c",
+   "#f4f0e7"
+  ],
+  "offset": [
+   0,
+   0.85
+  ],
+  "scale": 0.68,
+  "css": ""
+ },
+ "work": {
+  "eyebrow": "Matters",
+  "title": "Sample matters we help with",
+  "lede": "Typical situations people bring to a small firm. These are sample matter types, not real cases.",
+  "items": [
+   [
+    "Buying a first home",
+    "Contract review, title questions and what to check before you sign.",
+    "Property"
+   ],
+   [
+    "Writing a simple will",
+    "A clear will and the documents that go with it, in plain words.",
+    "Estates"
+   ],
+   [
+    "Small business lease",
+    "What the clauses mean, what to ask for and what to watch out for.",
+    "Business"
+   ],
+   [
+    "A family agreement",
+    "Calm, practical help putting an arrangement in writing.",
+    "Family"
+   ]
+  ]
+ },
+ "lead": {
+  "endpoint": null,
+  "turnstile_sitekey": null,
+  "cf_analytics_token": null,
+  "events_endpoint": null,
+  "mode": "demo"
+ }
+}

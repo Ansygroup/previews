@@ -1,0 +1,19 @@
+{
+ "_comment": "Template defaults. Every site config in sites/*.json is merged over this file (nested objects merge key by key). Real clients: set contact.* to the CLIENT's own numbers, demo=false, and choose lead.mode.",
+ "demo": false,
+ "shared_path": "../_shared/",
+ "contact": {"phone": "", "tel": "", "whatsapp": null, "whatsapp_text": null, "address": ["", ""], "email": null, "instagram": null},
+ "three": {"shape": null, "colors": [], "offset": [0, 0], "scale": 1},
+ "lead": {
+  "mode": "google_form",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScoDuw_E19ch3EVurMsqhPeUw_2iwbNAETQiMfkgKeUS5VpuQ/viewform",
+  "form_blurb": "Our request form opens in a new tab.",
+  "endpoint": null,
+  "events_endpoint": null,
+  "min_ms": 2500,
+  "turnstile_sitekey": null,
+  "cf_analytics_token": null,
+  "privacy_note": "We only use these details to reply to you.",
+  "thanks": null
+ }
+}

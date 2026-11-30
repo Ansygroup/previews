@@ -28,4 +28,29 @@ footer{padding:32px 0;border-top:1px solid var(--line);font-size:14px;color:var(
 @media(min-width:768px){.cards{grid-template-columns:repeat(3,1fr)}.samples{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1200px){h1{font-size:60px}h2{font-size:42px}body{font-size:18px}section{padding:96px 0}.hero{padding:96px 0}.hero-grid{grid-template-columns:1.1fr .9fr}}
 @media(max-width:520px){nav{display:none}}
-@media(prefers-reduced-motion:no-preference){.card,.steps li{transition:transform .25s ease-out}.card:hover{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:no-preference){.card,.steps li{transition:transform .2s ease-out}.card:hover{transform:translateY(-3px)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.alt-contact{margin:14px 0 0;font-size:16px;color:var(--mut)}.alt-contact a{color:var(--brand);font-weight:700;text-underline-offset:3px}
+#contact .lead a{color:var(--brand);text-underline-offset:3px}
+@media(max-width:400px){header .btn{padding:0 16px;font-size:15px;min-height:44px}.brand{font-size:15px}}
+/* v3: 3D hero (lazy, see hero.js) with static SVG fallback, animated sample-work grid */
+.hero-art{position:relative;aspect-ratio:520/420;width:100%;max-width:560px;justify-self:center}
+.hero-fallback{display:block;width:100%;height:100%}
+.hero-art .h3d{position:absolute;inset:0;width:100%!important;height:100%!important;animation:h3din .8s ease-out both}
+.hero-art.is3d .pg{visibility:hidden}
+@keyframes h3din{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.pg{animation:pgf 6s ease-in-out infinite}.pg2{animation-delay:-2s}.pg3{animation-delay:-4s}}
+@keyframes pgf{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.wgrid{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
+.wcard a{display:grid;height:100%;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;color:var(--ink);text-decoration:none}
+.wthumb{display:block;width:100%;height:auto;aspect-ratio:300/160}
+.wbody{display:grid;gap:4px;padding:16px 18px 20px}
+.wtag{justify-self:start;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:var(--soft);border:1px solid var(--line);padding:4px 8px;border-radius:999px}
+.wname{font-size:20px;font-weight:800;margin-top:4px}.wkind{color:var(--mut);font-size:15px}.wfeat{font-size:14px;color:var(--mut)}
+.js .rv.pre{opacity:0;transform:translateY(12px)}.rv{transition:opacity .32s ease-out,transform .32s ease-out;transition-delay:calc(var(--i,0)*70ms)}
+@media(min-width:640px){.wgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.wgrid{grid-template-columns:repeat(5,1fr)}}
+@media(prefers-reduced-motion:no-preference){.wcard a{transition:transform .2s ease-out}.wcard a:hover{transform:translateY(-4px);box-shadow:0 20px 36px -24px #0c1a2266}.wcard .drift{transition:transform .22s ease-out}.wcard a:hover .drift{transform:translateX(-8px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none}.js .rv.pre{opacity:1;transform:none}}
+
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:#0c1a22;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600}.skip:focus{top:16px}

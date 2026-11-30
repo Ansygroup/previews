@@ -1,0 +1,362 @@
+{
+ "slug": "dental",
+ "name": "Sample Dental Studio",
+ "short": "Sample Dental",
+ "kind": "Family dentistry",
+ "title": "Sample Dental Studio: calm, careful dental care in Anytown",
+ "desc": "Sample design: exams, cleanings, fillings, whitening, children's dentistry and emergency visits. Request a booking online.",
+ "fonts": [
+  [
+   "Fraunces",
+   "fraunces-500",
+   500
+  ],
+  [
+   "Figtree",
+   "figtree-400",
+   400
+  ],
+  [
+   "Figtree",
+   "figtree-600",
+   600
+  ]
+ ],
+ "display": "'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, 'Times New Roman', serif",
+ "dw": 500,
+ "dls": "-0.015em",
+ "text": "'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+ "colors": {
+  "bg": "#f5faf9",
+  "surface": "#ffffff",
+  "ink": "#0f2524",
+  "muted": "#4a5f5c",
+  "brand": "#0f766e",
+  "brand_hover": "#0b5f58",
+  "brand_text": "#0f766e",
+  "on_brand": "#ffffff",
+  "soft": "#dcf0ec",
+  "soft_bg": "#eaf5f2",
+  "line": "#d5e4e1",
+  "line_strong": "#a9c4bf",
+  "field_line": "#86a7a2",
+  "focus": "#0f766e",
+  "shadow": "rgba(15,118,110,.45)",
+  "dark": "#0b3b37",
+  "on_dark": "#effaf7",
+  "on_dark_muted": "#b5d8d2",
+  "on_dark_accent": "#7fd8c9",
+  "dark_field": "#0e4843",
+  "accent": "#0f766e",
+  "on_accent": "#ffffff",
+  "chat_bg": "#0f766e",
+  "chat_ink": "#ffffff",
+  "head_bg": "rgba(245,250,249,.88)",
+  "head_ink": "#0f2524",
+  "head_muted": "#4a5f5c",
+  "foot_bg": "#0b3b37",
+  "foot_ink": "#effaf7",
+  "foot_muted": "#b5d8d2",
+  "foot_line": "rgba(255,255,255,.16)"
+ },
+ "radius": "18px",
+ "radius_btn": "999px",
+ "mark": "<svg viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" rx=\"10\" fill=\"#0f766e\"/><path d=\"M9 20.5c0-6 3-9.5 7-9.5s7 3.5 7 9.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"16\" cy=\"11\" r=\"2.4\" fill=\"#7fd8c9\"/></svg>",
+ "nav": [
+  [
+   "Treatments",
+   "#services"
+  ],
+  [
+   "Your visit",
+   "#visit"
+  ],
+  [
+   "Hours",
+   "#hours"
+  ],
+  [
+   "Book",
+   "#book"
+  ]
+ ],
+ "cta": [
+  "Book a visit",
+  "#book"
+ ],
+ "eyebrow": "Family dentistry in Anytown",
+ "h1": "Calm, careful dental care for the whole family",
+ "lede": "Exams, cleanings, fillings and emergency visits, explained in plain words before anything starts.",
+ "hero_btns": [
+  [
+   "Book a visit",
+   "#book",
+   "calendar",
+   "primary"
+  ],
+  [
+   "Call (555) 555-0101",
+   "tel:+15555550101",
+   "phone",
+   "ghost"
+  ]
+ ],
+ "hero_note": [
+  "Children welcome",
+  "Same-week emergency slots when available",
+  "Clear costs before treatment"
+ ],
+ "services_title": "Treatments",
+ "services_lede": "Everyday care and the visits you hope you never need. Each one starts with a short talk about what will happen.",
+ "services": [
+  [
+   "search",
+   "Exams",
+   "A full check of teeth and gums, with X-rays when they are needed, and a written summary to take home."
+  ],
+  [
+   "sparkle",
+   "Cleaning",
+   "Gentle removal of plaque and tartar, then a polish. We go at the pace that feels comfortable for you."
+  ],
+  [
+   "layers",
+   "Fillings",
+   "Tooth-coloured fillings that repair small cavities and chips, usually in a single visit."
+  ],
+  [
+   "sun",
+   "Whitening",
+   "In-chair or take-home whitening, after a check that it is right for your teeth."
+  ],
+  [
+   "heart",
+   "Kids",
+   "Short, friendly first visits that help children get used to the chair and the sounds."
+  ],
+  [
+   "shield",
+   "Emergency",
+   "Toothache, a broken tooth or a lost filling. Call and we will find the earliest slot we can."
+  ]
+ ],
+ "slider": {
+  "id": "explained",
+  "cls": "soft",
+  "eyebrow": "Treatments, explained",
+  "title": "Know what happens before you sit down",
+  "lede": "Plain answers to the questions people ask most. Swipe or use the arrows.",
+  "slides": [
+   [
+    "Exam",
+    "What a check-up covers",
+    "We look at each tooth, your gums and your bite, and take X-rays only when they add something. You leave with a short written summary."
+   ],
+   [
+    "Cleaning",
+    "How a cleaning feels",
+    "Most people feel light scraping and some vibration. You can raise a hand at any time to pause."
+   ],
+   [
+    "Fillings",
+    "How long a filling takes",
+    "A small filling usually fits into one visit. We numb the area first and check the bite before you go."
+   ],
+   [
+    "Whitening",
+    "Who whitening suits",
+    "Whitening works on natural teeth, not on crowns or fillings. We check first so the result looks even."
+   ],
+   [
+    "Emergency",
+    "What counts as urgent",
+    "Swelling, a knocked-out tooth, or pain that keeps you awake. Call straight away and describe what happened."
+   ]
+  ]
+ },
+ "steps_id": "visit",
+ "steps_title": "Your visit, step by step",
+ "steps_lede": "Three steps from booking to leaving with a plan you understand.",
+ "steps_dark": true,
+ "steps": [
+  [
+   "Request a time",
+   "Send the booking form or call. We confirm a time that works for you."
+  ],
+  [
+   "Talk first",
+   "Before any treatment we explain what we found and what it costs."
+  ],
+  [
+   "Leave with a plan",
+   "You get a short written summary and any next step, booked only if you want it."
+  ]
+ ],
+ "hours_title": "Hours and location",
+ "hours": [
+  [
+   "Monday",
+   "8:00 am – 6:00 pm"
+  ],
+  [
+   "Tuesday",
+   "8:00 am – 6:00 pm"
+  ],
+  [
+   "Wednesday",
+   "8:00 am – 6:00 pm"
+  ],
+  [
+   "Thursday",
+   "8:00 am – 7:00 pm"
+  ],
+  [
+   "Friday",
+   "8:00 am – 3:00 pm"
+  ],
+  [
+   "Saturday",
+   "By appointment"
+  ],
+  [
+   "Sunday",
+   "Closed"
+  ]
+ ],
+ "form": {
+  "id": "book",
+  "title": "Request a booking",
+  "lede": "Tell us a little about the visit you need. We reply to confirm a time.",
+  "fields": [
+   [
+    "name",
+    "Full name",
+    "text",
+    "name"
+   ],
+   [
+    "phone",
+    "Phone",
+    "tel",
+    "tel"
+   ],
+   [
+    "reason",
+    "Reason for visit",
+    "select",
+    [
+     "Check-up and cleaning",
+     "Filling or repair",
+     "Whitening",
+     "Child's visit",
+     "Tooth pain or emergency",
+     "Something else"
+    ]
+   ],
+   [
+    "day",
+    "Preferred day",
+    "select",
+    [
+     "Any day",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ]
+   ],
+   [
+    "message",
+    "Message",
+    "textarea",
+    ""
+   ]
+  ],
+  "button": "Send booking request",
+  "type": "booking",
+  "email_field": true
+ },
+ "chat": [
+  [
+   "Do you see children?",
+   "Yes. Children are welcome, and first visits are kept short and friendly. (Demo answer.)"
+  ],
+  [
+   "I have tooth pain, what should I do?",
+   "Call (555) 555-0101 and describe the pain. We look for the earliest slot available. (Demo answer.)"
+  ],
+  [
+   "What happens at a first visit?",
+   "An exam, X-rays if needed, a talk about what we found, and a written summary. (Demo answer.)"
+  ],
+  [
+   "What are your hours?",
+   "Monday to Thursday from 8 am, Friday until 3 pm. Saturday by appointment. (Sample hours.)"
+  ]
+ ],
+ "hero_art": "\n<div class=\"hero-art\" aria-hidden=\"true\">\n  <svg class=\"art-bg\" viewBox=\"0 0 520 480\" preserveAspectRatio=\"xMidYMid slice\">\n    <defs><radialGradient id=\"dg1\" cx=\"35%\" cy=\"35%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#bfe6df\"/><stop offset=\"1\" stop-color=\"#e7f4f1\" stop-opacity=\"0\"/></radialGradient></defs>\n    <circle cx=\"300\" cy=\"220\" r=\"220\" fill=\"url(#dg1)\"/>\n    <circle cx=\"300\" cy=\"220\" r=\"170\" fill=\"none\" stroke=\"#0f766e\" stroke-opacity=\".18\"/>\n    <circle cx=\"300\" cy=\"220\" r=\"120\" fill=\"none\" stroke=\"#0f766e\" stroke-opacity=\".14\"/>\n    <path d=\"M80 420c90-60 190-90 320-70\" fill=\"none\" stroke=\"#0f766e\" stroke-opacity=\".22\" stroke-width=\"2\"/>\n    <circle cx=\"430\" cy=\"90\" r=\"10\" fill=\"#0f766e\" fill-opacity=\".85\"/>\n    <circle cx=\"120\" cy=\"140\" r=\"5\" fill=\"#0f766e\" fill-opacity=\".5\"/>\n  </svg>\n  <div class=\"visit-card\">\n    <p class=\"vc-k\">Your first visit includes</p>\n    <ul>\n      <li><span class=\"tick\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12.5 4.5 4.5L19 7.5\"/></svg></span>A full exam of teeth and gums</li>\n      <li><span class=\"tick\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12.5 4.5 4.5L19 7.5\"/></svg></span>X-rays, only if they are needed</li>\n      <li><span class=\"tick\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12.5 4.5 4.5L19 7.5\"/></svg></span>A clear talk about what we found</li>\n      <li><span class=\"tick\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 12.5 4.5 4.5L19 7.5\"/></svg></span>A written summary to take home</li>\n    </ul>\n    <div class=\"vc-foot\"><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5V12l3 2\"/></svg>About 45 minutes</span><span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6L12 3Z\"/><path d=\"M12 9v5M9.5 11.5h5\"/></svg>Emergency slots</span></div>\n  </div>\n</div>",
+ "extra_css": "\n.hero{background:linear-gradient(180deg,#f5faf9 0%,#eaf5f2 100%)}\n.hero-art{display:grid;place-items:center;padding:24px 0}\n.art-bg{position:absolute;inset:-40px -24px;width:calc(100% + 48px);height:calc(100% + 80px)}\n.visit-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 30px 60px -30px rgba(15,118,110,.45);width:100%;max-width:400px;display:grid;gap:18px}\n.vc-k{font:500 24px/1.2 var(--display);color:var(--ink)}\n.visit-card ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;font-size:16px}\n.visit-card li{display:flex;gap:12px;align-items:flex-start}\n.tick{width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--brand);display:grid;place-items:center;flex:none;margin-top:1px}\n.tick svg{width:14px;height:14px;stroke-width:2.4}\n.vc-foot{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}\n.vc-foot span{display:inline-flex;align-items:center;gap:8px}\n.vc-foot svg{width:16px;height:16px;color:var(--brand)}\n.hero h1 em{font-style:normal;color:var(--brand)}\n@media (min-width:1200px){.hero-art{min-height:480px}.visit-card{transform:translateX(24px)}}\n",
+ "extra_html": "",
+ "contact": {
+  "phone": "(555) 555-0101",
+  "tel": "+15555550101",
+  "whatsapp": "15555550101",
+  "address": [
+   "200 Oak Avenue",
+   "Anytown, USA"
+  ],
+  "email": null,
+  "instagram": null
+ },
+ "demo": true,
+ "three": {
+  "shape": "tooth",
+  "colors": [
+   "#0f766e",
+   "#7fd8c9",
+   "#ffffff"
+  ],
+  "offset": [
+   1.1,
+   1.15
+  ],
+  "scale": 0.6,
+  "css": ".hero-art.is3d .visit-card{max-width:330px}@media (min-width:1200px){.hero-art.is3d .visit-card{transform:translate(-70px,120px)}}",
+  "min_width": 768
+ },
+ "work": {
+  "eyebrow": "Care plans",
+  "title": "Sample care plans, start to finish",
+  "lede": "How a few common visits run here. Each one is a sample to show the flow, not a real patient story.",
+  "items": [
+   [
+    "New patient visit",
+    "Exam, any X-rays you need, a cleaning and a written plan.",
+    "First visit"
+   ],
+   [
+    "A child's first check-up",
+    "Short, friendly and paced for small patients, with a parent in the room.",
+    "Children"
+   ],
+   [
+    "Whitening plan",
+    "A shade check, a talk about what is realistic, then in-chair or take-home trays.",
+    "Cosmetic"
+   ],
+   [
+    "Same-week emergency",
+    "Pain or a broken tooth: we find the cause and make you comfortable first.",
+    "Urgent"
+   ]
+  ]
+ },
+ "lead": {
+  "endpoint": null,
+  "turnstile_sitekey": null,
+  "cf_analytics_token": null,
+  "events_endpoint": null,
+  "mode": "demo"
+ }
+}
