@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flower Expressions, Selkirk — concept website preview</title>
+<meta name="description" content="Concept redesign for Flower Expressions, florist at 40 Market Place, Selkirk, Scottish Borders. Unofficial website preview.">
+<style>
+:root{--paper:#faf6ef;--ink:#221c16;--muted:#6d6154;--leaf:#4a5d3a;--leaf-dk:#3a4a2e;--rose:#b3543f;--line:#ddd2c2;--card:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+.banner{background:var(--ink);color:#f4ede2;font-size:13px;text-align:center;padding:9px 14px}
+header{padding:26px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;letter-spacing:.01em}
+.brand span{color:var(--leaf)}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:14px}
+nav a:hover{color:var(--leaf)}
+.hero{padding:64px 0 54px;display:grid;gap:36px}
+.kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);font-weight:700;margin:0 0 12px}
+h1{font-size:clamp(30px,5.6vw,48px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--leaf)}
+.lede{color:var(--muted);max-width:520px;margin:0 0 26px;font-size:17px}
+.btn{display:inline-block;background:var(--leaf);color:#fff;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--leaf-dk)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:10px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 6px;letter-spacing:-.015em}
+.sub{color:var(--muted);margin:0 0 26px;max-width:600px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .price{display:inline-block;margin-top:14px;font-weight:700;color:var(--rose);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:9px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;color:var(--muted)}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.contact p{margin:0 0 10px}
+.contact b{color:var(--leaf)}
+footer{padding:30px 0 46px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="banner">Unofficial concept redesign for Flower Expressions, made as a free preview by Stash Camp. Not affiliated with or endorsed by the business.</div>
+<div class="wrap">
+<header>
+  <div class="brand">Flower <span>Expressions</span></div>
+  <nav><a href="#services">Flowers</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
+</header>
+
+<div class="hero">
+  <div>
+    <p class="kick">Florist · Selkirk, Scottish Borders</p>
+    <h1>Fresh flowers for <em>weddings</em>, farewells and every day in between.</h1>
+    <p class="lede">A local florist on Market Place, Selkirk. Hand-tied bouquets, wedding flowers, funeral tributes and small add-ons, made to order.</p>
+    <a class="btn" href="#visit">Call or visit the shop</a><a class="btn alt" href="#services">See services</a>
+  </div>
+  <div class="card" style="text-align:center;padding:34px 22px">
+    <h3>Order or ask a question</h3>
+    <p>Call <b style="color:var(--leaf)">01750 21215</b><br>or visit 40 Market Place, Selkirk.<br>Minimum website order £30.</p>
+  </div>
+</div>
+
+<section id="services">
+  <h2>What they make</h2>
+  <p class="sub">Every arrangement is made in the shop. These are the services the business lists today.</p>
+  <div class="grid">
+    <div class="card"><h3>Bouquets and arrangements</h3><p>Hand-tied bouquets and seasonal arrangements for gifts, thank-yous and everyday occasions.</p></div>
+    <div class="card"><h3>Wedding flowers</h3><p>Bridal bouquets, buttonholes and venue flowers, planned with you ahead of the day.</p></div>
+    <div class="card"><h3>Funeral tributes</h3><p>Wreaths, sprays and personal tributes, handled with care.</p></div>
+  </div>
+</section>
+
+<section id="hours">
+  <h2>Opening hours</h2>
+  <p class="sub">Hours as published by the business.</p>
+  <table>
+    <tr><td>Monday to Friday</td><td>8:30am - 5:00pm</td></tr>
+    <tr><td>Saturday</td><td>8:30am - 2:00pm</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+  </table>
+</section>
+
+<section id="visit">
+  <h2>Visit</h2>
+  <div class="contact">
+    <p><b>Flower Expressions</b></p>
+    <p>40 Market Place, Selkirk, Scottish Borders</p>
+    <p>Phone: <b>01750 21215</b></p>
+    <p style="color:var(--muted);font-size:14px">For the live shop and current prices, use the business's own website or call the shop.</p>
+  </div>
+</section>
+
+<footer>
+  Concept page by Stash Camp. Information shown is the business's own publicly listed details. No photos or text were copied from the business's website.
+</footer>
+</div>
+</body>
+</html>
