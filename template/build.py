@@ -308,6 +308,20 @@ def render(site):
     if site['lead'].get('cf_analytics_token'):
         scripts += f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token":"{E(site["lead"]["cf_analytics_token"])}"}}\'></script>\n'
     robots = '<meta name="robots" content="noindex">\n' if sample else ''
+    # Share tags always; canonical, og:url and LocalBusiness data only for real client builds with a final URL.
+    # Structured data uses only facts that are visible on the page (name, phone, address).
+    seo = (f'<meta property="og:type" content="website">\n<meta property="og:title" content="{E(site["title"])}">\n'
+           f'<meta property="og:description" content="{E(site["desc"])}">\n<meta name="twitter:card" content="summary_large_image">\n')
+    if site.get('og_image'):
+        seo += f'<meta property="og:image" content="{E(site["og_image"])}">\n'
+    if site.get('url') and not sample:
+        seo += f'<link rel="canonical" href="{E(site["url"])}">\n<meta property="og:url" content="{E(site["url"])}">\n'
+        ct = site['contact']
+        ld = {'@context': 'https://schema.org', '@type': 'LocalBusiness', 'name': site['name'], 'url': site['url']}
+        if ct.get('tel'): ld['telephone'] = ct['tel']
+        addr = [a for a in (ct.get('address') or []) if a]
+        if addr: ld['address'] = {'@type': 'PostalAddress', 'streetAddress': addr[0], **({'addressLocality': addr[1]} if len(addr) > 1 else {})}
+        seo += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
     icon = E(site['mark'].replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ').replace('#', '%23').replace(' aria-hidden="true"', ''))
     page = f'''<!doctype html>
 <html lang="en">
@@ -316,7 +330,7 @@ def render(site):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(site["title"])}</title>
 <meta name="description" content="{E(site["desc"])}">
-{robots}<meta name="theme-color" content="{c["brand"]}">
+{robots}{seo}<meta name="theme-color" content="{c["brand"]}">
 <link rel="icon" href="data:image/svg+xml,{icon}">
 {preload}<link rel="stylesheet" href="style.css">
 </head>

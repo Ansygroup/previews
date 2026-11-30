@@ -75,8 +75,9 @@ section{padding:64px 0}
 
 /* cards */
 .grid{display:grid;gap:16px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:12px;align-content:start;transition:transform .3s ease-out,box-shadow .3s ease-out,border-color .3s ease-out}
-.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px var(--shadow);border-color:var(--line-strong)}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:grid;gap:12px;align-content:start;transition:transform .2s ease-out,border-color .2s ease-out}
+.card::after{content:"";position:absolute;inset:-1px;border-radius:inherit;box-shadow:0 18px 40px -24px var(--shadow);opacity:0;transition:opacity .2s ease-out;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong)}.card:hover::after{opacity:1}
 .card .ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:var(--soft);color:var(--brand-text)}
 .card .ico svg{width:24px;height:24px}
 .card p{color:var(--muted);font-size:16px}
@@ -191,7 +192,7 @@ section{padding:64px 0}
 
 /* motion (enhancement only; content is visible without JS) */
 .js .rv.pre{opacity:0;transform:translateY(12px)}
-.js .rv{transition:opacity .4s ease-out,transform .4s ease-out}
+.js .rv{transition:opacity .32s ease-out,transform .32s ease-out}
 
 @media (min-width:768px){
   body{font-size:18px}
