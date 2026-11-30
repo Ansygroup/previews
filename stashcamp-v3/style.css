@@ -286,3 +286,23 @@ body.is-ar .kicker span{transform-origin:100% 50%}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.progress{display:none}html{scroll-behavior:auto}.hero h1 em{-webkit-text-fill-color:currentColor;background:none}}
 .price.small{font-size:20px;letter-spacing:0;font-family:Geist,sans-serif;color:var(--muted)}
 [data-theme=dark] .links a.on{color:#ff6b62}
+
+/* v4 photos */
+.ph{position:relative;overflow:hidden;border-radius:22px;background:var(--line);margin:0;box-shadow:0 24px 44px -30px #0008}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.06)}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 18px;color:#fff;font-weight:600;background:linear-gradient(transparent,#000a)}
+.phtag{position:absolute;left:14px;top:14px;background:#fffd;color:#111;border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700;backdrop-filter:blur(6px)}
+.work .ph{height:260px}.work .shot:hover .ph{transform:translateY(-5px)}.work .ph{transition:transform .4s var(--ease)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}.duo .ph.tall{height:380px}.duo .sh{margin-top:40px}
+.bandsec{padding:40px 0 20px}
+.band{display:grid;grid-template-columns:1fr 1.5fr 1fr 1.2fr;gap:16px;align-items:end}
+.band .b1{height:420px}.band .b2{height:500px}.band .b3{height:380px}.band .b4{height:340px}
+@media(max-width:900px){.band{grid-template-columns:1fr 1fr}.band .ph{height:240px!important}.band .b2{grid-column:span 2;height:260px!important}.duo .sh{margin-top:0}.duo .ph.tall{height:260px}}
+.faq{max-width:820px;display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;transition:border-color .3s}
+.faq details[open]{border-color:#e8000a66}
+.faq summary{cursor:pointer;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:#e8000a;font-size:26px;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:12px 0 2px;color:var(--muted);line-height:1.6}
