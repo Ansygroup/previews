@@ -306,3 +306,4 @@ body.is-ar .kicker span{transform-origin:100% 50%}
 .faq summary::after{content:"+";color:#e8000a;font-size:26px;line-height:1;transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq p{margin:12px 0 2px;color:var(--muted);line-height:1.6}
+@media(max-width:900px){.band .b2{order:-1}.band .b4{grid-column:span 2}}
