@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argo's Bakery, Stromness — concept website preview</title>
+<meta name="description" content="Concept redesign for Argo's Bakery, Cairston Road, Stromness, Orkney. Unofficial website preview.">
+<style>
+:root{--paper:#faf4ea;--ink:#2b2018;--muted:#70604f;--crust:#8a5a22;--crust-dk:#6e4517;--berry:#a33b2e;--line:#e4d6c2;--card:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+.banner{background:var(--ink);color:#f6ecdd;font-size:13px;text-align:center;padding:9px 14px}
+header{padding:26px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;letter-spacing:.01em}
+.brand span{color:var(--crust)}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:14px}
+nav a:hover{color:var(--crust)}
+.hero{padding:64px 0 54px;display:grid;gap:36px}
+.kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--berry);font-weight:700;margin:0 0 12px}
+h1{font-size:clamp(30px,5.6vw,48px);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--crust)}
+.lede{color:var(--muted);max-width:520px;margin:0 0 26px;font-size:17px}
+.btn{display:inline-block;background:var(--crust);color:#fff;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--crust-dk)}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink);margin-left:10px}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 6px;letter-spacing:-.015em}
+.sub{color:var(--muted);margin:0 0 26px;max-width:600px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.contact p{margin:0 0 10px}
+.contact b{color:var(--crust)}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+footer{padding:30px 0 46px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+@media(min-width:760px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="banner">Unofficial concept redesign for Argo's Bakery, made as a free preview by Stash Camp. Not affiliated with or endorsed by the business.</div>
+<div class="wrap">
+<header>
+  <div class="brand">Argo's <span>Bakery</span></div>
+  <nav><a href="#bakes">Bakes</a><a href="#post">By post</a><a href="#visit">Visit</a></nav>
+</header>
+
+<div class="hero">
+  <div>
+    <p class="kick">Bakery · Stromness, Orkney</p>
+    <h1>Fresh bread, cakes and <em>Orkney Fudge</em>, baked in Stromness.</h1>
+    <p class="lede">A local bakery on Cairston Road. Bread and rolls, cakes, biscuits and their well-known Orkney Fudge, with mail order across the UK and beyond.</p>
+    <a class="btn" href="#visit">Call or visit the shop</a><a class="btn alt" href="#bakes">See the bakes</a>
+  </div>
+  <div class="card" style="text-align:center;padding:34px 22px">
+    <h3>Order or ask a question</h3>
+    <p>Call <b style="color:var(--crust)">01856 850245</b><br>or visit Cairston Road, Stromness.<br>Fudge and biscuits sent by post.</p>
+  </div>
+</div>
+
+<section id="bakes">
+  <h2>What they bake</h2>
+  <p class="sub">Made in the bakery on Cairston Road. These are the products the business lists today.</p>
+  <div class="grid">
+    <div class="card"><h3>Bread and rolls</h3><p>Fresh daily bread and rolls, baked in Stromness.</p></div>
+    <div class="card"><h3>Cakes and biscuits</h3><p>Cakes, biscuits and traybakes from the bakery counter.</p></div>
+    <div class="card"><h3>Orkney Fudge</h3><p>Their signature Orkney Fudge and confectionery, a local favourite.</p></div>
+  </div>
+</section>
+
+<section id="post">
+  <h2>Fudge by post</h2>
+  <p class="sub">Fudge, sweets and biscuits can be bought and sent to any address. Call or write with what you would like and they take it from there.</p>
+</section>
+
+<section id="visit">
+  <h2>Visit or get in touch</h2>
+  <div class="contact">
+    <p><b>Argo's Bakery</b><br>Cairston Road, Stromness, Orkney, KW16 3JW</p>
+    <p>Telephone: <b>01856 850245</b><br>International: +44 1856 850245</p>
+    <p class="note">Details as published by the business on its current website. This preview shows how the same information reads on a fast, phone-friendly one-page site.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Concept preview by Stash Camp · one-page sites for small businesses · Not affiliated with Argo's Bakery.</p>
+</footer>
+</div>
+</body>
+</html>
