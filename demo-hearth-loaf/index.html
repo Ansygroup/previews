@@ -61,7 +61,7 @@ h1,h2,h3{font-family:var(--hf);line-height:1.08;font-weight:var(--hw)}
 .steps b{flex:none;width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--accink);display:grid;place-items:center;font-family:var(--hf)}.steps h3{font-size:20px;margin-bottom:4px}.steps p{color:var(--mut);margin:0;font-size:15px}
 .fab{display:none}
 .hero .pic .cap{position:absolute;left:16px;bottom:16px;background:var(--bg);color:var(--ink);padding:9px 14px;border-radius:var(--r);font-size:13px;font-weight:600;box-shadow:0 10px 24px -12px #0008}
-@media(max-width:860px){.trust .wrap{grid-template-columns:1fr 1fr;padding:0 24px}.trust div.t{padding:16px 14px;border-left:0;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}.trust div.t:nth-child(-n+2){border-top:0}.trust div.t:nth-child(odd){padding-left:0}
+@media(max-width:860px){.fab{transform:translateY(160%);transition:transform .3s}.fab.on{transform:none}.trust .wrap{grid-template-columns:1fr 1fr;padding:0 24px}.trust div.t{padding:16px 14px;border-left:0;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}.trust div.t:nth-child(-n+2){border-top:0}.trust div.t:nth-child(odd){padding-left:0}
 .fab{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;text-align:center;box-shadow:0 14px 30px -10px #000a}body{padding-bottom:78px}.nav .btn{display:none}.nav .wrap{height:60px}.hero .btn{display:block;width:100%;text-align:center;margin:0 0 10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 @media(prefers-color-scheme:dark){:root{--bg:#17130d;--alt:#201a10;--card:#241d12;--ink:#f6ecd8;--mut:#bba98a;--line:#3b3020;--acc:#e8923a}}</style></head><body>
@@ -80,7 +80,7 @@ h1,h2,h3{font-family:var(--hf);line-height:1.08;font-weight:var(--hw)}
 </main><a class="btn fab" href="#order">Pre-order</a>
 <footer class="foot"><div class="wrap"><span>Hearth Loaf is a made-up business used to show a finished site layout. Photos: Pexels, free licence.</span><span>Want a site like this? <a href="https://ansygroup.github.io/previews/stashcamp-v3/contact.html">Stash Camp</a></span></div></footer>
 <script>
-(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+(function(){var fb=document.querySelector('.fab'),hr=document.querySelector('.hero');if(fb&&hr){var upd=function(){fb.classList.toggle('on',hr.getBoundingClientRect().bottom<0)};addEventListener('scroll',upd,{passive:true});upd()}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
 document.querySelectorAll('.slots').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;e.preventDefault();s.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var h=s.parentNode.querySelector('input[name=slot]');if(h)h.value=b.textContent})});
 document.querySelectorAll('form.form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').classList.add('show')})});})();
