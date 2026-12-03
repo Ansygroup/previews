@@ -33,6 +33,8 @@ h2{font-size:clamp(22px,3.4vw,30px);letter-spacing:-.02em;margin:26px 0 18px}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}}
 .card{background:#111418;border:1px solid #1d2024;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .card img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover;background:#0d0f12}
+.ph{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#14181d,#1c2228);color:#5b6570;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hero-shot .ph{aspect-ratio:4/3;border-radius:18px;border:1px solid #1d2024}
 .card .body{padding:16px 16px 18px}
 .card h3{font-size:17px;margin:0 0 6px;line-height:1.25;font-weight:650}
 .price{color:#6ee7a0;font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}
@@ -46,7 +48,7 @@ footer a{color:#dfe3e8;text-decoration:none}
 </head>
 <body>
 <div style="position:relative;z-index:9999;background:#111;color:#fff;font:14px/1.5 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Arial,sans-serif;padding:12px 16px;text-align:center;letter-spacing:.01em">Sample redesign by Stash Camp, not affiliated with RT 61 Classics.</div>
-<div class="note">Design review by Stash Camp. Sample layout — photos and prices are the dealer's own.</div>
+<div class="note">Design review by Stash Camp. Sample layout — car photos are placeholders, prices are the dealer's own.</div>
 <header>
   <div class="brand">RTE 61 Classics & Toy Barn<span>Orwigsburg, Pennsylvania</span></div>
   <a class="call" href="tel:+15707919969">Call (570) 791-9969</a>
@@ -62,26 +64,26 @@ footer a{color:#dfe3e8;text-decoration:none}
     <a class="btn ghost" href="tel:+15707919969">Call (570) 791-9969</a>
   </div>
  </div>
- <div class="hero-shot"><img src="photos/car1.jpg" alt="1973 Triumph Spitfire Mk4 in the Sussex Sports Cars workshop" width="600" height="450"></div>
+ <div class="hero-shot"><div class="ph">photo placeholder</div></div>
 </div></div>
 
 <section id="inventory">
   <h2>Latest cars for sale</h2>
   <div class="grid">
     <article class="card">
-      <img src="photos/car1.jpg" alt="1937 Ford Tudor" loading="lazy">
+      <div class="ph">photo placeholder</div>
       <div class="body"><h3>1937 Ford Tudor</h3><div class="price">$38,990</div></div>
     </article>
     <article class="card">
-      <img src="photos/car2.jpg" alt="1951 Chevrolet 3600" loading="lazy">
+      <div class="ph">photo placeholder</div>
       <div class="body"><h3>1951 Chevrolet 3600</h3><div class="price">$41,990</div></div>
     </article>
     <article class="card">
-      <img src="photos/car3.jpg" alt="1955 Chevrolet Bel Air" loading="lazy">
+      <div class="ph">photo placeholder</div>
       <div class="body"><h3>1955 Chevrolet Bel Air</h3><div class="price">$46,990</div></div>
     </article>
     <article class="card">
-      <img src="photos/car4.jpg" alt="1957 Chevrolet Bel Air" loading="lazy">
+      <div class="ph">photo placeholder</div>
       <div class="body"><h3>1957 Chevrolet Bel Air</h3><div class="price">$84,990</div></div>
     </article>
   </div>
@@ -95,7 +97,7 @@ footer a{color:#dfe3e8;text-decoration:none}
 <footer>
   RTE 61 Classics & Toy Barn · Orwigsburg, Pennsylvania<br>
   <a href="tel:+15707919969">(570) 791-9969</a> · <a href="mailto:wayne@rt61classics.com">wayne@rt61classics.com</a>
-  <div class="small">Sample layout built by Stash Camp as a design review, 3 December 2026. Not affiliated with RTE 61 Classics & Toy Barn. Photos, car names and prices belong to RTE 61 Classics & Toy Barn and were taken from their own public website. Nothing here is published or connected to their domain.</div>
+  <div class="small">Sample layout built by Stash Camp as a design review, 3 December 2026. Not affiliated with RTE 61 Classics & Toy Barn. Car names and prices belong to RTE 61 Classics & Toy Barn and were taken from their own public website. Nothing here is published or connected to their domain.</div>
 </footer>
 </body>
 </html>
