@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marlow Table | Demo site by Stash Camp</title><meta name="robots" content="noindex"><meta name="description" content="Marlow Table is a sample website for a fictional business, built by Stash Camp to show a finished local-business site. Nothing here is real."><meta name="theme-color" content="#9a3b1f"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%239a3b1f%27/%3E%3C/svg%3E"><script>document.documentElement.className+=" js"</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#faf6ef;--alt:#f1e9dc;--card:#fffaf2;--ink:#2a1e16;--mut:#6f5f52;--line:#e3d6c4;--acc:#9a3b1f;--accink:#fff;--hf:'Fraunces',serif;--hw:600;--r:10px;--r2:18px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Geist',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--hf);line-height:1.08;font-weight:var(--hw)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.demo{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo a{text-decoration:underline}
+.nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--hf);font-weight:var(--hw);font-size:24px}
+.nav nav{display:flex;gap:26px;font-size:15px}.nav nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:var(--accink);padding:14px 26px;border-radius:var(--r);font-weight:600;transition:transform .25s,filter .25s;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:72px 24px}
+.hero h1{font-size:clamp(40px,6vw,76px);margin:14px 0 20px}.hero p.l{font-size:19px;color:var(--mut);max-width:520px;margin-bottom:28px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600}
+.hero .pic{border-radius:var(--r2);overflow:hidden;height:560px;position:relative}
+.hero .pic img{width:100%;height:100%;object-fit:cover;animation:zoom 14s ease-out both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.sec{padding:84px 0}.sec.alt{background:var(--alt)}
+.sec h2{font-size:clamp(32px,4.4vw,52px);margin:10px 0 36px}
+.grid3.two{grid-template-columns:repeat(2,1fr)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);overflow:hidden;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -26px #0007}
+.card img{width:100%;height:260px;object-fit:cover}.card .b{padding:20px 22px 24px}
+.card h3{font-size:24px;margin-bottom:6px}.card p{color:var(--mut);font-size:15px}
+.price{font-weight:700;color:var(--acc);font-size:18px;margin-top:10px;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{border-radius:var(--r2);width:100%;height:480px;object-fit:cover}
+.split p{color:var(--mut);margin-bottom:16px;font-size:17px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:10px 56px}
+.mi{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.mi b{font-family:var(--hf);font-size:20px;font-weight:var(--hw)}.mi span.d{display:block;color:var(--mut);font-size:14px;margin-top:2px}.mi em{font-style:normal;font-weight:700;color:var(--acc)}
+.mh{grid-column:1/-1;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-top:18px}
+.form{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:30px;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.form input,.form select,.form textarea{font:inherit;padding:13px 14px;border:1px solid var(--line);border-radius:calc(var(--r) - 2px);background:var(--bg);color:var(--ink)}
+.slots{display:flex;flex-wrap:wrap;gap:8px}.slots button{font:inherit;padding:10px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;transition:.2s}
+.slots button:hover{border-color:var(--acc)}.slots button.on{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.hours{display:grid;gap:6px;color:var(--mut)}.hours b{color:var(--ink)}
+.ok{display:none;background:var(--acc);color:var(--accink);padding:14px 18px;border-radius:var(--r);font-weight:600}
+.ok.show{display:block;animation:pop .4s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.foot{background:#111;color:#bbb;padding:40px 0;font-size:14px}.foot .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:#fff;text-decoration:underline}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease,ease),transform .8s var(--ease,ease)}.js .rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero,.split{grid-template-columns:1fr;gap:28px}.hero{padding:40px 24px}.hero .pic{height:340px;order:-1}.grid3{grid-template-columns:1fr}.menu{grid-template-columns:1fr}.nav nav{display:none}.split img{height:320px}.sec{padding:56px 0}}
+.trust{background:var(--ink);color:var(--bg)}.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust div.t{padding:22px 20px;border-left:1px solid color-mix(in srgb,var(--bg) 22%,transparent);font-size:15px;line-height:1.35}.trust div.t:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font-family:var(--hf);font-weight:var(--hw);font-size:19px;margin-bottom:2px}.trust span{opacity:.72;font-size:13.5px}
+.faq{display:grid;gap:12px;max-width:820px}.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:0 22px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-family:var(--hf);font-weight:var(--hw);font-size:20px}
+.faq summary::-webkit-details-marker{display:none}.faq summary svg{width:20px;height:20px;flex:none;transition:transform .3s;color:var(--acc)}
+.faq details[open] summary svg{transform:rotate(-180deg)}.faq details p{color:var(--mut);padding:0 0 22px;font-size:16px}
+.faq summary:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:6px}
+.steps{list-style:none;padding:0;display:grid;gap:14px}.steps li{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:22px}
+.steps b{flex:none;width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--accink);display:grid;place-items:center;font-family:var(--hf)}.steps h3{font-size:20px;margin-bottom:4px}.steps p{color:var(--mut);margin:0;font-size:15px}
+.hero.bleed{max-width:none;padding:0;min-height:min(78vh,700px);position:relative;display:flex;align-items:center;gap:0;grid-template-columns:none}
+.hero.bleed .pic{position:absolute;inset:0;height:auto;border-radius:0;z-index:0}
+.hero.bleed .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,6,.85) 0%,rgba(10,8,6,.6) 45%,rgba(10,8,6,.1) 100%)}
+.hero.bleed>div:first-child{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:72px 24px;color:#fff}
+.hero.bleed h1{max-width:12ch;color:#fff}.hero.bleed p.l{color:rgba(255,255,255,.86)}.hero.bleed .eyebrow{color:#fff;opacity:.9}
+.hero.bleed .btn{background:#fff;color:#1a1410}.hero.bleed .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.8)}
+h1,h2{letter-spacing:-.02em}.sec p,.hero p.l{max-width:65ch}.price,.mi em{font-variant-numeric:tabular-nums}
+.btn:active{transform:scale(.97)}.card:hover img,.split img:hover{transform:scale(1.03)}.card img,.split img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.card{overflow:hidden}
+.nav nav a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}.nav nav a:hover{background-size:100% 1px}
+@media(max-width:860px){.hero.bleed{min-height:560px;align-items:flex-end}.hero.bleed .pic{order:0;height:auto}.hero.bleed .pic:after{background:linear-gradient(0deg,rgba(10,8,6,.92) 0%,rgba(10,8,6,.7) 60%,rgba(10,8,6,.3) 100%)}.hero.bleed>div:first-child{padding:40px 24px}}
+.fab{display:none}
+.hero .pic .cap{position:absolute;left:16px;bottom:16px;background:var(--bg);color:var(--ink);padding:9px 14px;border-radius:var(--r);font-size:13px;font-weight:600;box-shadow:0 10px 24px -12px #0008}
+@media(max-width:860px){.fab{transform:translateY(160%);transition:transform .3s}.fab.on{transform:none}.trust .wrap{grid-template-columns:1fr 1fr;padding:0 24px}.trust div.t{padding:16px 14px;border-left:0;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}.trust div.t:nth-child(-n+2){border-top:0}.trust div.t:nth-child(odd){padding-left:0}
+.fab{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;text-align:center;box-shadow:0 14px 30px -10px #000a}body{padding-bottom:78px}.nav .btn{display:none}.nav .wrap{height:60px}.hero .btn{display:block;width:100%;text-align:center;margin:0 0 10px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+@media(prefers-color-scheme:dark){:root{--bg:#17120e;--alt:#201913;--card:#241c15;--ink:#f3e9dc;--mut:#b5a595;--line:#3a2e22;--acc:#e0704a}}</style></head><body>
+<div class="demo">Sample site for a fictional business, built by <a href="https://ansygroup.github.io/previews/stashcamp-v3/projects.html">Stash Camp</a>. Nothing here is real and no form is sent.</div>
+<header class="nav"><div class="wrap"><a class="logo" href="#top">Marlow Table</a><nav><a href="#menu">Menu</a><a href="#about">About</a><a href="#book">Reservations</a></nav><a class="btn" href="#book">Reserve</a></div></header>
+<main id="top">
+<div class="wrap hero bleed"><div><span class="eyebrow">Seasonal kitchen · Open Tue to Sun</span><h1>Honest food, cooked slowly.</h1><p class="l">A small dining room with a short menu that changes with the market. Walk in, or hold a table for tonight.</p><a class="btn" href="#book">Reserve a table</a> <a class="btn ghost" href="#menu">See the menu</a></div><div class="pic"><img src="img/restaurant.jpg" alt="Dining room"></div></div>
+<div class="trust"><div class="wrap"><div class="t"><b>Tue to Sun</b><span>Open for dinner</span></div><div class="t"><b>Short menu</b><span>Changes with the market</span></div><div class="t"><b>V and GF marked</b><span>Ask about allergies</span></div><div class="t"><b>Walk in</b><span>Or hold a table</span></div></div></div>
+<section class="sec alt" id="about"><div class="wrap split"><img class="rv" src="img/dish1.jpg" alt="Plated dish"><div class="rv"><span class="eyebrow">About</span><h2>A short menu, done properly.</h2><p>We cook five starters, five mains and three desserts. When something is not at its best, it comes off the menu. Ask us what is good today.</p><p>Vegetarian and gluten-free options are marked on the menu. Tell your server about allergies before ordering.</p></div></div></section>
+<section class="sec" id="menu"><div class="wrap"><span class="eyebrow">Menu</span><h2>This week</h2><div class="menu">
+<div class="mh">Starters</div><div class="mi rv"><div><b>Roasted carrot, whipped feta</b><span class="d">Honey, toasted seeds, herbs</span></div><em>$11</em></div><div class="mi rv"><div><b>Soup of the day</b><span class="d">Ask your server, with house bread</span></div><em>$9</em></div><div class="mi rv"><div><b>Burrata and tomato</b><span class="d">Olive oil, basil, grilled bread</span></div><em>$13</em></div><div class="mi rv"><div><b>Crisp potatoes</b><span class="d">Garlic aioli, sea salt</span></div><em>$8</em></div>
+<div class="mh">Mains</div><div class="mi rv"><div><b>Pan-seared salmon</b><span class="d">Avocado salad, citrus sauce, new potatoes</span></div><em>$26</em></div><div class="mi rv"><div><b>Slow roast chicken</b><span class="d">Root vegetables, pan juices</span></div><em>$24</em></div><div class="mi rv"><div><b>Mushroom risotto (V)</b><span class="d">Parmesan, thyme, butter</span></div><em>$21</em></div><div class="mi rv"><div><b>Market vegetable plate (V, GF)</b><span class="d">Whatever is best this week</span></div><em>$19</em></div>
+<div class="mh">Desserts</div><div class="mi rv"><div><b>Lemon tart</b><span class="d">Crème fraîche</span></div><em>$9</em></div><div class="mi rv"><div><b>Chocolate pot</b><span class="d">Sea salt, olive oil</span></div><em>$9</em></div>
+</div></div></section>
+<section class="sec alt"><div class="wrap"><span class="eyebrow">From the kitchen</span><h2>On the pass</h2><div class="grid3 two">
+<div class="card rv"><img src="img/dish2.jpg" alt="Salmon with avocado salad"><div class="b"><h3>Pan-seared salmon</h3><p>With a bright citrus sauce.</p></div></div>
+<div class="card rv"><img src="img/dish3.jpg" alt="Roasted vegetables"><div class="b"><h3>Market vegetable plate</h3><p>Changes with what arrives that morning.</p></div></div></div></div></section>
+<section class="sec" id="book"><div class="wrap split"><div class="rv"><span class="eyebrow">Reservations</span><h2>Hold a table</h2><div class="hours"><div><b>Tue to Thu</b> 5pm to 10pm</div><div><b>Fri and Sat</b> 5pm to 11pm</div><div><b>Sun</b> 12pm to 8pm</div><div><b>Mon</b> Closed</div><div style="margin-top:10px">12 Sample Street, Anytown (fictional address)</div></div></div>
+<form class="form rv"><label>Name<input required placeholder="Your name"></label><label>Guests<select><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label><label>Date<input type="date"></label><label>Time<input type="hidden" name="slot"></label><div class="slots"><button>5:30pm</button><button>6:30pm</button><button disabled>7:00pm</button><button>7:30pm</button><button>8:30pm</button></div><button class="btn" type="submit">Request table</button><div class="ok">Demo only: in a real site this request would go to the restaurant by email.</div></form></div></section>
+<section class="sec alt"><div class="wrap"><span class="eyebrow">Questions</span><h2>Good to know</h2><div class="faq"><details class="rv"><summary><h3 style="font:inherit">Do you take walk-ins?</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></summary><p>Yes, when a table is free. Reserving keeps one for you.</p></details><details class="rv"><summary><h3 style="font:inherit">Are there vegetarian and gluten-free dishes?</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></summary><p>Yes. They are marked on the menu. Tell your server about any allergy before ordering.</p></details><details class="rv"><summary><h3 style="font:inherit">Does the menu change?</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></summary><p>Weekly, with what the market has.</p></details></div></div></section>
+</main><a class="btn fab" href="#book">Reserve</a>
+<footer class="foot"><div class="wrap"><span>Marlow Table is a made-up business used to show a finished site layout. Photos: Pexels, free licence.</span><span>Want a site like this? <a href="https://ansygroup.github.io/previews/stashcamp-v3/contact.html">Stash Camp</a></span></div></footer>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you take walk-ins?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, when a table is free. Reserving keeps one for you."}}, {"@type": "Question", "name": "Are there vegetarian and gluten-free dishes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. They are marked on the menu. Tell your server about any allergy before ordering."}}, {"@type": "Question", "name": "Does the menu change?", "acceptedAnswer": {"@type": "Answer", "text": "Weekly, with what the market has."}}]}</script><script>
+(function(){var fb=document.querySelector('.fab'),hr=document.querySelector('.hero');if(fb&&hr){var upd=function(){fb.classList.toggle('on',hr.getBoundingClientRect().bottom<0)};addEventListener('scroll',upd,{passive:true});upd()}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+document.querySelectorAll('.slots').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;e.preventDefault();s.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var h=s.parentNode.querySelector('input[name=slot]');if(h)h.value=b.textContent})});
+document.querySelectorAll('form.form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').classList.add('show')})});})();
+</script></body></html>

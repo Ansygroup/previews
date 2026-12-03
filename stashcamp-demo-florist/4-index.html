@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample Neighbourhood Florist - website demo by Stash Camp</title>
+<meta name="description" content="Demo florist website layout by Stash Camp">
+<style>
+:root{--a:#2f6f4f;--b:#5aa37a;--bg:#f7fbf8;--ink:#1f2328;--mut:#5d6670}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-bottom:1px solid #0001;display:flex;gap:22px;align-items:center;padding:14px 5vw}
+nav b{font-size:1.05rem;margin-right:auto;color:var(--a)}
+nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--a)}
+.hero{padding:96px 5vw 84px;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff14}
+.hero:before{width:420px;height:420px;right:-120px;top:-140px}
+.hero:after{width:260px;height:260px;right:18%;bottom:-150px}
+.hero h1{margin:0 0 14px;font-size:clamp(2.1rem,5.5vw,3.6rem);line-height:1.1;letter-spacing:-.02em;max-width:14em}
+.hero p{margin:0 0 28px;font-size:1.15rem;max-width:34em;opacity:.95}
+.btn{display:inline-block;background:#fff;color:var(--a);padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600;margin-right:10px}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff}
+main{max-width:980px;margin:0 auto;padding:12px 5vw 40px}
+section{padding:54px 0 6px}
+h2{font-size:1.8rem;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 1px 3px #0001,0 8px 24px #0000000d;border-top:4px solid var(--a)}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--mut)}
+.price{display:inline-block;margin-top:12px;font-weight:700;color:var(--a)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px #0001,0 8px 24px #0000000d}
+td{padding:14px 20px;border-bottom:1px solid #0000000f}
+tr:last-child td{border-bottom:0}td+td{text-align:right;color:var(--mut)}
+.contact{background:#fff;border-radius:16px;padding:28px;box-shadow:0 1px 3px #0001,0 8px 24px #0000000d;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+.contact .btn{background:var(--a);color:#fff;margin:0}
+.note{margin:26px 0 0;background:#fff7e0;border:1px solid #ecd48a;border-radius:12px;padding:12px 16px;font-size:.92rem}
+.cta{margin-top:54px;background:#111827;color:#fff;border-radius:20px;padding:34px}
+.cta a{color:#fff;text-decoration:underline}
+footer{text-align:center;padding:30px 5vw 46px;color:var(--mut);font-size:.9rem}
+@media(max-width:560px){nav a{display:none}.hero{padding:64px 5vw}}
+</style></head><body>
+<nav><b>Sample Florist</b><a href="#menu">Bouquets</a><a href="#hours">Hours</a><a href="#contact">Contact</a></nav>
+<header class="hero"><h1>Fresh flowers for every occasion</h1><p>Show your bouquets, delivery area and opening hours in one clean page.</p><a class="btn" href="#contact">Order flowers</a><a class="btn o" href="#menu">Bouquets</a></header>
+<main>
+<p class="note"><b>Demo layout by Stash Camp.</b> The business, prices and details on this page are placeholders, not a real business.</p>
+<section id="menu"><h2>Bouquets</h2><p class="sub">Three example bouquets.</p><div class="cards">
+<div class="card"><h3>Seasonal bouquet</h3><p>Describe the mix of flowers.</p><span class="price">Price</span></div>
+<div class="card"><h3>Wedding and events</h3><p>Explain how you plan an order.</p><span class="price">Price</span></div>
+<div class="card"><h3>Same-day delivery</h3><p>State the area and cut-off time.</p><span class="price">Price</span></div>
+</div></section>
+<section id="hours"><h2>Opening hours</h2><p class="sub">Placeholder times.</p><table>
+<tr><td>Monday to Friday</td><td>9:00 to 18:00</td></tr><tr><td>Saturday</td><td>9:00 to 16:00</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></section>
+<section id="contact"><h2>Find us</h2><p class="sub">Address, map, phone and email go here.</p><div class="contact"><div><b>Your address here</b><br>Phone and email (placeholders)</div><a class="btn" href="#contact">Order flowers</a></div></section>
+<section class="cta"><h2 style="color:#fff">Want a page like this?</h2><p>One-page sites start at $40, with a live preview before you decide. Email <a href="mailto:stashcamp@gmail.com">stashcamp@gmail.com</a> or see <a href="https://ansygroup.github.io/previews/stashcamp-services/">the services page</a>.</p></section>
+</main><footer>Demo by Stash Camp. Mobile friendly, no tracking.</footer>
+</body></html>
