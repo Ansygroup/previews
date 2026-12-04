@@ -19,17 +19,17 @@ body{font-family:Inter,system-ui,sans-serif;background:var(--dark);color:#fbf3e8
 a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .disp{font-family:"Archivo Black",Inter,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:.92}
 .mono{font-family:"DM Mono",monospace}
-nav{position:fixed;left:0;right:0;top:0;height:72px;padding:0 clamp(16px,3vw,42px);display:flex;align-items:center;justify-content:space-between;z-index:50;color:#fbf3e8;transition:color .4s,background .4s}
+nav{position:fixed;left:0;right:0;top:0;height:72px;padding:0 clamp(16px,3vw,42px);display:flex;align-items:center;justify-content:space-between;z-index:50;color:#fbf3e8;transition:color .45s var(--ease),background .45s var(--ease)}
 nav.light{color:var(--ink)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.06em;text-decoration:none}
-.brand i{width:34px;height:34px;border-radius:50%;background:#fbf3e8;display:grid;place-items:center;transition:background .4s}
+.brand i{width:34px;height:34px;border-radius:50%;background:#fbf3e8;display:grid;place-items:center;transition:background .45s var(--ease)}
 nav.light .brand i{background:var(--ink)}
-.brand svg{width:20px;height:20px;fill:var(--ink);transition:fill .4s}nav.light .brand svg{fill:#fbf3e8}
-.links{display:flex;gap:6px;padding:5px;border:1.5px solid rgba(255,255,255,.35);border-radius:99px;background:rgba(0,0,0,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:all .4s}
+.brand svg{width:20px;height:20px;fill:var(--ink);transition:fill .45s var(--ease)}nav.light .brand svg{fill:#fbf3e8}
+.links{display:flex;gap:6px;padding:5px;border:1.5px solid rgba(255,255,255,.35);border-radius:99px;background:rgba(0,0,0,.18);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:all .45s var(--ease)}
 nav.light .links{border-color:rgba(29,26,34,.14);background:rgba(255,255,255,.5)}
 .links a{text-decoration:none;font-size:14px;font-weight:500;padding:8px 16px;border-radius:99px;white-space:nowrap}
 .links a.on{background:rgba(255,255,255,.9);color:var(--ink);font-weight:600}
-.cta{background:#fbf3e8;color:var(--ink);padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600;text-decoration:none;transition:all .4s}
+.cta{background:#fbf3e8;color:var(--ink);padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600;text-decoration:none;transition:all .45s var(--ease)}
 nav.light .cta{background:var(--ink);color:#fbf3e8}
 /* dish stage */
 .stage{position:relative;height:300vh}
@@ -65,17 +65,17 @@ nav.light .cta{background:var(--ink);color:#fbf3e8}
 .card{position:relative;border-radius:22px;overflow:hidden;background:#2a1710;aspect-ratio:3/4.2;color:#fbf3e8;transform-style:preserve-3d;opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease),transform .2s}
 .card.vis{opacity:1;transform:none}
 .card .im{position:absolute;inset:0;overflow:hidden}
-.card .im img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;animation:kz 16s ease-in-out infinite alternate;transition:translate .2s;will-change:transform}
+.card .im img{position:absolute;inset:-4%;width:108%;height:108%;object-fit:cover;animation:kz 28s ease-in-out infinite alternate;transition:translate .2s;will-change:transform}
 .card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,5,0,.55),transparent 38%,transparent 55%,rgba(20,5,0,.78))}
 .card h3{position:absolute;left:0;right:0;top:16px;z-index:2;text-align:center;font-family:"Archivo Black";font-size:clamp(17px,1.95vw,29px);line-height:.95;text-transform:uppercase;padding:0 8px}
 .card h3 span{display:block}
 .card .tg{position:absolute;left:12px;bottom:12px;z-index:2;font:500 10px "DM Mono";letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.5);padding:6px 9px;border-radius:99px}
-@keyframes kz{from{scale:1.02}to{scale:1.14}}
+@keyframes kz{from{scale:1.02}to{scale:1.07}}
 .note{margin-top:20px;font:400 13px/1.5 "DM Mono";color:rgba(29,26,34,.7)}
 .kitchen{margin-top:56px}.kt{font:500 13px "DM Mono";letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
 .kr{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.25vw,18px)}
 .kc{overflow:hidden;border-radius:16px;aspect-ratio:3/2;will-change:transform}
-.kc img{width:100%;height:100%;object-fit:cover;display:block;animation:kz 14s ease-in-out infinite alternate;transition:translate .2s}
+.kc img{width:100%;height:100%;object-fit:cover;display:block;animation:kz 28s ease-in-out infinite alternate;transition:translate .2s}
 /* footer */
 footer{background:var(--dark);padding:46px clamp(16px,3.4vw,50px) 60px}
 .ph4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -101,7 +101,13 @@ footer{background:var(--dark);padding:46px clamp(16px,3.4vw,50px) 60px}
  footer{padding-bottom:110px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-img[src*="rigatoni"]{object-position:82% 18%}.bigcta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}.bigcta h2{font:400 clamp(28px,4vw,56px)/1 "Archivo Black";text-transform:uppercase;flex:1 1 100%;color:#fbf3e8}.bigcta a{background:#fbf3e8;color:#1d1a22;padding:16px 28px;border-radius:99px;font:600 16px "DM Mono";text-decoration:none}.bigcta span{font:400 13px "DM Mono";color:rgba(248,242,234,.78)}</style>
+img[src*="rigatoni"]{object-position:82% 18%}.bigcta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}.bigcta h2{font:400 clamp(28px,4vw,56px)/1 "Archivo Black";text-transform:uppercase;flex:1 1 100%;color:#fbf3e8}.bigcta a{background:#fbf3e8;color:#1d1a22;padding:16px 28px;border-radius:99px;font:600 16px "DM Mono";text-decoration:none}.bigcta span{font:400 13px "DM Mono";color:rgba(248,242,234,.78)}.ct{display:flex;align-items:center;gap:6px}.ct i{display:block;width:8px;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden;transition:width .45s var(--ease)}.ct i.on{width:34px}.ct i b{display:block;height:100%;background:#fbf3e8;transform:scaleX(0);transform-origin:left}.ct span{margin-left:8px}
+.cta{transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .45s var(--ease),color .45s var(--ease)}.cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.28)}.cta:active{transform:scale(.95);transition-duration:.1s}
+.links a{transition:background .3s var(--ease),color .3s var(--ease),transform .2s var(--ease)}.links a:hover{transform:translateY(-1px)}.links a:active{transform:scale(.94)}
+.cta:focus-visible,.links a:focus-visible,.bigcta a:focus-visible{outline:2px solid #fbf3e8;outline-offset:3px}
+.bigcta a{transition:transform .3s var(--ease),box-shadow .3s var(--ease)}.bigcta a:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.4)}.bigcta a:active{transform:scale(.96)}
+@media(hover:hover){.card:hover .im img{scale:1.12}.card:hover h3{letter-spacing:.01em}}.card h3{transition:letter-spacing .5s var(--ease)}.card:active{scale:.985}.card{transition:opacity .8s var(--ease),transform .2s,scale .2s var(--ease)}
+</style>
 </head>
 <body>
 <nav id="nav"><a class="brand" href="#top"><i><svg viewBox="0 0 36 36"><path d="M12 10v7c0 2 1.2 3.2 3 3.4V28h2V20.4c1.8-.2 3-1.4 3-3.4v-7h-1.6v6h-1V10h-1.6v6h-1v-6zM24.5 10c-1.8 1.6-2.8 4.2-2.8 7 0 1.8.8 3 2 3.4V28h2V10z"/></svg></i><span>GIANDO</span></a>
@@ -135,14 +141,14 @@ const topEl=$('#top');
 /* stages */
 const stages=DISHES.map((d,i)=>{
  const s=document.createElement('section');s.className='stage';s.dataset.i=i;
- s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}.jpg)"></div><div class="ph"><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">0${i+1} / 05</div><div class="tag">Illustration</div></div>`;
+ s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}.jpg)"></div><div class="ph"><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">${[0,1,2,3,4].map(k=>`<i class="${k==i?"on":""}">${k==i?"<b></b>":""}</i>`).join("")}<span>0${i+1}/05</span></div><div class="tag">Illustration</div></div>`;
  if(i)s.querySelector('h1').outerHTML=s.querySelector('h1').outerHTML.replace('h1','h2').replace('h1','h2');
  topEl.appendChild(s);
  const t=s.querySelector('.ttl');let ci=0;const chars=[];
  d.n.toUpperCase().split(' ').forEach(w=>{const wd=document.createElement('span');wd.className='w';[...w].forEach(ch=>{const sp=document.createElement('span');sp.className='c';sp.textContent=ch;wd.appendChild(sp);chars.push(sp)});t.appendChild(wd)});
  const cv=s.querySelector('.cv'),cx=cv.getContext('2d');
  const P=Array.from({length:40},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*3,s:.02+Math.random()*.05,a:Math.random()*6}));
- return {s,pin:s.querySelector('.pin'),bg:s.querySelector('.bgl'),ph:s.querySelector('.ph'),im:s.querySelector('.ph img'),chars,cv,cx,P,t0:null,seen:false};
+ return {s,pin:s.querySelector('.pin'),bg:s.querySelector('.bgl'),ph:s.querySelector('.ph'),im:s.querySelector('.ph img'),chars,cv,cx,P,t0:null,bar:s.querySelector('.ct b'),seen:false};
 });
 function sizeCv(){stages.forEach(o=>{o.cv.width=innerWidth;o.cv.height=innerHeight})}sizeCv();addEventListener('resize',sizeCv);
 /* room */
@@ -154,7 +160,7 @@ DISHES.forEach((d,i)=>{const e=document.createElement('div');e.className='card';
 const kr=$('#kr');['g2','g3','plate_of_food'].forEach((n,i)=>{const e=document.createElement('div');e.className='kc';e.innerHTML=`<img src="img/${n}.jpg" alt="Food at Giando on the Water" loading="lazy" style="animation-delay:${-i*4}s">`;kr.appendChild(e)});
 $('#ph4').innerHTML=['g11','g10','g2','g9'].map(n=>`<img src="img/${n}.jpg" alt="Giando on the Water, Brooklyn" loading="lazy">`).join('');
 function tilt(el,im,deg,mv){el.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transition='transform .15s';el.style.transform=`perspective(900px) rotateX(${-y*deg}deg) rotateY(${x*deg}deg)`;im.style.translate=`${-x*mv}px ${-y*mv*.7}px`});el.addEventListener('pointerleave',()=>{el.style.transition='transform .5s';el.style.transform='';im.style.translate=''})}
-$$('.card').forEach(e=>tilt(e,$('img',e),10,18));$$('.kc').forEach(e=>tilt(e,$('img',e),10,18));
+$$('.card').forEach(e=>tilt(e,$('img',e),4,8));$$('.kc').forEach(e=>tilt(e,$('img',e),4,8));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
 $$('.card').forEach(e=>io.observe(e));io.observe($('#mh'));
 /* nav state */
@@ -168,13 +174,13 @@ function frame(now){requestAnimationFrame(frame);
  stages.forEach((o,i)=>{const r=o.s.getBoundingClientRect();if(r.bottom<-50||r.top>innerHeight+50)return;
   const p=c(-r.top/(r.height-innerHeight));const a=c(p/.7);const inK=c(1-(p-.62)/.38);
   if(o.t0===null){o.t0=now}
-  const ld=c((now-o.t0)/1300);
-  o.ph.style.transform=`scale(${1+a*.14}) translateY(${-a*4}%)`;o.im.style.transform=`translateY(${-a*6}%) scale(${1+a*.07})`;
-  o.bg.style.transform=`scale(${1.12+a*.12}) translateY(${a*7}%)`;
+  const ld=c((now-o.t0-350)/1300);
+  const ea=ease(a);o.ph.style.transform=`scale(${1+ea*.1}) translateY(${-ea*3}%)`;o.im.style.transform=`translateY(${-ea*4}%) scale(${1+ea*.05})`;if(o.bar)o.bar.style.transform=`scaleX(${p})`;
+  o.bg.style.transform=`scale(${1.12+ease(c((p-.08)/.7))*.08}) translateY(${ease(c((p-.08)/.7))*4}%)`;
   o.chars.forEach((s,k)=>{const e=RM?1:c(ld*2-k/o.chars.length);const out=c((p-.55)/.25);s.style.opacity=e*(1-out);s.style.transform=`translateY(${(1-e)*70-out*40}px)`});
   o.pin.style.opacity=1;
   /* draw dust only for the visible stage */
-  const {cx,P,cv}=o;cx.clearRect(0,0,cv.width,cv.height);if(!RM){cx.fillStyle='rgba(255,236,210,.55)';P.forEach(q=>{q.y-=q.s/60;q.a+=.01;if(q.y<-.05)q.y=1.05;const x=(q.x+Math.sin(q.a)*.02-p*.1*q.r*.3)*cv.width;cx.globalAlpha=.25+.3*Math.sin(q.a);cx.beginPath();cx.arc(x,q.y*cv.height,q.r*(1+p),0,6.3);cx.fill()})}
+  const {cx,P,cv}=o;cx.clearRect(0,0,cv.width,cv.height);if(!RM){cx.fillStyle='rgba(255,236,210,.55)';P.forEach(q=>{q.y-=q.s/60;q.a+=.01;if(q.y<-.05)q.y=1.05;const x=(q.x+Math.sin(q.a)*.02-p*.1*q.r*.3)*cv.width;cx.globalAlpha=.12+.1*Math.sin(q.a);cx.beginPath();cx.arc(x,q.y*cv.height,q.r*(1+p),0,6.3);cx.fill()})}
  });
  const rr=room.getBoundingClientRect();
  if(rr.bottom>-50&&rr.top<innerHeight+50){
