@@ -1,22 +1,144 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sample Law Firm - sample website by Stash Camp</title><meta name="description" content="Sample law firm website layout.">
-<style>:root{--ink:#1d2430;--mut:#5d6675;--acc:#1e3a5f;--bg:#f5f7fa;--line:#dde2ea;--card:#fff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
-.banner{background:#1d2430;color:#fff;font-size:13px;text-align:center;padding:9px 14px}.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
-header{flex-wrap:wrap;gap:8px;display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;font-size:20px;white-space:nowrap}.brand span{color:var(--acc)}
-nav a{margin-left:14px;white-space:nowrap;color:var(--mut);text-decoration:none;font-size:14px}.hero{padding:56px 0 44px;display:grid;gap:28px}
-.kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);font-weight:700;margin:0 0 10px}
-h1{font-size:clamp(30px,5.4vw,46px);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--acc)}
-.lede{color:var(--mut);max-width:520px;font-size:17px;margin:0 0 22px}.btn{display:inline-block;background:var(--acc);color:#fff;padding:13px 26px;border-radius:999px;font-weight:700;text-decoration:none}
-section{padding:40px 0;border-top:1px solid var(--line)}h2{font-size:clamp(23px,3.4vw,30px);margin:0 0 18px}
-.grid{display:grid;gap:16px;grid-template-columns:1fr}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut);font-size:15px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}footer{padding:26px 0 40px;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
-@media(min-width:760px){.hero{grid-template-columns:1.2fr .8fr;align-items:center}.grid{grid-template-columns:repeat(3,1fr)}}</style></head><body>
-<div class="banner">Sample layout by Stash Camp. The business name, services and contact details below are placeholders, not a real business.</div>
-<div class="wrap"><header><div class="brand">Sample <span>Legal</span></div><nav><a href="#s">Practice areas</a><a href="#v">Approach</a><a href="#c">Contact</a></nav></header>
-<div class="hero"><div><p class="kick">Law firm · Your city</p><h1>Plain answers before <em>you</em> pick up the phone.</h1><p class="lede">Practice areas, who handles what, how a first conversation works and how to get in touch, laid out clearly.</p><a class="btn" href="#c">Send an enquiry</a></div>
-<div class="box"><h3 style="margin:0 0 6px">First enquiry</h3><p style="margin:0;color:var(--mut)">Short form and phone number sit here. Regulatory details and firm registration go in the footer.</p></div></div>
-<section id="s"><h2>Practice areas</h2><div class="grid"><div class="card"><h3>Property</h3><p>Placeholder description.</p></div><div class="card"><h3>Family</h3><p>Placeholder description.</p></div><div class="card"><h3>Business</h3><p>Placeholder description.</p></div></div></section>
-<section id="v"><h2>How it works</h2><div class="box"><p style="margin:0">1. You send an enquiry. 2. The firm replies. 3. You agree next steps. (Placeholder process.)</p></div></section>
-<section id="c"><h2>Contact</h2><div class="box"><p style="margin:0">Your phone, email and address go here. A map and an enquiry form can sit next to them.</p></div></section>
-<footer>Concept sample by Stash Camp, one-page sites for small businesses. Placeholder content.</footer></div></body></html>
+<title>Harper &amp; Vale Law | Demo site by Stash Camp</title><meta name="robots" content="noindex">
+<meta name="description" content="Harper & Vale is a sample law firm website built by Stash Camp to show a finished local-business site. Nothing here is real.">
+<meta name="theme-color" content="#1c2b3a">
+<style>
+:root{--bg:#f7f6f3;--alt:#ecebe5;--card:#fff;--ink:#1c2b3a;--mut:#5b6672;--line:#dcd9d0;--acc:#8a6d3b;--acc2:#1c2b3a;--r:6px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:ui-sans-serif,system-ui,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.demo{background:#1c2b3a;color:#e9e6df;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo a{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);font-size:13.5px;color:var(--mut)}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 24px;flex-wrap:wrap}
+.top b{color:var(--ink)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(247,246,243,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-family:Georgia,serif;font-size:21px;font-weight:700;letter-spacing:.01em}
+.logo span{color:var(--acc)}
+.nav nav{display:flex;gap:24px;font-size:15px}
+.nav nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc2);color:#fff;padding:14px 24px;border-radius:var(--r);font-weight:600;border:0;cursor:pointer;font-size:15.5px;font-family:inherit}
+.btn:hover{filter:brightness(1.15)}.btn.gold{background:var(--acc)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{padding:76px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,4.8vw,56px);margin:14px 0 18px}
+.hero p.lead{font-size:18px;color:var(--mut);max-width:540px;margin-bottom:26px}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
+.side{border-top:3px solid var(--acc)}
+.side h3{font-size:19px;margin-bottom:10px}
+.side ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mut)}
+.side li:before{content:'-';color:var(--acc);margin-right:8px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;font-size:14.5px;color:var(--mut)}
+.strip b{display:block;color:var(--ink);font-family:Georgia,serif;font-size:20px}
+section{padding:66px 0}
+h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:34px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid .card h3{font-size:19px;margin-bottom:8px}
+.grid .card p{color:var(--mut);font-size:15px}
+.alt{background:var(--alt)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+ul.checks{list-style:none;display:grid;gap:10px;font-size:16px}
+ul.checks li:before{content:'✓';color:var(--acc);font-weight:700;margin-right:10px}
+blockquote{border-left:2px solid var(--acc);padding-left:18px;font-family:Georgia,serif;font-size:18px;color:#2b3a49}
+cite{display:block;margin-top:8px;font-family:inherit;font-size:14px;font-style:normal;color:var(--mut)}
+.faq{display:grid;gap:14px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.faq summary{cursor:pointer;font-weight:600;font-size:16px}
+.faq p{color:var(--mut);font-size:15px;margin-top:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
+label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:var(--r);font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(138,109,59,.3);border-color:var(--acc)}
+footer{background:#1c2b3a;color:#c8cdd4;padding:46px 0 34px;font-size:14px}
+footer a{color:#d9c9a8}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.small{font-size:12px;color:#8d97a3;margin-top:24px;border-top:1px solid #2e3f50;padding-top:16px}
+@media(max-width:860px){.hero .wrap,.two,.fgrid,.grid,.strip{grid-template-columns:1fr}.nav nav{display:none}}
+</style></head><body>
+<div class="demo">Sample website by <a href="https://ansygroup.github.io/previews/stashcamp-v3/">Ansy Group</a> - a fictional law firm, built to show what we deliver. Nothing here is real.</div>
+<div class="top"><div class="wrap"><span>Free 20 minute consultation</span><span>Call <b>(555) 010-0177</b> - Mon to Fri, 8:30 to 18:00</span></div></div>
+<header class="nav"><div class="wrap">
+<div class="logo">Harper <span>&amp;</span> Vale</div>
+<nav><a href="#practice">Practice areas</a><a href="#firm">The firm</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Book a consultation</a>
+</div></header>
+<div class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Family, property and small business law</p>
+<h1>Plain answers, before you pay for anything.</h1>
+<p class="lead">We take on the cases that keep families and small businesses up at night, and we tell you honestly whether you need a lawyer at all.</p>
+<a class="btn" href="#contact">Book a free consultation</a>
+<a class="btn ghost" href="tel:+15550100177" style="margin-left:10px">Call the office</a>
+</div>
+<div class="card side">
+<h3>What happens when you call</h3>
+<ul><li>A 20 minute call with a solicitor, free</li><li>A written fee estimate before work starts</li><li>One named person handling your file</li><li>Plain English, not letters full of Latin</li></ul>
+</div>
+</div></div>
+<div class="wrap"><div class="strip">
+<div><b>1996</b>practising since</div>
+<div><b>4.9</b>average client review</div>
+<div><b>2</b>offices, one team</div>
+</div></div>
+<section id="practice"><div class="wrap">
+<h2>What we handle</h2>
+<p class="sub">Focused practice areas, so you get a lawyer who does this every week rather than once a year.</p>
+<div class="grid">
+<div class="card"><h3>Family and divorce</h3><p>Separation, finances and arrangements for children, handled without turning it into a fight.</p></div>
+<div class="card"><h3>Property and conveyancing</h3><p>Buying, selling and transfers, with a fixed fee quoted up front.</p></div>
+<div class="card"><h3>Wills and probate</h3><p>Wills, powers of attorney and estate administration from start to finish.</p></div>
+<div class="card"><h3>Small business</h3><p>Contracts, leases, shareholder agreements and the disputes that follow.</p></div>
+<div class="card"><h3>Employment</h3><p>Settlement agreements, unfair dismissal and advice before you sign anything.</p></div>
+<div class="card"><h3>Disputes</h3><p>Neighbour disputes, debt recovery and letters that get a response.</p></div>
+</div></div></section>
+<section class="alt" id="firm"><div class="wrap two">
+<div>
+<p class="eyebrow">The firm</p>
+<h2>Two offices, four lawyers, no call centre.</h2>
+<p class="sub">Harper &amp; Vale has been advising families and small businesses since 1996. When you call, you reach the person dealing with your file, not a queue.</p>
+<ul class="checks"><li>A named lawyer on every file</li><li>Written fee estimate before we start</li><li>Fixed fees on conveyancing and wills</li><li>Home and hospital visits by arrangement</li></ul>
+</div>
+<div>
+<blockquote>"They explained a complicated estate in one meeting and charged exactly what they quoted. I have already sent two friends to them."
+<cite>Client, probate matter</cite></blockquote>
+<blockquote style="margin-top:22px">"Straight with me from day one, including telling me when I did not need them."
+<cite>Client, employment matter</cite></blockquote>
+</div>
+</div></section>
+<section id="faq"><div class="wrap">
+<h2>Questions people ask before they call</h2>
+<p class="sub">If yours is not here, ask it in the form and we will answer it, no charge.</p>
+<div class="faq">
+<details open><summary>How much will it cost?</summary><p>Fixed fees for conveyancing, wills and probate. For everything else you get a written estimate after the free consultation, and we tell you before any cost goes above it.</p></details>
+<details><summary>Do I need to come to the office?</summary><p>Not always. Most first meetings happen by phone or video, and documents can be signed electronically.</p></details>
+<details><summary>How long does probate take?</summary><p>Straightforward estates usually take three to six months. We give you a realistic date at the first meeting rather than an optimistic one.</p></details>
+</div>
+</div></section>
+<section><div class="wrap two" id="contact">
+<div>
+<h2>Book a free 20 minute consultation</h2>
+<p class="sub">Tell us what is going on and we will call you back the same working day. This demo form does not send anything.</p>
+<p class="sub" style="margin-top:6px">Office <a href="tel:+15550100177" style="color:var(--acc);font-weight:700">(555) 010-0177</a><br>18 Chancery Row, Springfield<br>Mon to Fri, 8:30 to 18:00</p>
+</div>
+<form onsubmit="event.preventDefault();this.querySelector('.done').hidden=false;">
+<label for="n">Name</label><input id="n" required placeholder="Your name">
+<label for="p">Phone</label><input id="p" type="tel" required placeholder="(555) 000-0000">
+<label for="e">Email</label><input id="e" type="email" placeholder="you@example.com">
+<label for="m">What do you need help with?</label><select id="m"><option>Family or divorce</option><option>Property or conveyancing</option><option>Wills and probate</option><option>Small business</option><option>Employment</option><option>Something else</option></select>
+<label for="d">Briefly, what has happened?</label><textarea id="d" rows="3" placeholder="A sentence or two is enough"></textarea>
+<button class="btn gold" type="submit" style="margin-top:18px;width:100%">Request a callback</button>
+<p class="done" hidden style="margin-top:12px;color:var(--acc);font-weight:700">Demo only. In the live site this reaches the firm's inbox.</p>
+</form>
+</div></section>
+<footer><div class="wrap"><div class="fgrid">
+<div><div class="logo" style="color:#fff">Harper <span>&amp;</span> Vale</div><p style="margin-top:10px;color:#8d97a3">18 Chancery Row, Springfield<br>(555) 010-0177<br>office@harpervale.example</p></div>
+<div><p style="color:#fff;font-weight:600;margin-bottom:8px">Practice</p><a href="#practice">Family</a><br><a href="#practice">Property</a><br><a href="#practice">Wills</a></div>
+<div><p style="color:#fff;font-weight:600;margin-bottom:8px">Firm</p><a href="#firm">About</a><br><a href="#faq">Questions</a><br><a href="#contact">Contact</a></div>
+</div><p class="small">Sample site for demonstration only. Fictional firm, fictional reviews. Built by Ansy Group. Nothing here is legal advice.</p></div></footer>
+</body></html>
