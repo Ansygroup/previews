@@ -195,7 +195,7 @@ function frame(now){requestAnimationFrame(frame);
  });
  const rr=room.getBoundingClientRect();
  if(rr.bottom>-50&&rr.top<innerHeight+50){
-  const p=c(-rr.top/(rr.height-innerHeight));const open=c(p/.12);rp.style.clipPath=MQ.matches?`circle(${45+ease(open)*105}% at 50% 55%)`:(()=>{const k=.55+.45*ease(open),w=Math.min(960,innerWidth*.8)*k,h=w*2/3,l=(innerWidth-w)/2,t=innerHeight*.52-h/2;return `inset(${t}px ${l}px ${innerHeight-t-h}px ${l}px round 28px)`})();
+  const p=c(-rr.top/(rr.height-innerHeight));const open=c(p/.12);rp.style.clipPath=MQ.matches?`circle(${45+ease(open)*105}% at 50% 55%)`:(()=>{const k=.88+.12*ease(open),w=Math.min(960,innerWidth*.8)*k,h=w*2/3,l=(innerWidth-w)/2,t=innerHeight*.52-h/2;return `inset(${t}px ${l}px ${innerHeight-t-h}px ${l}px round 28px)`})();
   const seg=c((p-.2)/.8)*3,idx=Math.min(2,Math.floor(seg)),f=seg-idx;
   rimgs.forEach((im,k)=>{let o=0;if(k===idx)o=1-c((f-.8)/.2)*(idx<2?1:0);else if(k===idx+1)o=c((f-.8)/.2);else if(k<idx)o=0;im.style.opacity=o;im.style.transform=`scale(${1.2-(k===idx?f:k===idx+1?0:1)*.15}) translateY(${(k===idx?-f:0)*3}%)`});
   if(idx!==rtIdx&&!(f>.85&&idx<2))setRt(idx);
