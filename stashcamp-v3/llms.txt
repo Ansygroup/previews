@@ -1,0 +1,39 @@
+# Stash Camp
+
+> Stash Camp is a small web studio that builds fast, mobile-first websites and ready-to-run SEO blogs for local businesses in the US and Europe. Work happens by email. Websites are quoted by size; SEO blog packages have fixed prices.
+
+## Services and prices
+
+- [Websites](https://ansygroup.github.io/previews/stashcamp-v3/services.html): a clear, fast site that works on a phone - what you offer, where you are, how customers reach you. Quoted by size, price sent after a short brief.
+- [SEO blog - Starter, $95](https://ansygroup.github.io/previews/stashcamp-v3/services.html): about 5,000 words (around 5 posts), blog setup, Google Search Console connection.
+- [SEO blog - Growth, $165](https://ansygroup.github.io/previews/stashcamp-v3/services.html): about 10,000 words (around 10 posts), cover images, full setup.
+- [SEO blog - Complete, $265](https://ansygroup.github.io/previews/stashcamp-v3/services.html): about 15,000 words (around 15 posts), cover images, complete setup.
+- Stash Camp does not promise rankings or traffic numbers. It delivers the content and setup described.
+
+## Pages
+
+- [Home](https://ansygroup.github.io/previews/stashcamp-v3/): what Stash Camp does and who it is for.
+- [Services](https://ansygroup.github.io/previews/stashcamp-v3/services.html): website work and the three fixed-price SEO blog packages.
+- [Projects](https://ansygroup.github.io/previews/stashcamp-v3/projects.html): four finished demo sites for made-up local businesses - restaurant, bakery, dentist, barber - free to open and try.
+- [Articles](https://ansygroup.github.io/previews/stashcamp-v3/articles.html): sample articles from the blog packages.
+- [About](https://ansygroup.github.io/previews/stashcamp-v3/about.html): who runs the studio and how it works.
+- [Contact](https://ansygroup.github.io/previews/stashcamp-v3/contact.html): how to start a project.
+
+## Common questions
+
+### How much does an SEO blog cost?
+Starter is $95 for about 5,000 words (around 5 posts), Growth is $165 for about 10,000 words (around 10 posts), and Complete is $265 for about 15,000 words (around 15 posts). All three include blog setup and the Google Search Console connection.
+
+### How much does a website cost?
+Websites are quoted by size. You send a short brief - the business, the pages you need, anything you already have - and get back a plan and a price.
+
+### Who is it for?
+Local businesses in the US and Europe: restaurants, bakeries, dentists, coffee shops, barbers and similar. Demo sites for each are public on the Projects page.
+
+### How do I start?
+Email stashcamp@gmail.com with your business, your current website if you have one, and what you need.
+
+## Contact
+
+- Email: stashcamp@gmail.com
+- Language: English (site also offers an Arabic reading toggle)
