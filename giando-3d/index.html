@@ -128,6 +128,11 @@ body.dragging,body.dragging .arc{cursor:grabbing;user-select:none;-webkit-user-s
 .add{position:absolute;right:calc(var(--w)*16);bottom:calc(var(--w)*15);width:max(34px,calc(var(--w)*44));height:max(34px,calc(var(--w)*44));border-radius:50%;background:var(--dark);border:2px solid #fff;display:grid;place-items:center;transform:translateZ(40px);transition:scale .2s}
 .add:hover{scale:1.1}
 .add svg{width:45%;height:45%;stroke:#fff;stroke-width:2;stroke-linecap:round}
+.note{margin-top:calc(var(--w)*22);font:400 max(12px,calc(var(--w)*13))/1.5 "DM Mono";color:rgba(29,26,34,.7)}
+.kitchen{margin-top:calc(var(--w)*56)}
+.k-t{font-size:max(12px,calc(var(--w)*13));letter-spacing:.1em;text-transform:uppercase;margin-bottom:calc(var(--w)*16)}
+.k-row{display:grid;grid-template-columns:repeat(3,calc(var(--w)*330));gap:calc(var(--w)*18)}
+.k-row img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:calc(var(--w)*16);display:block}
 /* builder */
 #range{position:relative;background:var(--dark);color:var(--cream);min-height:100svh;overflow:hidden;padding:max(calc(var(--w)*92),calc((100vh - var(--w)*540)/2)) calc(var(--w)*50) 0}
 .b-h{font-size:calc(var(--w)*72.5);line-height:.93;position:relative;z-index:1}
@@ -216,6 +221,7 @@ body.dragging,body.dragging .arc{cursor:grabbing;user-select:none;-webkit-user-s
  .th .ring{width:20px;height:20px;right:-4px;top:-4px}
  #buy{width:100%;height:50px;font-size:15px;margin-top:26px}
  .foot{margin:56px -18px 0;padding:34px 18px 100px}
+ .k-row{grid-template-columns:repeat(3,1fr);gap:8px}.k-row img{aspect-ratio:1;border-radius:12px}
  .photos{grid-template-columns:repeat(2,1fr);gap:10px}.photos img{border-radius:12px}
  .f-row{flex-direction:column;gap:14px;font-size:12px}
  .disc{font-size:12px}

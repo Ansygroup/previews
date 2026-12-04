@@ -90,7 +90,10 @@ const Shop = ({ addOne }) => html`<section id="shop">
     <h3 class="disp">${d.name.split(/ (.*)/s).slice(0, 2).map((t, j) => html`<span key=${j} style=${{ display: 'block' }}>${t}</span>`)}</h3>
     <div class="pk" data-d=${i}></div>
     <div class="meta">Fine dining menu</div>
-    <button class="add" aria-label=${`Add ${d.name} to my table`} onClick=${e => addOne(i, e.currentTarget.parentElement.querySelector('.pk'))}><svg viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12"/></svg></button></div>`)}</div></section>`;
+    <button class="add" aria-label=${`Add ${d.name} to my table`} onClick=${e => addOne(i, e.currentTarget.parentElement.querySelector('.pk'))}><svg viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12"/></svg></button></div>`)}</div>
+  <p class="note">Plate names are from the restaurant's fine dining menu. The 3D plates are illustrations of those names, not photos of their food.</p>
+  <div class="kitchen"><p class="mono k-t">From their kitchen (photos from giandoonthewater.com)</p>
+    <div class="k-row">${['g2', 'g3', 'plate_of_food'].map(n => html`<img key=${n} src=${`img/${n}.jpg`} alt="Food at Giando on the Water" loading="lazy"/>`)}</div></div></section>`;
 
 const SLOTPOS = [[50.2, 37], [34.8, 59.3], [64.8, 59.3]];
 const Builder = ({ addTrio, selRef }) => {
