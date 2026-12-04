@@ -110,6 +110,11 @@ img[src*="rigatoni"]{object-position:82% 18%}.bigcta{margin-top:34px;display:fle
 nav::before{content:'';position:absolute;left:0;right:0;top:0;height:120px;background:linear-gradient(rgba(12,6,4,.55),transparent);pointer-events:none;z-index:-1;transition:opacity .45s var(--ease)}nav.light::before{opacity:0}
 .links a{min-height:44px;display:inline-flex;align-items:center}.cta{min-height:44px;display:inline-flex;align-items:center}.bigcta a{min-height:48px;display:inline-flex;align-items:center}
 @media(max-width:700px){.links a{padding:0 14px}}
+
+.stage+.stage{margin-top:-100svh}
+.stage .pin{will-change:opacity}
+@media(min-width:820px){.ph{top:calc(72px + 3vh + 30px);margin-top:0;width:min(1100px,92vw,calc((100svh - 72px - 3vh - 350px)*1.5));margin-left:calc(min(1100px,92vw,calc((100svh - 72px - 3vh - 350px)*1.5))/-2)}}
+nav.solid{background:rgba(15,10,8,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 </style>
 </head>
 <body>
@@ -167,7 +172,7 @@ $$('.card').forEach(e=>tilt(e,$('img',e),4,8));$$('.kc').forEach(e=>tilt(e,$('im
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
 $$('.card').forEach(e=>io.observe(e));io.observe($('#mh'));
 /* nav state */
-const nav=$('#nav');function navUpd(){const ids=['top','room','menu','foot'];let act='top';ids.forEach(id=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.4)act=id});$$('#links a').forEach(a=>a.classList.toggle('on',a.dataset.s===act));nav.classList.toggle('light',act==='menu')}
+const nav=$('#nav');function navUpd(){nav.classList.toggle('solid',$('#foot').getBoundingClientRect().top<64);const ids=['top','room','menu','foot'];let act='top';ids.forEach(id=>{if($('#'+id).getBoundingClientRect().top<innerHeight*.4)act=id});$$('#links a').forEach(a=>a.classList.toggle('on',a.dataset.s===act));nav.classList.toggle('light',act==='menu')}
 /* loop */
 let rtIdx=-1;
 function setRt(i){rt.innerHTML=ROOM[i].join('<br>').replace(/&/g,'&amp;');rtIdx=i}
@@ -178,10 +183,10 @@ function frame(now){requestAnimationFrame(frame);
   const p=c(-r.top/(r.height-innerHeight));const a=c(p/.7);const inK=c(1-(p-.62)/.38);
   if(o.t0===null){o.t0=now}
   const ld=c((now-o.t0-350)/1300);
-  const ea=ease(a);o.ph.style.transform=`scale(${1+ea*.1}) translateY(${-ea*3}%)`;o.im.style.transform=`translateY(${-ea*4}%) scale(${1+ea*.05})`;if(o.bar)o.bar.style.transform=`scaleX(${p})`;
+  const ea=ease(a);o.ph.style.transform=`scale(${1+ea*.04}) translateY(${-ea*3}%)`;o.im.style.transform=`translateY(${-ea*4}%) scale(${1+ea*.05})`;if(o.bar)o.bar.style.transform=`scaleX(${p})`;
   o.bg.style.transform=`scale(${1.12+ease(c((p-.08)/.7))*.08}) translateY(${ease(c((p-.08)/.7))*4}%)`;
   o.chars.forEach((s,k)=>{const e=RM?1:c(ld*2-k/o.chars.length);const out=c((p-.9)/.1);s.style.opacity=e*(1-out);s.style.transform=`translateY(${(1-e)*70-out*40}px)`});
-  o.pin.style.opacity=1;
+  o.pin.style.opacity=i>0?ease(c(p/.1)):1;
   /* draw dust only for the visible stage */
   const {cx,P,cv}=o;cx.clearRect(0,0,cv.width,cv.height);if(!RM){cx.fillStyle='rgba(255,236,210,.55)';P.forEach(q=>{q.y-=q.s/60;q.a+=.01;if(q.y<-.05)q.y=1.05;const x=(q.x+Math.sin(q.a)*.02-p*.1*q.r*.3)*cv.width;cx.globalAlpha=.12+.1*Math.sin(q.a);cx.beginPath();cx.arc(x,q.y*cv.height,q.r*(1+p),0,6.3);cx.fill()})}
  });
