@@ -330,3 +330,4 @@ body.is-ar .kicker span{transform-origin:100% 50%}
 .sc-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 #sc-quote .hint{min-height:1.4em}
 #sc-quote button[disabled]{opacity:.6;cursor:progress}
+#sc-quote{max-width:680px}
