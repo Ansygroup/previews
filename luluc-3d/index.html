@@ -87,6 +87,12 @@ nav.ondark{color:var(--cream)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;font-size:14px;line-height:1.8;color:rgba(247,242,232,.82)}
 .cols b{display:block;color:var(--cream);font-weight:600;margin-bottom:6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
 footer{padding:34px clamp(16px,5vw,70px) 110px;background:var(--ink);color:rgba(247,242,232,.55);font-size:11.5px;line-height:1.7;max-width:80ch}
+@media(min-width:821px){
+ .ph{top:41%;width:auto;height:min(56vh,600px)}
+ .ttl{bottom:9vh}
+ .pr{bottom:4.5vh}
+ .ct{bottom:4.5vh}
+}
 @media(max-width:640px){
  .ph{width:86vw;aspect-ratio:3/4;top:44%}
  .ttl{bottom:14vh}
