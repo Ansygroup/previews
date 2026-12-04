@@ -1,0 +1,136 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rowan Plumbing &amp; Heating | Demo site by Stash Camp</title><meta name="robots" content="noindex">
+<meta name="description" content="Rowan Plumbing & Heating is a sample plumbing website built by Stash Camp to show a finished local-business site. Nothing here is real.">
+<meta name="theme-color" content="#0b4a6f">
+<style>
+:root{--bg:#f5f8fa;--alt:#e7eff5;--card:#fff;--ink:#10222e;--mut:#4f6472;--line:#d3e0e9;--acc:#0b4a6f;--acc2:#e8763a;--r:8px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:ui-sans-serif,system-ui,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.12;font-weight:750;letter-spacing:-.015em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo{background:#10222e;color:#e7eff5;font-size:12.5px;text-align:center;padding:8px 12px}
+.demo a{text-decoration:underline}
+.top{background:var(--acc);color:#dbe9f2;font-size:13.5px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 22px;flex-wrap:wrap}
+.top b{color:#fff}
+.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo span{color:var(--acc2)}
+.nav nav{display:flex;gap:22px;font-size:15px}
+.nav nav a:hover{color:var(--acc2)}
+.btn{display:inline-block;background:var(--acc2);color:#fff;padding:14px 24px;border-radius:var(--r);font-weight:700;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{filter:brightness(1.06)}.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.hero{background:linear-gradient(140deg,#0b4a6f,#0e5c88 55%,#137099);color:#fff;padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(34px,4.8vw,58px);margin:14px 0 16px}
+.hero p.lead{font-size:18px;color:#cfe2ee;max-width:520px;margin-bottom:26px}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#ffd0b3;font-weight:700}
+.quoteCard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:24px}
+.quoteCard h3{font-size:20px;margin-bottom:6px}
+.quoteCard p{font-size:14.5px;color:#cfe2ee;margin-bottom:14px}
+.badges{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:#cfe2ee;margin-top:18px}
+.badges b{color:#fff}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:-30px;position:relative;box-shadow:0 12px 30px rgba(16,34,46,.08)}
+.strip div b{display:block;font-size:22px;color:var(--acc)}
+.strip div span{font-size:13.5px;color:var(--mut)}
+section{padding:62px 0}
+h2{font-size:clamp(26px,3.4vw,40px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:32px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
+.alt{background:var(--alt)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ul.checks{list-style:none;display:grid;gap:10px;font-size:16px}
+ul.checks li:before{content:'✓';color:var(--acc2);font-weight:800;margin-right:10px}
+.steps{counter-reset:s;display:grid;gap:16px}
+.step{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.step:before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800}
+.step h3{font-size:17px}.step p{color:var(--mut);font-size:15px}
+form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 10px 24px rgba(16,34,46,.06)}
+label{display:block;font-size:13.5px;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:var(--r);font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(232,118,58,.35);border-color:var(--acc2)}
+.area{display:flex;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--mut);margin-top:6px}
+footer{background:#10222e;color:#c6d6e0;padding:44px 0 32px;font-size:14.5px}
+footer a{color:#9fd0ea}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.small{font-size:12.5px;color:#8ba3b2;margin-top:26px;border-top:1px solid #24394a;padding-top:16px}
+@media(max-width:860px){.hero .wrap,.two,.fgrid,.grid{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr;margin-top:20px}.nav nav{display:none}}
+</style></head><body>
+<div class="demo">Sample website by <a href="https://ansygroup.github.io/previews/stashcamp-v3/">Ansy Group</a> - a fictional plumbing company, built to show what we deliver. Nothing here is real.</div>
+<div class="top"><div class="wrap"><span><b>Emergency?</b> We answer 24/7 across the metro area</span><span>Call <b>(555) 010-0142</b></span></div></div>
+<header class="nav"><div class="wrap">
+<div class="logo">Rowan <span>Plumbing</span> &amp; Heating</div>
+<nav><a href="#services">Services</a><a href="#why">Why us</a><a href="#quote">Get a quote</a><a href="#areas">Areas</a></nav>
+<a class="btn" href="#quote">Book a visit</a>
+</div></header>
+<div class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Licensed - insured - family run since 1998</p>
+<h1>Burst pipe at 2am? We pick up.</h1>
+<p class="lead">Repairs, replacements and boiler work done by the same two engineers you book. Fixed prices quoted before anyone opens a toolbox.</p>
+<a class="btn" href="#quote">Get a fixed quote</a>
+<a class="btn ghost" href="tel:+15550100142" style="margin-left:10px">Call now</a>
+<div class="badges"><span><b>24/7</b> emergency line</span><span><b>Same day</b> on most jobs</span><span><b>2 year</b> workmanship cover</span></div>
+</div>
+<div class="quoteCard">
+<h3>What a visit looks like</h3>
+<p>Tell us the problem, send a photo if you can, and we come back with a fixed price before we start.</p>
+<ul class="checks" style="font-size:15px;color:#eaf4fa"><li>No call-out fee on quoted work</li><li>Price agreed before work starts</li><li>Old parts taken away</li></ul>
+</div>
+</div></div>
+<div class="wrap"><div class="strip">
+<div><b>1,900+</b><span>jobs completed</span></div>
+<div><b>4.8</b><span>average review</span></div>
+<div><b>24/7</b><span>emergency cover</span></div>
+<div><b>2 yr</b><span>on workmanship</span></div>
+</div></div>
+<section id="services"><div class="wrap">
+<h2>What we fix</h2>
+<p class="sub">Domestic and small commercial. If it carries water or heat, we've probably already replaced one this month.</p>
+<div class="grid">
+<div class="card"><h3>Leaks and burst pipes</h3><p>Trace, isolate and repair, with the wall made good afterwards.</p></div>
+<div class="card"><h3>Boilers and heating</h3><p>Servicing, repair and replacement, with the old unit removed.</p></div>
+<div class="card"><h3>Bathrooms</h3><p>Full fit-outs and one-day swaps, first fix to final seal.</p></div>
+<div class="card"><h3>Blocked drains</h3><p>CCTV survey and jetting, with a report you can keep.</p></div>
+<div class="card"><h3>Taps and toilets</h3><p>The small jobs other firms won't book. Same week, fixed price.</p></div>
+<div class="card"><h3>Landlord certificates</h3><p>Gas safety checks and paperwork done the same visit.</p></div>
+</div></div></section>
+<section class="alt" id="why"><div class="wrap two">
+<div>
+<h2>Why people book us twice</h2>
+<p class="sub">Two engineers, one van, and a phone that a person actually answers.</p>
+<ul class="checks"><li>Fixed price before we start, no hourly surprises</li><li>Text when we're 30 minutes away</li><li>Shoe covers and dust sheets as standard</li><li>Two-year cover on our workmanship</li><li>Card payment on the doorstep</li></ul>
+</div>
+<div class="steps" id="quote">
+<div class="step"><div><h3>Tell us what's wrong</h3><p>Call or send the form. Photos help us bring the right part first time.</p></div></div>
+<div class="step"><div><h3>Get a fixed price</h3><p>We quote the job, not the hour. You approve before we start.</p></div></div>
+<div class="step"><div><h3>Booked, done, cleaned up</h3><p>Most jobs are same day. Old parts leave with us.</p></div></div>
+</div>
+</div></section>
+<section><div class="wrap two">
+<div>
+<h2>Request a quote</h2>
+<p class="sub">This demo form doesn't send anything. On the live site it lands in the office inbox and on the owner's phone within seconds.</p>
+<div class="area" id="areas"><b style="color:var(--ink)">Areas covered:</b> Springfield, Riverton, Oak Hill, Millbrook, Eastgate and 12 miles around.</div>
+<p class="sub" style="margin-top:18px">Office <a href="tel:+15550100142" style="color:var(--acc);font-weight:700">(555) 010-0142</a> - 24/7 emergency line</p>
+</div>
+<form onsubmit="event.preventDefault();this.querySelector('.done').hidden=false;">
+<label for="n">Name</label><input id="n" required placeholder="Your name">
+<label for="p">Phone</label><input id="p" type="tel" required placeholder="(555) 000-0000">
+<label for="s">What do you need?</label><select id="s"><option>Leak or burst pipe</option><option>Boiler or heating</option><option>Bathroom</option><option>Blocked drain</option><option>Taps or toilet</option><option>Landlord certificate</option></select>
+<label for="u">Urgency</label><select id="u"><option>Emergency, today</option><option>This week</option><option>Planning ahead</option></select>
+<label for="m">Details</label><textarea id="m" rows="3" placeholder="What's happening, and where in the house"></textarea>
+<button class="btn" type="submit" style="margin-top:18px;width:100%">Send request</button>
+<p class="done" hidden style="margin-top:12px;color:var(--acc2);font-weight:700">Demo only. In the live site this reaches the office inbox.</p>
+</form>
+</div></section>
+<footer><div class="wrap"><div class="fgrid">
+<div><div class="logo" style="color:#fff">Rowan <span>Plumbing</span> &amp; Heating</div><p style="margin-top:10px;color:#8ba3b2">18 Foundry Lane, Springfield<br>(555) 010-0142 - 24/7<br>office@rowanplumbing.example</p></div>
+<div><p style="color:#fff;font-weight:700;margin-bottom:8px">Services</p><a href="#services">Leaks</a><br><a href="#services">Boilers</a><br><a href="#services">Bathrooms</a></div>
+<div><p style="color:#fff;font-weight:700;margin-bottom:8px">Company</p><a href="#why">Why us</a><br><a href="#quote">Get a quote</a><br><a href="#areas">Areas</a></div>
+</div><p class="small">Sample site for demonstration only. Fictional business, fictional reviews. Built by Ansy Group.</p></div></footer>
+</body></html>
