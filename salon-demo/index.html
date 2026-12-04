@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fade &amp; Fellow Barbershop | Demo site by Stash Camp</title><meta name="robots" content="noindex">
+<meta name="description" content="Fade & Fellow is a sample barbershop website built by Stash Camp to show a finished local-business site. Nothing here is real.">
+<meta name="theme-color" content="#1b1a17">
+<style>
+:root{--bg:#f6f2ea;--alt:#efe8db;--card:#fffdf9;--ink:#1b1a17;--mut:#6b6459;--line:#e0d7c6;--acc:#b4552d;--accink:#fff;--r:8px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:ui-sans-serif,system-ui,'Segoe UI',Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo{background:#1b1a17;color:#f6f2ea;font-size:12.5px;text-align:center;padding:8px 12px;letter-spacing:.02em}
+.demo a{text-decoration:underline}
+.nav{position:sticky;top:0;z-index:20;background:rgba(246,242,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{font-family:Georgia,serif;font-weight:700;font-size:21px;letter-spacing:.02em}
+.nav nav{display:flex;gap:22px;font-size:14.5px}
+.nav nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:var(--accink);padding:13px 24px;border-radius:var(--r);font-weight:600;border:0;cursor:pointer;font-size:15.5px;font-family:inherit}
+.btn:hover{filter:brightness(1.07)}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:70px 22px 56px}
+.hero h1{font-size:clamp(38px,5.6vw,68px);margin:12px 0 18px}
+.hero p.lead{font-size:18.5px;color:var(--mut);max-width:520px;margin-bottom:26px}
+.eyebrow{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.heroArt{aspect-ratio:4/5;border-radius:14px;background:linear-gradient(160deg,#2b2823,#4a4034 60%,#b4552d);position:relative;overflow:hidden}
+.heroArt:after{content:'';position:absolute;inset:auto -20% -30% -20%;height:60%;background:radial-gradient(closest-side,rgba(246,242,234,.35),transparent)}
+.heroArt span{position:absolute;left:22px;bottom:20px;color:#f6f2ea;font-family:Georgia,serif;font-size:15px;letter-spacing:.04em}
+.strip{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 22px;font-size:14px;color:var(--mut)}
+.strip b{color:var(--ink)}
+section{padding:64px 0}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:600px;margin-bottom:34px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h3{font-size:20px;margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
+.price{margin-top:14px;font-weight:700;font-family:Georgia,serif;font-size:17px}
+.alt{background:var(--alt)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ul.checks{list-style:none;display:grid;gap:10px;font-size:16px}
+ul.checks li:before{content:'✓';color:var(--acc);font-weight:700;margin-right:10px}
+blockquote{background:var(--card);border-left:3px solid var(--acc);border-radius:0 12px 12px 0;padding:22px 24px;font-size:17px;font-style:italic;color:#2c2a25}
+cite{display:block;margin-top:10px;font-size:14px;font-style:normal;color:var(--mut)}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:var(--r);font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(180,85,45,.35);border-color:var(--acc)}
+.hours{display:grid;grid-template-columns:1fr auto;gap:6px 18px;font-size:15.5px;color:var(--mut);margin-top:8px}
+.hours b{color:var(--ink)}
+footer{background:#1b1a17;color:#e8e0d2;padding:46px 0 34px;font-size:14.5px}
+footer a{color:#f0c9b3}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.small{font-size:12.5px;color:#a99e8d;margin-top:26px;border-top:1px solid #35322c;padding-top:16px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding:40px 22px}.heroArt{order:-1;aspect-ratio:16/10}.grid,.two,.fgrid{grid-template-columns:1fr}.nav nav{display:none}}
+</style></head><body>
+<div class="demo">Sample website by <a href="https://ansygroup.github.io/previews/stashcamp-v3/">Ansy Group</a> - a fictional barbershop, built to show what we deliver. Nothing here is real.</div>
+<header class="nav"><div class="wrap">
+<div class="logo">Fade &amp; Fellow</div>
+<nav><a href="#services">Cuts</a><a href="#shop">The shop</a><a href="#book">Book</a><a href="#hours">Hours</a></nav>
+<a class="btn" href="#book">Book a chair</a>
+</div></header>
+<div class="wrap hero">
+<div>
+<p class="eyebrow">Barbershop - since 2009</p>
+<h1>Sharp cuts, no waiting room limbo.</h1>
+<p class="lead">Walk-ins welcome, but the good chairs go to the people who book. Skin fades, beard work and classic scissor cuts, done by barbers who ask before they touch your hairline.</p>
+<a class="btn" href="#book">Book online in 30 seconds</a>
+<a class="btn ghost" href="tel:+15550100199" style="margin-left:10px">Call the shop</a>
+</div>
+<div class="heroArt"><span>34 Mill Street - open 6 days</span></div>
+</div>
+<div class="wrap"><div class="strip"><span><b>4.9</b> from 212 reviews</span><span>Walk-ins until 6pm</span><span>Card and cash</span><span>Parking behind the shop</span></div></div>
+<section id="services"><div class="wrap">
+<h2>Cuts, priced honestly</h2>
+<p class="sub">Every cut ends with a hot towel and a straight-razor finish on the neck. No upselling, no mystery charges.</p>
+<div class="grid">
+<div class="card"><h3>Skin fade</h3><p>Bald to blended, zero lines. The cut most of our regulars come back for every two weeks.</p><div class="price">$32 - 40 min</div></div>
+<div class="card"><h3>Scissor cut</h3><p>For longer hair and anyone who wants movement rather than a hard line.</p><div class="price">$36 - 45 min</div></div>
+<div class="card"><h3>Beard trim &amp; shape</h3><p>Line-up, shape and oil, with a hot towel. Pairs with any cut.</p><div class="price">$18 - 20 min</div></div>
+<div class="card"><h3>Cut and beard</h3><p>The full reset. Most booked slot on a Friday.</p><div class="price">$48 - 60 min</div></div>
+<div class="card"><h3>Kids (under 12)</h3><p>Patient barbers, booster seat, and a lollipop at the end.</p><div class="price">$22 - 30 min</div></div>
+<div class="card"><h3>Senior cut</h3><p>Weekdays before 2pm, includes a wash.</p><div class="price">$24 - 30 min</div></div>
+</div></div></section>
+<section class="alt" id="shop"><div class="wrap two">
+<div>
+<p class="eyebrow">The shop</p>
+<h2>Six chairs, four barbers, one long bench.</h2>
+<p class="sub">We opened in 2009 and we still have the same bench by the window. You can book, but you can also just walk in and argue about football while you wait.</p>
+<ul class="checks"><li>Real barbers, not a franchise rotation</li><li>Booked slots actually start on time</li><li>Card, cash and contactless</li><li>Open six days, late on Thursday</li></ul>
+</div>
+<div>
+<blockquote>"Booked at 6, sat down at 6. Best fade I've had in this city and they remembered my name the second time."
+<cite>Marcus T. - regular since 2021</cite></blockquote>
+<blockquote style="margin-top:16px">"Took my son for his first cut. They were patient with him and it took ten minutes."
+<cite>Priya S. - Google review</cite></blockquote>
+</div>
+</div></section>
+<section id="book"><div class="wrap two">
+<div>
+<p class="eyebrow">Booking</p>
+<h2>Pick a time, pick a barber.</h2>
+<p class="sub">Requests land in the shop's inbox and get confirmed by text within the hour. This demo form doesn't send anything.</p>
+<div class="hours" id="hours"><b>Mon - Wed</b><span>9:00 - 18:00</span><b>Thu - Fri</b><span>9:00 - 20:00</span><b>Saturday</b><span>8:00 - 17:00</span><b>Sunday</b><span>Closed</span></div>
+<p class="sub" style="margin-top:22px">34 Mill Street, Springfield - <a href="tel:+15550100199" style="color:var(--acc);font-weight:600">(555) 010-0199</a></p>
+</div>
+<form onsubmit="event.preventDefault();this.querySelector('.done').hidden=false;">
+<label for="n">Name</label><input id="n" required placeholder="Your name">
+<label for="p">Phone</label><input id="p" type="tel" required placeholder="(555) 000-0000">
+<label for="s">Service</label><select id="s"><option>Skin fade</option><option>Scissor cut</option><option>Beard trim &amp; shape</option><option>Cut and beard</option><option>Kids</option></select>
+<label for="b">Barber</label><select id="b"><option>Any barber</option><option>Sam</option><option>Dee</option><option>Marcus</option><option>Jo</option></select>
+<label for="t">Preferred day and time</label><input id="t" placeholder="e.g. Friday after 5">
+<button class="btn" type="submit" style="margin-top:18px;width:100%">Request a chair</button>
+<p class="done" hidden style="margin-top:12px;color:var(--acc);font-weight:600">Demo only. In the live site this reaches the shop's booking inbox.</p>
+</form>
+</div></section>
+<footer><div class="wrap"><div class="fgrid">
+<div><div class="logo" style="color:#f6f2ea">Fade &amp; Fellow</div><p style="margin-top:10px;color:#a99e8d">34 Mill Street, Springfield<br>(555) 010-0199<br>hello@fadeandfellow.example</p></div>
+<div><p style="color:#f6f2ea;font-weight:600;margin-bottom:8px">Shop</p><a href="#services">Cuts</a><br><a href="#book">Book</a><br><a href="#hours">Hours</a></div>
+<div><p style="color:#f6f2ea;font-weight:600;margin-bottom:8px">Follow</p><a href="#">Instagram</a><br><a href="#">Google reviews</a></div>
+</div><p class="small">Sample site for demonstration only. Fictional business, fictional reviews. Built by Ansy Group.</p></div></footer>
+</body></html>
