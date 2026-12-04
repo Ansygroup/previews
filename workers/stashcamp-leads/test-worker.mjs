@@ -1,4 +1,4 @@
-import worker from "./worker/lead-worker.js";
+import worker from "./lead-worker.js";
 
 function makeDB() {
   const rows = [];
