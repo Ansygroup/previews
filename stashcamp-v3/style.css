@@ -325,3 +325,8 @@ body.is-ar .kicker span{transform-origin:100% 50%}
 .back{display:inline-block;margin-bottom:22px;color:var(--muted)}.postimg{height:340px;margin-bottom:30px}
 .plist{padding-left:22px;display:grid;gap:16px;margin-bottom:26px}.plist li{line-height:1.65}
 @media(max-width:900px){.alist{grid-template-columns:1fr}.hp .hp1{inset:0 40px 70px 0}.hp .hp2{width:140px;height:210px;top:70px}.hp .hp3{width:170px;height:120px;left:20px}.postimg{height:220px}}
+
+/* appended to style.css */
+.sc-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#sc-quote .hint{min-height:1.4em}
+#sc-quote button[disabled]{opacity:.6;cursor:progress}
