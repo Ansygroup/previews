@@ -34,7 +34,7 @@ nav.light .cta{background:var(--ink);color:#fbf3e8}
 /* dish stage */
 .stage{position:relative;height:230vh}
 .pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#2a1710}
-.bgl{position:absolute;inset:-8%;background-size:cover;background-position:center;filter:blur(28px) saturate(1.35) brightness(.78);will-change:transform}
+.bgl{position:absolute;inset:-8%;background-size:cover;background-position:center;will-change:transform}
 .ph{position:absolute;left:50%;top:46%;width:min(1100px,92vw);aspect-ratio:3/2;margin-left:calc(min(1100px,92vw)/-2);margin-top:calc(min(1100px,92vw)/-3);overflow:hidden;border-radius:28px;box-shadow:0 40px 90px rgba(30,8,0,.5);will-change:transform}
 .ph img{position:absolute;left:0;top:0;width:100%;height:114%;object-fit:cover;will-change:transform}
 .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 42%,rgba(25,6,0,.6));pointer-events:none}
@@ -123,7 +123,7 @@ nav.solid{background:rgba(15,10,8,.86);-webkit-backdrop-filter:blur(10px);backdr
 <a class="cta" href="tel:+17183877000">Reserve</a></nav>
 <main id="top"></main>
 <section class="room" id="room"><div class="pin" id="roomPin">
- <div class="rp" id="rp"><img src="img/g11.jpg" alt="Giando on the Water at dusk"><img src="img/g13.jpg" alt="Manhattan skyline from the East River"><img src="img/g14.jpg" alt="Dining room"></div>
+ <div class="rp" id="rp"><img src="img/g11.webp" alt="Giando on the Water at dusk"><img src="img/g13.webp" alt="Manhattan skyline from the East River"><img src="img/g14.webp" alt="Dining room"></div>
  <h2 class="rt" id="rt"></h2><p class="rs">Photos: giandoonthewater.com</p>
 </div></section>
 <section id="menu"><h2 class="mh disp" id="mh"><span><b>The</b></span><span><b>pastas</b></span></h2>
@@ -149,7 +149,7 @@ const topEl=$('#top');
 /* stages */
 const stages=DISHES.map((d,i)=>{
  const s=document.createElement('section');s.className='stage';s.dataset.i=i;
- s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}.jpg)"></div><div class="ph"><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">${[0,1,2,3,4].map(k=>`<i class="${k==i?"on":""}">${k==i?"<b></b>":""}</i>`).join("")}<span>0${i+1}/05</span></div><div class="tag">${i?"Illustration":"Concept preview · AI-illustrated dishes"}</div></div>`;
+ s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}-bg.webp)"></div><div class="ph"><img src="img/${d.f}.webp" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">${[0,1,2,3,4].map(k=>`<i class="${k==i?"on":""}">${k==i?"<b></b>":""}</i>`).join("")}<span>0${i+1}/05</span></div><div class="tag">${i?"Illustration":"Concept preview · AI-illustrated dishes"}</div></div>`;
  if(i)s.querySelector('h1').outerHTML=s.querySelector('h1').outerHTML.replace('h1','h2').replace('h1','h2');
  topEl.appendChild(s);
  const t=s.querySelector('.ttl');let ci=0;const chars=[];
@@ -164,9 +164,9 @@ const room=$('#room'),rp=$('#rp'),rimgs=$$('img',rp),rt=$('#rt');
 /* menu cards */
 const cards=$('#cards');
 DISHES.forEach((d,i)=>{const e=document.createElement('div');e.className='card';e.style.transitionDelay=`${i*80}ms,0s`;
- const [a,...b]=d.n.split(' ');e.innerHTML=`<div class="im"><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}" loading="lazy" style="animation-delay:${-i*3}s"></div><h3><span>${a}</span><span>${b.join(' ')}</span></h3><span class="tg">Illustration</span>`;cards.appendChild(e)});
-const kr=$('#kr');['g2','g3','plate_of_food'].forEach((n,i)=>{const e=document.createElement('div');e.className='kc';e.innerHTML=`<img src="img/${n}.jpg" alt="Food at Giando on the Water" loading="lazy" style="animation-delay:${-i*4}s">`;kr.appendChild(e)});
-$('#ph4').innerHTML=['g11','g10','g2','g9'].map(n=>`<img src="img/${n}.jpg" alt="Giando on the Water, Brooklyn" loading="lazy">`).join('');
+ const [a,...b]=d.n.split(' ');e.innerHTML=`<div class="im"><img src="img/${d.f}.webp" alt="Illustration of ${d.n}" loading="lazy" style="animation-delay:${-i*3}s"></div><h3><span>${a}</span><span>${b.join(' ')}</span></h3><span class="tg">Illustration</span>`;cards.appendChild(e)});
+const kr=$('#kr');['g2','g3','plate_of_food'].forEach((n,i)=>{const e=document.createElement('div');e.className='kc';e.innerHTML=`<img src="img/${n}.webp" alt="Food at Giando on the Water" loading="lazy" style="animation-delay:${-i*4}s">`;kr.appendChild(e)});
+$('#ph4').innerHTML=['g11','g10','g2','g9'].map(n=>`<img src="img/${n}.webp" alt="Giando on the Water, Brooklyn" loading="lazy">`).join('');
 function tilt(el,im,deg,mv){el.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transition='transform .15s';el.style.transform=`perspective(900px) rotateX(${-y*deg}deg) rotateY(${x*deg}deg)`;im.style.translate=`${-x*mv}px ${-y*mv*.7}px`});el.addEventListener('pointerleave',()=>{el.style.transition='transform .5s';el.style.transform='';im.style.translate=''})}
 $$('.card').forEach(e=>tilt(e,$('img',e),4,8));$$('.kc').forEach(e=>tilt(e,$('img',e),4,8));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.15});
