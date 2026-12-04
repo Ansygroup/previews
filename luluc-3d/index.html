@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café Luluc — Smith Street, Brooklyn</title>
+<style>
+:root{--ink:#1a1512;--paper:#f6f1e7;--brass:#a8792c;--wine:#6b2b2b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Georgia","Times New Roman",serif;overflow-x:hidden}
+#gl{position:fixed;inset:0;z-index:0;width:100%;height:100%}
+main{position:relative;z-index:1}
+section{min-height:100vh;display:flex;align-items:center;padding:0 clamp(20px,6vw,90px)}
+h1{font-size:clamp(38px,7vw,104px);line-height:.92;margin:0 0 20px;letter-spacing:-.02em}
+.eyebrow{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 20px;opacity:.7}
+p{font-size:clamp(15px,1.4vw,19px);line-height:1.55;max-width:36ch;margin:0 0 14px}
+.hero-txt{max-width:min(560px,90vw)}
+.pin{align-items:flex-end;padding-bottom:8vh}
+.pin .txt{max-width:min(420px,90vw)}
+.menu{display:block;padding-top:16vh;padding-bottom:16vh}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+.dish{background:rgba(255,255,255,.62);border:1px solid rgba(0,0,0,.14);padding:18px 20px;cursor:pointer;transition:transform .3s,border-color .3s}
+.dish:hover{transform:translateY(-3px);border-color:rgba(0,0,0,.4)}
+.dish h3{margin:0 0 6px;font-size:19px}
+.dish span{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.06em;opacity:.75}
+.dish.on{border-color:var(--wine);box-shadow:0 0 0 1px var(--wine) inset}
+.hours{font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.9;opacity:.85}
+footer{padding:60px clamp(20px,6vw,90px);font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;opacity:.6}
+@media(max-width:820px){.hero-txt{margin-top:-14vh}}
+</style></head>
+<body>
+<canvas id="gl"></canvas>
+<main>
+ <section class="hero"><div class="hero-txt">
+  <p class="eyebrow">French-American bistro &middot; Cobble Hill</p>
+  <h1>Brunch on Smith Street.</h1>
+  <p>Pancakes, pastas and the classic bistro dishes, all day, at 214 Smith Street.</p>
+ </div></section>
+
+ <section class="pin"><div class="txt">
+  <p class="eyebrow">What comes out of the kitchen</p>
+  <p>The stack travels with you. Scroll and it turns.</p>
+ </div></section>
+
+ <section class="menu">
+  <p class="eyebrow">The menu</p>
+  <h2 style="font-size:clamp(26px,3.4vw,44px);margin:0">Pick a plate.</h2>
+  <div class="grid" id="grid">
+   <div class="dish on" data-i="0"><h3>Pancakes, mixed fruit</h3><span>16</span></div>
+   <div class="dish" data-i="1"><h3>Pain Perdu</h3><span>16</span></div>
+   <div class="dish" data-i="2"><h3>Eggs Benedict</h3><span>18</span></div>
+   <div class="dish" data-i="3"><h3>Croque Madame</h3><span>19.50</span></div>
+  </div>
+  <div class="hours" style="margin-top:34px">
+   <strong>Hours</strong><br>Mon&ndash;Fri 11:00&ndash;22:00<br>Sat&ndash;Sun 11:00&ndash;23:00<br>(718) 625-3815
+  </div>
+ </section>
+ <footer>Preview built by Stash Camp &middot; not affiliated with Café Luluc.</footer>
+</main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const canvas=document.getElementById('gl');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.05;
+const scene=new THREE.Scene();
+const pmrem=new THREE.PMREMGenerator(renderer);
+scene.environment=pmrem.fromScene(new RoomEnvironment(),0.05).texture;
+const camera=new THREE.PerspectiveCamera(30,innerWidth/innerHeight,0.1,100);
+const key=new THREE.DirectionalLight(0xfff4e2,2.4);key.position.set(3,5,4);scene.add(key);
+const fill=new THREE.DirectionalLight(0xdfe8ff,0.9);fill.position.set(-4,2,-2);scene.add(fill);
+scene.add(new THREE.AmbientLight(0xffffff,0.25));
+const stack=new THREE.Group();scene.add(stack);
+// plate
+const plate=new THREE.Mesh(new THREE.CylinderGeometry(0.95,0.92,0.035,72),new THREE.MeshPhysicalMaterial({color:0xfbf8f1,roughness:.28,clearcoat:.5}));
+plate.position.y=-0.10;stack.add(plate);
+const plateRim=new THREE.Mesh(new THREE.TorusGeometry(0.93,0.02,12,80),new THREE.MeshPhysicalMaterial({color:0xe8e0cf,roughness:.4}));
+plateRim.rotation.x=Math.PI/2;plateRim.position.y=-0.075;stack.add(plateRim);
+// pancakes
+const cakeMat=new THREE.MeshPhysicalMaterial({color:0xd9a45b,roughness:.62,sheen:.4,sheenColor:0xf0c98a});
+for(let i=0;i<5;i++){
+  const r=0.58+ (Math.random()-.5)*0.02;
+  const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r,0.105,64,1),cakeMat);
+  c.position.set((Math.random()-.5)*0.02,-0.06+i*0.108,(Math.random()-.5)*0.02);
+  c.rotation.y=Math.random()*Math.PI;
+  stack.add(c);
+}
+// syrup
+const syrup=new THREE.Mesh(new THREE.CylinderGeometry(0.5,0.55,0.02,64),new THREE.MeshPhysicalMaterial({color:0x6b3410,roughness:.15,clearcoat:1,transparent:true,opacity:.92}));
+syrup.position.y=-0.06+5*0.108-0.02;stack.add(syrup);
+// butter
+const butter=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.07,0.2),new THREE.MeshPhysicalMaterial({color:0xf7e9a8,roughness:.45,clearcoat:.3}));
+butter.position.set(0.06,syrup.position.y+0.05,0.03);butter.rotation.y=.4;stack.add(butter);
+// berries
+const berryMat=new THREE.MeshPhysicalMaterial({color:0x8e1b2e,roughness:.3,clearcoat:.8});
+for(let i=0;i<7;i++){
+  const b=new THREE.Mesh(new THREE.SphereGeometry(0.055,20,16),berryMat);
+  const a=i/7*Math.PI*2;
+  b.position.set(Math.cos(a)*0.34,syrup.position.y+0.03,Math.sin(a)*0.34);
+  b.scale.y=.85;stack.add(b);
+}
+// coffee cup beside the plate
+const cup=new THREE.Group();
+const cupMat=new THREE.MeshPhysicalMaterial({color:0xf3ede1,roughness:.25,clearcoat:.6});
+const cupBody=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.13,0.2,48,1,true),cupMat);
+cupBody.position.y=0.1;cup.add(cupBody);
+const cupBase=new THREE.Mesh(new THREE.CylinderGeometry(0.13,0.13,0.015,48),cupMat);cupBase.position.y=0.005;cup.add(cupBase);
+const coffee=new THREE.Mesh(new THREE.CircleGeometry(0.145,48),new THREE.MeshPhysicalMaterial({color:0x2a1608,roughness:.12,clearcoat:1}));
+coffee.rotation.x=-Math.PI/2;coffee.position.y=0.185;cup.add(coffee);
+const handle=new THREE.Mesh(new THREE.TorusGeometry(0.07,0.017,10,28,Math.PI*1.4),cupMat);
+handle.position.set(0.17,0.11,0);handle.rotation.z=-0.4;cup.add(handle);
+cup.position.set(0.78,-0.09,0.28);cup.scale.setScalar(0.9);stack.add(cup);
+
+const COLORS=[0xf6f1e7,0xefe3cf,0xf3e6d8,0xe9dcc8];
+scene.background=new THREE.Color(COLORS[0]);
+const bgTarget=new THREE.Color(COLORS[0]);
+
+stack.position.set(0,0.05,0);
+let scrollP=0,targetP=0;
+function layout(){
+  const wide=innerWidth>820;
+  camera.position.set(0, wide?0.85:1.15, wide?4.6:5.4);
+  camera.lookAt(0,0.12,0);
+  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+}
+layout();
+addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight);layout();});
+addEventListener('scroll',()=>{targetP=Math.min(scrollY/(innerHeight*1.6),1);},{passive:true});
+document.querySelectorAll('.dish').forEach(d=>{
+  d.addEventListener('click',()=>{
+    document.querySelectorAll('.dish').forEach(x=>x.classList.remove('on'));
+    d.classList.add('on');
+    bgTarget.setHex(COLORS[+d.dataset.i%COLORS.length]);
+  });
+});
+let t0=performance.now();
+function frame(t){
+  scrollP+=(targetP-scrollP)*0.09;
+  const p=scrollP;
+  const wide=innerWidth>820;
+  stack.rotation.y=(t*0.00012)+p*Math.PI*1.15;
+  stack.rotation.z=Math.sin(p*Math.PI)*0.12;
+  stack.position.y=0.05-Math.sin(p*Math.PI)*0.05;
+  stack.position.x=wide? (0.85*(1-p*0.85)) : 0;
+  stack.position.z=0;
+  stack.scale.setScalar(1-p*0.18);
+  if(!wide){ stack.position.y=0.05-Math.sin(p*Math.PI)*0.05-0.62; stack.scale.multiplyScalar(0.72); }
+  scene.background.lerp(bgTarget,0.06);
+  renderer.render(scene,camera);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script></body></html>
