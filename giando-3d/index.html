@@ -115,6 +115,7 @@ nav::before{content:'';position:absolute;left:0;right:0;top:0;height:120px;backg
 .stage .pin{will-change:opacity}
 @media(min-width:820px){.ph{top:calc(72px + 3vh + 30px);margin-top:0;width:min(1100px,92vw,calc((100svh - 72px - 3vh - 350px)*1.5));margin-left:calc(min(1100px,92vw,calc((100svh - 72px - 3vh - 350px)*1.5))/-2)}}
 nav.solid{background:rgba(15,10,8,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+@media(max-width:420px){.tag{white-space:nowrap;letter-spacing:.06em;max-width:none;padding:7px 10px}}
 </style>
 </head>
 <body>
@@ -149,7 +150,7 @@ const topEl=$('#top');
 /* stages */
 const stages=DISHES.map((d,i)=>{
  const s=document.createElement('section');s.className='stage';s.dataset.i=i;
- s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}-bg.webp)"></div><div class="ph"><img src="img/${d.f}.webp" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">${[0,1,2,3,4].map(k=>`<i class="${k==i?"on":""}">${k==i?"<b></b>":""}</i>`).join("")}<span>0${i+1}/05</span></div><div class="tag">${i?"Illustration":"Concept preview · AI-illustrated dishes"}</div></div>`;
+ s.innerHTML=`<div class="pin"><div class="bgl" style="background-image:url(img/${d.f}-bg.webp)"></div><div class="ph"><img src="img/${d.f}.webp" alt="Illustration of ${d.n}"></div><canvas class="cv"></canvas><div class="vig"></div><div class="kick">${i?'Fine dining menu':'Giando on the Water, Brooklyn'}</div>${i?'':'<div class="hint">SCROLL</div>'}<h1 class="ttl"></h1><div class="ct">${[0,1,2,3,4].map(k=>`<i class="${k==i?"on":""}">${k==i?"<b></b>":""}</i>`).join("")}<span>0${i+1}/05</span></div><div class="tag">${i?"Illustration":"Concept · AI-illustrated dishes"}</div></div>`;
  if(i)s.querySelector('h1').outerHTML=s.querySelector('h1').outerHTML.replace('h1','h2').replace('h1','h2');
  topEl.appendChild(s);
  const t=s.querySelector('.ttl');let ci=0;const chars=[];
