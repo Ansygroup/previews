@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Café Luluc, Smith Street, Brooklyn (preview)</title>
+<meta name="description" content="Preview concept for Café Luluc, a French-American bistro on Smith Street in Brooklyn. Made by Ansy Group. Not affiliated with the restaurant.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces/files/fraunces-latin-wght-italic.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2) format("woff2")}
+:root{--ink:#191410;--cream:#f7f2e8;--paper:#fbf7ef;--brass:#a8792c;--wine:#6b2b2b;--ease:cubic-bezier(.22,.8,.24,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:clip;width:100%}
+body.lock{overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.disp{font-family:"Fraunces",Georgia,serif;font-weight:500;letter-spacing:-.015em;line-height:.95}
+.mono{font-family:"DM Mono",ui-monospace,monospace}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:var(--cream);display:grid;place-items:center;transition:opacity .6s var(--ease)}
+#intro.hide{opacity:0;pointer-events:none;visibility:hidden}
+.stamp{text-align:center;animation:rise .7s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.stamp b{display:block;font-family:"Fraunces",serif;font-weight:500;font-size:clamp(38px,7vw,74px);letter-spacing:-.02em}
+.stamp i{display:block;font-style:normal;font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin-top:14px;color:var(--brass)}
+.skip{position:absolute;top:22px;right:20px;height:36px;padding:0 16px;border-radius:99px;border:1px solid rgba(25,20,16,.18);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+/* nav */
+nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px clamp(16px,4vw,44px);color:var(--ink);mix-blend-mode:normal;transform:translateY(-120%);transition:transform .8s var(--ease),color .4s}
+nav.in{transform:none}
+nav .brand{display:flex;align-items:center;gap:9px;font-family:"Fraunces",serif;font-size:17px;letter-spacing:.01em;text-decoration:none;font-weight:600}
+nav .dot{width:26px;height:26px;border-radius:50%;background:var(--wine);display:grid;place-items:center;color:var(--cream);font-size:12px;font-family:"Fraunces",serif}
+nav .cta{border:1px solid currentColor;border-radius:99px;padding:9px 18px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+nav.onlight{color:var(--ink)}
+nav.ondark{color:var(--cream)}
+/* stages */
+.stage{position:relative;height:100svh}
+.stage .pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.bgl{position:absolute;inset:-6%;background:linear-gradient(160deg,#8a5a2b,#c98f4f 45%,#6d3f22);background-size:cover;background-position:center;filter:saturate(1.05);transform:scale(1.08)}
+.ph{position:absolute;left:50%;top:46%;translate:-50% -50%;width:min(78vw,560px);aspect-ratio:4/5;overflow:hidden;border-radius:2px;box-shadow:0 30px 80px rgba(40,20,5,.35)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06)}
+.ph .fb{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:20px;font-family:"Fraunces",serif;font-size:20px;color:#f7f2e8;background:linear-gradient(160deg,#8a5a2b,#c98f4f)}
+.ph.miss .fb{display:grid}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,transparent 30%,rgba(30,16,6,.45) 100%);pointer-events:none}
+.kick{position:absolute;left:0;right:0;top:clamp(76px,11vh,120px);text-align:center;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:rgba(255,250,242,.9)}
+.ttl{position:absolute;left:clamp(16px,5vw,70px);right:clamp(16px,5vw,70px);bottom:12vh;color:#fdf9f1;font-family:"Fraunces",serif;font-weight:500;font-size:clamp(34px,7.2vw,104px);line-height:.96;letter-spacing:-.02em;text-shadow:0 4px 40px rgba(30,12,0,.5)}
+.ttl .w{display:inline-block;white-space:nowrap;margin-right:.24em;will-change:transform,opacity}
+.ct{position:absolute;right:clamp(16px,5vw,70px);bottom:6vh;font-size:11px;letter-spacing:.2em;color:rgba(255,250,242,.82)}
+.pr{position:absolute;left:clamp(16px,5vw,70px);bottom:6vh;font-family:"Fraunces",serif;font-size:clamp(20px,2.4vw,30px);color:#fdf9f1}
+.tag{position:absolute;left:50%;translate:-50% 0;top:clamp(50px,8vh,90px);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,250,242,.72);border:1px solid rgba(255,250,242,.35);border-radius:99px;padding:5px 11px}
+.hint{position:absolute;left:50%;translate:-50% 0;bottom:22px;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,250,242,.8);animation:bob 2s infinite ease-in-out}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+/* street / room wipe */
+.wide{position:relative;height:180svh}
+.wide .pin2{position:sticky;top:0;height:100svh;overflow:hidden;background:#241a12}
+.wide .plates{position:absolute;inset:0;display:flex}
+.wide .plates img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);will-change:opacity,transform}
+.wipe{position:absolute;inset:0;background:var(--cream);z-index:3;will-change:clip-path}
+.wide h2{position:absolute;z-index:4;left:clamp(16px,5vw,70px);right:clamp(16px,5vw,70px);bottom:14vh;color:var(--cream);font-family:"Fraunces",serif;font-weight:500;font-size:clamp(30px,6vw,92px);line-height:1;letter-spacing:-.02em;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.wide .src{position:absolute;z-index:4;left:clamp(16px,5vw,70px);bottom:8vh;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(247,242,232,.75)}
+/* menu */
+#menu{background:var(--paper);padding:clamp(70px,12vh,140px) clamp(16px,5vw,70px)}
+#menu .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);margin-bottom:18px}
+#menu h2{font-family:"Fraunces",serif;font-weight:500;font-size:clamp(30px,5vw,64px);line-height:1;letter-spacing:-.02em;margin-bottom:12px}
+#menu .lede{max-width:52ch;font-size:clamp(14px,1.3vw,17px);line-height:1.6;color:rgba(25,20,16,.72);margin-bottom:38px}
+.list{max-width:760px;border-top:1px solid rgba(25,20,16,.16)}
+.row{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid rgba(25,20,16,.12)}
+.row .nm{font-family:"Fraunces",serif;font-size:clamp(18px,2vw,25px);font-weight:500;letter-spacing:-.01em}
+.row .dots{flex:1;border-bottom:1px dotted rgba(25,20,16,.35);translate:0 -5px}
+.row .pz{font-family:"Fraunces",serif;font-size:clamp(16px,1.7vw,21px);color:var(--wine)}
+.row small{display:block;font-family:Inter,sans-serif;font-size:12px;letter-spacing:.06em;color:rgba(25,20,16,.55);margin-top:4px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:44px}
+.gal figure{aspect-ratio:1;overflow:hidden;background:linear-gradient(160deg,#8a5a2b,#c98f4f)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.gal figure:hover img{transform:scale(1.06)}
+.note{font-size:11.5px;letter-spacing:.04em;color:rgba(25,20,16,.55);margin-top:26px;max-width:64ch;line-height:1.6}
+/* visit */
+#visit{background:var(--ink);color:var(--cream);padding:clamp(70px,12vh,140px) clamp(16px,5vw,70px)}
+#visit .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);margin-bottom:18px}
+#visit h2{font-family:"Fraunces",serif;font-weight:500;font-size:clamp(30px,5.4vw,72px);line-height:1;letter-spacing:-.02em;margin-bottom:26px;max-width:18ch}
+#visit .ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:46px}
+#visit a.btn{background:var(--cream);color:var(--ink);border-radius:99px;padding:15px 26px;font-size:14px;text-decoration:none;letter-spacing:.02em}
+#visit a.ghost{border:1px solid rgba(247,242,232,.4);border-radius:99px;padding:15px 26px;font-size:14px;text-decoration:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;font-size:14px;line-height:1.8;color:rgba(247,242,232,.82)}
+.cols b{display:block;color:var(--cream);font-weight:600;margin-bottom:6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+footer{padding:34px clamp(16px,5vw,70px) 110px;background:var(--ink);color:rgba(247,242,232,.55);font-size:11.5px;line-height:1.7;max-width:80ch}
+@media(max-width:640px){
+ .ph{width:86vw;aspect-ratio:3/4;top:44%}
+ .ttl{bottom:14vh}
+ nav .cta{padding:8px 14px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="intro"><div class="stamp"><b>Café Luluc</b><i>Smith Street · Brooklyn</i></div><button class="skip" id="skip">Skip</button></div>
+<nav id="nav"><a class="brand" href="#top"><span class="dot">L</span><span>Café Luluc</span></a><a class="cta" href="tel:+17186253815">Call</a></nav>
+<main id="top"></main>
+<section class="wide" id="street"><div class="pin2" id="pin2">
+ <div class="plates" id="plates"></div>
+ <div class="wipe" id="wipe"></div>
+ <h2 id="wh"></h2>
+ <p class="src" id="wsrc">Illustrations of the room and the plates</p>
+</div></section>
+<section id="menu">
+ <p class="eyebrow">The menu</p>
+ <h2 class="disp">Breakfast, then lunch, then dinner.</h2>
+ <p class="lede">Prices are the restaurant's own, from the menu they publish. Nothing here is invented.</p>
+ <div class="list" id="list"></div>
+ <div class="gal" id="gal"></div>
+ <p class="note" id="mnote">Dish names and prices come from Café Luluc's published menu. Images are illustrations of the dish names, not photographs of the restaurant's food.</p>
+</section>
+<section id="visit">
+ <p class="eyebrow">Visit</p>
+ <h2 class="disp">On Smith Street, since forever.</h2>
+ <div class="ctas"><a class="btn" href="tel:+17186253815">Call (718) 625-3815</a><a class="ghost" href="#menu">See the menu</a></div>
+ <div class="cols">
+  <div><b>Address</b>214 Smith Street<br>Brooklyn, NY 11201</div>
+  <div><b>Hours</b>Mon–Fri 11:00–22:00<br>Sat–Sun 11:00–23:00</div>
+  <div><b>Good to know</b>Cash only<br>Brunch is the reason people queue</div>
+ </div>
+</section>
+<footer>Preview concept from Ansy Group. Not affiliated with, or endorsed by, Café Luluc. Dish names and prices belong to the restaurant and are used only to show a design idea. Images are illustrations, not photographs of their food. Hours shown are a placeholder to be confirmed with the restaurant.</footer>
+<script>
+const DISHES=[
+ {n:'Pancakes, mixed fruit',f:'dish-pancakes',p:'16',s:'Buttermilk stack, berries, maple'},
+ {n:'Pain Perdu',f:'dish-painperdu',p:'16',s:'Brioche French toast'},
+ {n:'Eggs Benedict',f:'dish-benedict',p:'18',s:'Poached eggs, hollandaise'},
+ {n:'Croque Madame',f:'dish-croque',p:'19.50',s:'Grilled ham and cheese, fried egg'}];
+const STREET=[['A corner table','on Smith Street'],['Morning light,','long breakfasts'],['The room,','before service']];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const c=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const topEl=$('#top');
+const stages=DISHES.map((d,i)=>{
+ const s=document.createElement('section');s.className='stage';s.dataset.i=i;
+ s.innerHTML=`<div class="pin"><div class="bgl"></div><div class="ph"><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}" loading="lazy"><div class="fb">${d.n}</div></div><div class="vig"></div><div class="kick">${i?'From the menu':'Smith Street, Brooklyn'}</div>${i?'':'<div class="hint">Scroll</div>'}<div class="tag">Illustration</div><h1 class="ttl"></h1><div class="pr">$${d.p}</div><div class="ct">0${i+1} / 0${DISHES.length}</div></div>`;
+ if(i)s.querySelector('h1').outerHTML=s.querySelector('h1').outerHTML.replace('h1','h2').replace('h1','h2');
+ topEl.appendChild(s);
+ const t=s.querySelector('.ttl');const words=[];
+ d.n.split(' ').forEach(w=>{const wd=document.createElement('span');wd.className='w';wd.textContent=w;t.appendChild(wd);words.push(wd)});
+ const im=s.querySelector('.ph img');
+ im.addEventListener('error',()=>s.querySelector('.ph').classList.add('miss'));
+ return {s,pin:s.querySelector('.pin'),bg:s.querySelector('.bgl'),ph:s.querySelector('.ph'),im,words};
+});
+/* street */
+const plates=$('#plates'),wh=$('#wh'),wipe=$('#wipe');
+['room-1','room-2','room-3'].forEach((n,i)=>{const im=document.createElement('img');im.src=`img/${n}.jpg`;im.alt='Illustration of Café Luluc';im.loading='lazy';im.style.background='linear-gradient(160deg,#4a3524,#8a6a45)';plates.appendChild(im)});
+const pimgs=$$('img',plates);
+/* menu list */
+$('#list').innerHTML=DISHES.map(d=>`<div class="row"><div><span class="nm">${d.n}</span><small>${d.s}</small></div><span class="dots"></span><span class="pz">$${d.p}</span></div>`).join('');
+$('#gal').innerHTML=DISHES.map(d=>`<figure><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}" loading="lazy"></figure>`).join('');
+$$('#gal img').forEach(im=>im.addEventListener('error',()=>{im.parentElement.style.background='linear-gradient(160deg,#8a5a2b,#c98f4f)';im.remove()}));
+const nav=$('#nav');
+function navUpd(){
+ const dark=$('#street').getBoundingClientRect();
+ const inStreet=dark.top<innerHeight*.5&&dark.bottom>innerHeight*.5;
+ const inMenu=$('#menu').getBoundingClientRect();
+ nav.classList.toggle('ondark',inStreet);
+ nav.classList.toggle('onlight',!inStreet);
+ nav.classList.add('in');
+}
+let si=-1;
+function setW(i){wh.innerHTML=STREET[i].join('<br>');si=i}
+setW(0);
+function frame(now){
+ requestAnimationFrame(frame);
+ stages.forEach(o=>{
+  const r=o.s.getBoundingClientRect();
+  if(r.bottom<-60||r.top>innerHeight+60)return;
+  const p=c(-r.top/(r.height-innerHeight));
+  const a=c(p/.85);
+  o.ph.style.transform=`scale(${1+a*.12}) translateY(${-a*5}%)`;
+  o.im.style.transform=`scale(${1.06+a*.1}) translateY(${-a*7}%)`;
+  o.bg.style.transform=`scale(${1.08+a*.14}) translateY(${a*6}%)`;
+  o.words.forEach((w,k)=>{
+   const inE=c((p*3.2)-k*.16);const outE=c((p-.58)/.22);
+   w.style.opacity=inE*(1-outE);
+   w.style.transform=`translateY(${(1-inE)*46-outE*30}px) rotate(${(1-inE)*-1.2}deg)`;
+  });
+ });
+ const sr=$('#street').getBoundingClientRect();
+ if(sr.bottom>-60&&sr.top<innerHeight+60){
+  const p=c(-sr.top/(sr.height-innerHeight));
+  const open=c(p/.18);
+  wipe.style.clipPath=`inset(0 0 ${(1-ease(open))*100}% 0)`;
+  const seg=c((p-.18)/.82)*3,idx=Math.min(2,Math.floor(seg)),f=seg-idx;
+  pimgs.forEach((im,k)=>{
+   let o=0;
+   if(k===idx)o=1-c((f-.82)/.18)*(idx<2?1:0);
+   else if(k===idx+1)o=c((f-.82)/.18);
+   else if(k<idx)o=0;
+   im.style.opacity=o;im.style.transform=`scale(${1.12-(k===idx?f:k===idx+1?0:1)*.1}) translateX(${(k===idx?-f:0)*3}%)`;
+  });
+  if(idx!==si&&!(f>.85&&idx<2))setW(idx);
+  wh.style.opacity=c(open*2-.7)*(1-c((f-.8)/.2)*(idx<2?1:0));
+ }
+ navUpd();
+}
+requestAnimationFrame(frame);
+/* intro */
+const intro=$('#intro');
+function kill(){intro.classList.add('hide');document.body.classList.remove('lock');setTimeout(()=>{intro.style.display='none'},700)}
+$('#skip').addEventListener('click',kill);
+document.body.classList.add('lock');
+setTimeout(kill,1900);
+addEventListener('scroll',()=>{},{passive:true});
+</script>
+</body></html>
