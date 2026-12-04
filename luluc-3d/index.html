@@ -99,12 +99,6 @@ footer{padding:34px clamp(16px,5vw,70px) 110px;background:var(--ink);color:rgba(
 <div id="intro"><div class="stamp"><b>Café Luluc</b><i>Smith Street · Brooklyn</i></div><button class="skip" id="skip">Skip</button></div>
 <nav id="nav" class="in"><a class="brand" href="#top"><span class="dot">L</span><span>Café Luluc</span></a><a class="cta" href="tel:+17186253815">Call</a></nav>
 <main id="top"></main>
-<section class="wide" id="street"><div class="pin2" id="pin2">
- <div class="plates" id="plates"></div>
- <div class="wipe" id="wipe"></div>
- <h2 id="wh"></h2>
- <p class="src" id="wsrc">Illustrations of the room and the plates</p>
-</div></section>
 <section id="menu">
  <p class="eyebrow">The menu</p>
  <h2 class="disp">Breakfast, then lunch, then dinner.</h2>
@@ -146,26 +140,19 @@ const stages=DISHES.map((d,i)=>{
  im.addEventListener('error',()=>s.querySelector('.ph').classList.add('miss'));
  return {s,pin:s.querySelector('.pin'),bg:s.querySelector('.bgl'),ph:s.querySelector('.ph'),im,words};
 });
-/* street */
-const plates=$('#plates'),wh=$('#wh'),wipe=$('#wipe');
-['room-1','room-2','room-3'].forEach((n,i)=>{const im=document.createElement('img');im.src=`img/${n}.jpg`;im.alt='Illustration of Café Luluc';im.loading='lazy';im.style.background='linear-gradient(160deg,#4a3524,#8a6a45)';plates.appendChild(im)});
-const pimgs=$$('img',plates);
 /* menu list */
 $('#list').innerHTML=DISHES.map(d=>`<div class="row"><div><span class="nm">${d.n}</span><small>${d.s}</small></div><span class="dots"></span><span class="pz">$${d.p}</span></div>`).join('');
 $('#gal').innerHTML=DISHES.map(d=>`<figure><img src="img/${d.f}.jpg" alt="Illustration of ${d.n}" loading="lazy"></figure>`).join('');
 $$('#gal img').forEach(im=>im.addEventListener('error',()=>{im.parentElement.style.background='linear-gradient(160deg,#8a5a2b,#c98f4f)';im.remove()}));
 const nav=$('#nav');
 function navUpd(){
- const dark=$('#street').getBoundingClientRect();
+ const stEl=$('#street'); const dark=stEl?stEl.getBoundingClientRect():{top:1e9,bottom:-1e9};
  const inStreet=dark.top<innerHeight*.5&&dark.bottom>innerHeight*.5;
  const inMenu=$('#menu').getBoundingClientRect();
  nav.classList.toggle('ondark',inStreet);
  nav.classList.toggle('onlight',!inStreet);
  nav.classList.add('in');
 }
-let si=-1;
-function setW(i){wh.innerHTML=STREET[i].join('<br>');si=i}
-setW(0);
 function frame(now){
  requestAnimationFrame(frame);
  stages.forEach(o=>{
@@ -182,22 +169,6 @@ function frame(now){
    w.style.transform=`translateY(${(1-inE)*46-outE*30}px) rotate(${(1-inE)*-1.2}deg)`;
   });
  });
- const sr=$('#street').getBoundingClientRect();
- if(sr.bottom>-60&&sr.top<innerHeight+60){
-  const p=c(-sr.top/(sr.height-innerHeight));
-  const open=c(p/.18);
-  wipe.style.clipPath=`inset(0 0 ${(1-ease(open))*100}% 0)`;
-  const seg=c((p-.18)/.82)*3,idx=Math.min(2,Math.floor(seg)),f=seg-idx;
-  pimgs.forEach((im,k)=>{
-   let o=0;
-   if(k===idx)o=1-c((f-.82)/.18)*(idx<2?1:0);
-   else if(k===idx+1)o=c((f-.82)/.18);
-   else if(k<idx)o=0;
-   im.style.opacity=o;im.style.transform=`scale(${1.12-(k===idx?f:k===idx+1?0:1)*.1}) translateX(${(k===idx?-f:0)*3}%)`;
-  });
-  if(idx!==si&&!(f>.85&&idx<2))setW(idx);
-  wh.style.opacity=c(open*2-.7)*(1-c((f-.8)/.2)*(idx<2?1:0));
- }
  navUpd();
 }
 requestAnimationFrame(frame);
