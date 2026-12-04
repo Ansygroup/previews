@@ -1,0 +1,15 @@
+name = "stashcamp-leads"
+main = "lead-worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stashcamp-leads"
+database_id = "06c9c8ee-e328-48d8-8c3b-636dc75c5101"
+
+[vars]
+ALLOWED_ORIGINS = "https://ansygroup.github.io,http://localhost:8080"
+
+[[routes]]
+pattern = "leads.chatora.us.ci"
+custom_domain = true

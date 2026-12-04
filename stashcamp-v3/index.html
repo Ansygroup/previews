@@ -47,7 +47,36 @@
 <li><span>01</span><h4 data-ar="الفكرة">Brief</h4><p data-ar="تخبرنا ماذا يقدم نشاطك ولمن، وماذا تريد من الزائر.">Tell us what the business does, who it serves and what you want visitors to do.</p></li>
 <li><span>02</span><h4 data-ar="البناء">Build</h4><p data-ar="نجهز الصفحات والنصوص ونبني الموقع للجوال أولاً.">We draft the pages and copy and build the site mobile first.</p></li>
 <li><span>03</span><h4 data-ar="المراجعة">Review</h4><p data-ar="تراجع المعاينة وتخبرنا بما تريد تغييره.">You check the preview and tell us what to change.</p></li>
-<li><span>04</span><h4 data-ar="الإطلاق">Launch</h4><p data-ar="نسلّم الملفات ونساعدك في النشر.">We hand over the files and help you publish.</p></li></ol></div></section><section class="sec " ><div class="wrap"><p class="kicker"><span></span><b data-ar="أسئلة">FAQ</b></p><h2 data-ar="إجابات &lt;em&gt;مباشرة&lt;/em&gt;">Straight <em>answers</em></h2><div class="faq"><details open><summary data-ar="ماذا أحتاج أن أرسل لكم؟">What do I need to send you?</summary><p data-ar="وصف نشاطك، وعنوانك وساعات العمل، وما تريد من الزائر أن يفعله. نكتب نحن النصوص.">A description of the business, your address and opening hours, and what you want visitors to do. We write the copy.</p></details><details><summary data-ar="هل تعدون بترتيب في جوجل؟">Do you promise Google rankings?</summary><p data-ar="لا. لا أحد يستطيع ذلك بصدق. نسلّم محتوى وإعداداً جيدين، والنتائج تعتمد على عوامل خارج أيدينا.">No. Nobody can honestly promise that. We deliver good content and setup; results depend on things outside our control.</p></details><details><summary data-ar="ماذا تشمل باقات المدونة؟">What is in the blog packages?</summary><p data-ar="عدد المقالات المكتوب في كل باقة، وإعداد المدونة، وربط Google Search Console. الباقتان الأكبر تشملان صور أغلفة.">The number of written articles in each package, blog setup, and Google Search Console connection. The two larger packages include cover images.</p></details></div></div></section><section class="sec cta-sec"><div class="wrap"><div class="ctabox">
+<li><span>04</span><h4 data-ar="الإطلاق">Launch</h4><p data-ar="نسلّم الملفات ونساعدك في النشر.">We hand over the files and help you publish.</p></li></ol></div></section><section class="sec " ><div class="wrap"><p class="kicker"><span></span><b data-ar="أسئلة">FAQ</b></p><h2 data-ar="إجابات &lt;em&gt;مباشرة&lt;/em&gt;">Straight <em>answers</em></h2><div class="faq"><details open><summary data-ar="ماذا أحتاج أن أرسل لكم؟">What do I need to send you?</summary><p data-ar="وصف نشاطك، وعنوانك وساعات العمل، وما تريد من الزائر أن يفعله. نكتب نحن النصوص.">A description of the business, your address and opening hours, and what you want visitors to do. We write the copy.</p></details><details><summary data-ar="هل تعدون بترتيب في جوجل؟">Do you promise Google rankings?</summary><p data-ar="لا. لا أحد يستطيع ذلك بصدق. نسلّم محتوى وإعداداً جيدين، والنتائج تعتمد على عوامل خارج أيدينا.">No. Nobody can honestly promise that. We deliver good content and setup; results depend on things outside our control.</p></details><details><summary data-ar="ماذا تشمل باقات المدونة؟">What is in the blog packages?</summary><p data-ar="عدد المقالات المكتوب في كل باقة، وإعداد المدونة، وربط Google Search Console. الباقتان الأكبر تشملان صور أغلفة.">The number of written articles in each package, blog setup, and Google Search Console connection. The two larger packages include cover images.</p></details></div></div></section><!-- Quote form: paste this block into index.html immediately BEFORE the final
+     <section class="sec cta-sec"> block. Endpoint comes from data-endpoint. -->
+<section class="sec" id="sc-quote-sec">
+  <div class="wrap">
+    <p class="kicker"><span></span><b data-ar="عرض سعر">GET A QUOTE</b></p>
+    <h2 data-ar="عرض سعر في &lt;em&gt;سطرين&lt;/em&gt;">A quote in <em>two lines</em></h2>
+    <p class="lead" data-ar="اكتب نشاطك وإيه اللي محتاجه، ونرد عليك بخطة وسعر ثابت خلال يوم عمل.">Tell us the business and what you need. You get a plan and a fixed price within one working day.</p>
+    <form class="form" id="sc-quote" novalidate data-endpoint="https://leads.chatora.us.ci/lead">
+      <label><span data-ar="الاسم">Name</span><input name="name" autocomplete="name" required></label>
+      <label><span data-ar="البريد الإلكتروني">Email</span><input name="email" type="email" autocomplete="email" required></label>
+      <label><span data-ar="النشاط أو الموقع الحالي">Business or current website</span><input name="business" required></label>
+      <label><span data-ar="ما تحتاجه">What you need</span>
+        <select name="need">
+          <option value="website" data-ar="موقع">Website</option>
+          <option value="seo-starter" data-ar="مدونة SEO: الأساسية">SEO blog: Starter</option>
+          <option value="seo-growth" data-ar="مدونة SEO: النمو">SEO blog: Growth</option>
+          <option value="seo-complete" data-ar="مدونة SEO: الكاملة">SEO blog: Complete</option>
+          <option value="other" data-ar="حاجة تانية">Something else</option>
+        </select>
+      </label>
+      <label><span data-ar="رسالتك">Message</span><textarea name="message" rows="4"></textarea></label>
+      <label class="sc-hp" aria-hidden="true"><span>Website</span><input name="company_website" tabindex="-1" autocomplete="off"></label>
+      <button class="cta big" type="submit" data-ar="اطلب عرض السعر">Get the quote <span class="ar-flip">&rarr;</span></button>
+      <p class="hint" id="sc-quote-hint" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+
+<section class="sec cta-sec"><div class="wrap"><div class="ctabox">
 <p class="kicker light"><span></span><b data-ar="تواصل">CONTACT</b></p>
 <h2 data-ar="جاهز لموقع <em>يخدم نشاطك؟</em>">Ready for a site <em>that works for you?</em></h2>
 <p data-ar="راسلنا بنبذة عن نشاطك وسنرد عليك بخطة وسعر.">Tell us about your business by email. We reply with a plan and a price.</p>
@@ -60,5 +89,6 @@
   </div>
 </footer>
 <script src="app.js?v=6"></script>
+<script src="quote-form.js?v=1"></script>
 </body>
 </html>
