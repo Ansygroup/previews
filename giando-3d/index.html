@@ -171,7 +171,7 @@ function frame(now){requestAnimationFrame(frame);
   const ld=c((now-o.t0)/1300);
   o.ph.style.transform=`scale(${1+a*.14}) translateY(${-a*4}%)`;o.im.style.transform=`translateY(${-a*6}%) scale(${1+a*.07})`;
   o.bg.style.transform=`scale(${1.12+a*.12}) translateY(${a*7}%)`;
-  o.chars.forEach((s,k)=>{const e=RM?1:c(ld*1.8-k*.05);const out=c((p-.55)/.25);s.style.opacity=e*(1-out);s.style.transform=`translateY(${(1-e)*70-out*40}px)`});
+  o.chars.forEach((s,k)=>{const e=RM?1:c(ld*2-k/o.chars.length);const out=c((p-.55)/.25);s.style.opacity=e*(1-out);s.style.transform=`translateY(${(1-e)*70-out*40}px)`});
   o.pin.style.opacity=1;
   /* draw dust only for the visible stage */
   const {cx,P,cv}=o;cx.clearRect(0,0,cv.width,cv.height);if(!RM){cx.fillStyle='rgba(255,236,210,.55)';P.forEach(q=>{q.y-=q.s/60;q.a+=.01;if(q.y<-.05)q.y=1.05;const x=(q.x+Math.sin(q.a)*.02-p*.1*q.r*.3)*cv.width;cx.globalAlpha=.25+.3*Math.sin(q.a);cx.beginPath();cx.arc(x,q.y*cv.height,q.r*(1+p),0,6.3);cx.fill()})}
