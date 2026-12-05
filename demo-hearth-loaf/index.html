@@ -74,7 +74,16 @@ h1,h2{letter-spacing:-.02em}.sec p,.hero p.l{max-width:65ch}.price,.mi em{font-v
 @media(max-width:860px){.fab{transform:translateY(160%);transition:transform .3s}.fab.on{transform:none}.trust .wrap{grid-template-columns:1fr 1fr;padding:0 24px}.trust div.t{padding:16px 14px;border-left:0;border-top:1px solid color-mix(in srgb,var(--bg) 22%,transparent)}.trust div.t:nth-child(-n+2){border-top:0}.trust div.t:nth-child(odd){padding-left:0}
 .fab{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:30;text-align:center;box-shadow:0 14px 30px -10px #000a}body{padding-bottom:78px}.nav .btn{display:none}.nav .wrap{height:60px}.hero .btn{display:block;width:100%;text-align:center;margin:0 0 10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
-@media(prefers-color-scheme:dark){:root{--bg:#17130d;--alt:#201a10;--card:#241d12;--ink:#f6ecd8;--mut:#bba98a;--line:#3b3020;--acc:#e8923a}}</style></head><body>
+@media(prefers-color-scheme:dark){:root{--bg:#17130d;--alt:#201a10;--card:#241d12;--ink:#f6ecd8;--mut:#bba98a;--line:#3b3020;--acc:#e8923a}}/* mobile nav + hero spacing fix (2026-12-05) */
+@media(max-width:860px){
+  .nav .wrap{height:auto;min-height:56px;flex-wrap:wrap;padding-top:8px;padding-bottom:6px;row-gap:4px}
+  .nav nav{display:flex;gap:18px;width:100%;overflow-x:auto;font-size:14px;scrollbar-width:none;-ms-overflow-style:none}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{white-space:nowrap}
+  .hero{padding-top:20px}
+  .hero.bleed>div:first-child{padding-top:24px}
+}
+</style></head><body>
 <div class="demo">Sample site for a fictional business, built by <a href="https://ansygroup.github.io/previews/stashcamp-v3/projects.html">Stash Camp</a>. Nothing here is real and no form is sent.</div>
 <header class="nav"><div class="wrap"><a class="logo" href="#top">Hearth Loaf</a><nav><a href="#bread">Today's bake</a><a href="#order">Pre-order</a></nav><a class="btn" href="#order">Pre-order</a></div></header>
 <main id="top">
