@@ -1,0 +1,127 @@
+/* ============================================================
+   ANSY DESIGN KIT — tokens
+   One system, three palettes. Everything downstream reads these.
+   Logical properties only (no left/right) so RTL mirrors for free.
+   ============================================================ */
+
+/* ---------- Palette A · warm editorial (default) ---------- */
+:root {
+  color-scheme: light;
+  --ink: #1a1512;
+  --ink-2: #4f463d;
+  --ink-3: #7b6f63;
+  --paper: #faf6ef;
+  --paper-2: #f2e9dc;
+  --paper-3: #e8dbc8;
+  --line: color-mix(in oklab, var(--ink) 14%, transparent);
+  --line-strong: color-mix(in oklab, var(--ink) 28%, transparent);
+  --accent: #b0412a;
+  --accent-ink: #fff8f2;
+  --accent-2: #1f4d3d;
+  --focus: #b0412a;
+}
+
+/* ---------- Palette B · dark cinematic ---------- */
+[data-theme="cinematic"] {
+  color-scheme: dark;
+  --ink: #f2efe8;
+  --ink-2: #c6c0b4;
+  --ink-3: #948c7f;
+  --paper: #0b0c0e;
+  --paper-2: #111319;
+  --paper-3: #191c23;
+  --line: rgba(242, 239, 232, 0.14);
+  --line-strong: rgba(242, 239, 232, 0.32);
+  --accent: #c9a45c;
+  --accent-ink: #0b0c0e;
+  --accent-2: #7d94b8;
+  --focus: #c9a45c;
+}
+
+/* ---------- Palette C · clean clinical ---------- */
+[data-theme="clinical"] {
+  color-scheme: light;
+  --ink: #0d1a1c;
+  --ink-2: #3d5255;
+  --ink-3: #6b8083;
+  --paper: #ffffff;
+  --paper-2: #f2f7f7;
+  --paper-3: #e2eeee;
+  --line: rgba(13, 26, 28, 0.12);
+  --line-strong: rgba(13, 26, 28, 0.26);
+  --accent: #0d6e63;
+  --accent-ink: #ffffff;
+  --accent-2: #cdeee7;
+  --focus: #0d6e63;
+}
+
+/* ---------- Type ---------- */
+:root {
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-text: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --step--2: clamp(0.75rem, 0.73rem + 0.1vw, 0.8125rem);
+  --step--1: clamp(0.875rem, 0.85rem + 0.16vw, 0.9375rem);
+  --step-0: clamp(1rem, 0.97rem + 0.2vw, 1.0625rem);
+  --step-1: clamp(1.15rem, 1.08rem + 0.42vw, 1.375rem);
+  --step-2: clamp(1.4rem, 1.26rem + 0.78vw, 1.875rem);
+  --step-3: clamp(1.75rem, 1.46rem + 1.5vw, 2.5rem);
+  --step-4: clamp(2.1rem, 1.6rem + 2.6vw, 3.4rem);
+  --step-5: clamp(2.6rem, 1.7rem + 4.4vw, 5rem);
+  --step-6: clamp(3.1rem, 1.8rem + 6.8vw, 7.25rem);
+
+  --leading-display: 0.98;
+  --leading-body: 1.6;
+  --tracking-display: -0.022em;
+  --tracking-label: 0.14em;
+  --measure: 62ch;
+  --measure-tight: 46ch;
+}
+
+/* ---------- Space (8pt rhythm, three registers) ---------- */
+:root {
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 9rem;
+  --section-y: clamp(4.5rem, 8.5vw, 8.5rem);
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --max: 78rem;
+  --max-narrow: 52rem;
+}
+
+/* ---------- Radii (two only) + elevation ---------- */
+:root {
+  --radius-xs: 2px;
+  --radius-s: 6px;
+  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.04), 0 10px 28px -16px rgba(0, 0, 0, 0.2);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.06), 0 32px 70px -30px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Motion ---------- */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-1: 180ms;
+  --dur-2: 320ms;
+  --dur-3: 600ms;
+  --dur-4: 900ms;
+}
+
+/* ---------- Arabic stack: same scale, Arabic-correct leading ---------- */
+html[lang="ar"] {
+  --font-display: "Amiri", "Noto Naskh Arabic", serif;
+  --font-text: "IBM Plex Sans Arabic", "Noto Sans Arabic", system-ui, sans-serif;
+  --leading-display: 1.24;
+  --leading-body: 1.85;
+  --tracking-display: 0;
+  --tracking-label: 0;
+  --measure: 56ch;
+}
