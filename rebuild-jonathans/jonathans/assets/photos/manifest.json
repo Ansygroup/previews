@@ -1,0 +1,104 @@
+{
+  "images": [
+    {
+      "id": "bli-keelung-local-office-business-card-20150519",
+      "title": "BLI Keelung Local Office business card 20150519.jpg",
+      "alt": "BLI Keelung Local Office business card 20150519.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Solomon203",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BLI_Keelung_Local_Office_business_card_20150519.jpg",
+      "width": 1600,
+      "height": 1200,
+      "focal": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "derivatives": [
+        {
+          "kind": "hero",
+          "width": 480,
+          "path": "images/bli-keelung-local-office-business-card-20150519-hero-480.jpg",
+          "ratio": "16:9"
+        },
+        {
+          "kind": "hero",
+          "width": 768,
+          "path": "images/bli-keelung-local-office-business-card-20150519-hero-768.jpg",
+          "ratio": "16:9"
+        },
+        {
+          "kind": "hero",
+          "width": 1200,
+          "path": "images/bli-keelung-local-office-business-card-20150519-hero-1200.jpg",
+          "ratio": "16:9"
+        },
+        {
+          "kind": "hero",
+          "width": 1600,
+          "path": "images/bli-keelung-local-office-business-card-20150519-hero-1600.jpg",
+          "ratio": "16:9"
+        },
+        {
+          "kind": "portrait",
+          "width": 480,
+          "path": "images/bli-keelung-local-office-business-card-20150519-portrait-480.jpg",
+          "ratio": "4:5"
+        },
+        {
+          "kind": "portrait",
+          "width": 768,
+          "path": "images/bli-keelung-local-office-business-card-20150519-portrait-768.jpg",
+          "ratio": "4:5"
+        }
+      ],
+      "primary": "hero",
+      "origin": "stock"
+    }
+  ],
+  "rejected": [],
+  "widths": [
+    480,
+    768,
+    1200,
+    1600
+  ],
+  "logo": {
+    "path": "assets/photos/logo.png",
+    "sourceUrl": "https://jonathansbarbershop.com/",
+    "source": "The business site",
+    "origin": "owner"
+  },
+  "ownerSupplied": 0,
+  "stockFallback": true,
+  "queries": [
+    "local business"
+  ],
+  "refusedSources": [
+    {
+      "title": "File:Local business on Station Road - geograph.org.uk - 443081.jpg",
+      "licence": "CC BY-SA 2.0",
+      "reason": "source too small"
+    },
+    {
+      "title": "File:Local business - Reading Road, Chineham - geograph.org.uk - 822703.jpg",
+      "licence": "CC BY-SA 2.0",
+      "reason": "source too small"
+    },
+    {
+      "title": "File:Local business entrance - geograph.org.uk - 837687.jpg",
+      "licence": "CC BY-SA 2.0",
+      "reason": "source too small"
+    }
+  ],
+  "notes": [
+    "owner photo 1 unusable (unreadable)",
+    "owner photo 2 unusable (unreadable)",
+    "owner photo 3 unusable (unreadable)",
+    "owner photo 4 unusable (unreadable)",
+    "owner photo 5 unusable (unreadable)",
+    "owner photo 6 unusable (unreadable)"
+  ],
+  "acquiredAt": "2026-12-05T07:32:10.324Z"
+}

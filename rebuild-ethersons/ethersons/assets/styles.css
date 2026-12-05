@@ -1,0 +1,26 @@
+html, body { max-width: 100%; overflow-x: hidden; }
+body { background: #F5EEE3; color: #17130F; font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+.pack-hero { padding-block: clamp(3rem, 8vw, 7rem) clamp(2rem, 5vw, 4rem); }
+.pack-hero h1 { font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+.pack-accent { color: #B4462A; }
+.pack-photo { width: 100%; height: auto; display: block; }
+.pack-card { border: 1px solid rgba(23,19,15,0.14); }
+.pack-skip { position: absolute; inset-inline-start: -9999px; }
+:focus-visible { outline: 3px solid #B4462A; outline-offset: 3px; }
+a:focus-visible, button:focus-visible, .btn:focus-visible, .navbar-brand:focus-visible { outline: 3px solid #B4462A; outline-offset: 3px; }
+.pack-skip:focus { inset-inline-start: 1rem; top: 1rem; z-index: 10; background: #17130F; color: #F5EEE3; padding: 0.5rem 1rem; }
+.pack-reveal { opacity: 0; transform: translateY(10px); transition: opacity 220ms ease, transform 220ms ease; }
+.pack-reveal-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .pack-reveal { opacity: 1; transform: none; transition: none; } }
+.pack-spec { list-style: none; margin: 0; padding: 0; }
+.pack-spec-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1.25rem; padding-block: 0.6rem; border-block-end: 1px solid rgba(23,19,15,0.12); }
+.pack-spec-row:last-child { border-block-end: 0; }
+.pack-spec-label { color: #6F6357; }
+.pack-spec-value { font-weight: 700; text-align: end; white-space: nowrap; }
+.pack-footer { border-top: 1px solid rgba(23,19,15,0.14); margin-top: 4rem; padding-block: 2.5rem; }
+.pack-shell { max-width: 1120px; margin-inline: auto; padding-inline: 1.25rem; }
+.pack-gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.pack-gallery figure { margin: 0; }
+.pack-gallery img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 0.5rem; }
+.pack-gallery figcaption { font-size: 0.7rem; opacity: 0.6; margin-top: 0.35rem; }
+.pack-logo { height: 1.75rem; width: auto; margin-inline-end: 0.5rem; vertical-align: middle; }
