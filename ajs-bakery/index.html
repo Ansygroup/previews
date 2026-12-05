@@ -1,54 +1,333 @@
 <!doctype html>
-<html lang="en-IE">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AJs Bakery | Celebration cakes, cupcakes and cheesecakes, Templeogue, Dublin 6W</title>
-<meta name="description" content="AJs Bakery, Templeville Drive, Templeogue, Dublin 6W. Cakes, cupcakes, cheesecakes, brownies and traybakes, baked since 2012. Gluten-free cakes available.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#fbf5ea">
-<link rel="preload" href="fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>document.documentElement.className+=" js";</script>
+<title>AJs Bakery, Templeogue — concept preview</title>
+<meta name="description" content="Concept preview of a new one-page site for AJs Bakery, 150 Templeville Drive, Templeogue, Dublin 6W. Madeira, red velvet, carrot, toffee and chocolate fudge cakes, gluten-free, phone 086 668 6263.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#b0412a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=80">
+<link rel="stylesheet" href="../_kit/css/tokens.css">
+<link rel="stylesheet" href="../_kit/css/base.css">
+<style>
+  /* ---- template: bakery · warm editorial palette ---- */
+  .hero { padding-block-start: clamp(2rem, 4vw, 3.5rem); }
+  .hero__grid { display: grid; gap: clamp(2rem, 4vw, 3.5rem); align-items: center; }
+  @media (min-width: 62rem) { .hero__grid { grid-template-columns: 1fr 1.05fr; } }
+  .hero h1 { font-size: clamp(2.9rem, 5.6vw, 4.8rem); font-weight: 300; }
+  .hero h1 em { font-style: italic; font-weight: 400; }
+  .hero__media { position: relative; }
+  .hero__media img {
+    inline-size: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius-xs);
+  }
+  @media (min-width: 62rem) {
+    .hero__media { margin-inline-end: calc(var(--gutter) * -1); }
+    .hero__media img { aspect-ratio: 5 / 6; border-start-end-radius: 0; border-end-end-radius: 0; }
+  }
+  .hero__caption {
+    position: absolute;
+    inset-block-end: var(--space-m);
+    inset-inline-start: var(--space-m);
+    background: color-mix(in oklab, var(--paper) 92%, transparent);
+    backdrop-filter: blur(6px);
+    padding: var(--space-2xs) var(--space-s);
+    border-radius: var(--radius-pill);
+    font-size: var(--step--2);
+    letter-spacing: 0.02em;
+  }
+
+  .strip { border-block: 1px solid var(--line); padding-block: var(--space-s); font-family: var(--font-display); font-size: var(--step-1); color: var(--ink-2); }
+  .strip .marquee__track span { display: inline-flex; align-items: center; gap: var(--space-m); }
+  .strip .dot { inline-size: 5px; block-size: 5px; border-radius: 50%; background: var(--accent); flex: none; }
+
+  .bake { display: grid; gap: var(--space-l); }
+  @media (min-width: 60rem) { .bake { grid-template-columns: 0.75fr 1.25fr; gap: var(--space-2xl); } }
+  .bake__head { align-self: start; }
+  @media (min-width: 60rem) { .bake__head { position: sticky; inset-block-start: 7rem; } }
+  .bake__item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-2xs) var(--space-m);
+    padding-block: var(--space-m);
+    border-block-start: 1px solid var(--line);
+    align-items: baseline;
+    transition: background var(--dur-2) var(--ease-out), padding-inline var(--dur-2) var(--ease-out);
+  }
+  .bake__item:first-child { border-block-start: 0; }
+  .bake__item:hover { background: color-mix(in oklab, var(--paper-2) 60%, transparent); padding-inline: var(--space-s); }
+  .bake__item h3 { font-size: var(--step-2); font-weight: 400; }
+  .bake__item p { grid-column: 1 / 2; color: var(--ink-2); font-size: var(--step--1); }
+  .bake__price { font-family: var(--font-mono); font-size: var(--step--1); font-variant-numeric: tabular-nums; color: var(--ink); }
+  .bake__item.is-out { opacity: 0.55; }
+  .bake__item.is-out .bake__price { text-decoration: line-through; }
+  .tag { display: inline-block; font-family: var(--font-text); font-size: var(--step--2); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--accent); }
+
+  .story { background: var(--paper-2); }
+  .story__grid { display: grid; gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  @media (min-width: 60rem) { .story__grid { grid-template-columns: 1fr 1fr; } }
+  .story__media { overflow: hidden; border-radius: var(--radius-xs); }
+  .story__media img { inline-size: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+  .story h2 { font-size: var(--step-4); font-weight: 300; }
+  .story blockquote {
+    margin: var(--space-l) 0 0;
+    padding-inline-start: var(--space-m);
+    border-inline-start: 1px solid var(--accent);
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: var(--step-2);
+    line-height: 1.3;
+  }
+
+  .gallery { display: grid; gap: var(--space-s); }
+  @media (min-width: 48rem) {
+    .gallery { grid-template-columns: 1.3fr 0.7fr; grid-template-rows: auto auto; }
+    .gallery > :first-child { grid-row: span 2; }
+  }
+  .gallery figure { margin: 0; }
+  .gallery img { inline-size: 100%; block-size: 100%; object-fit: cover; aspect-ratio: 1 / 1; }
+  .gallery > :first-child img { aspect-ratio: 4 / 5; }
+
+  .visit { display: grid; gap: var(--space-2xl); }
+  @media (min-width: 56rem) { .visit { grid-template-columns: 1fr 1fr; } }
+  .hours { display: grid; gap: 0; }
+  .hours div { display: grid; grid-template-columns: 1fr auto; padding-block: var(--space-xs); border-block-start: 1px solid var(--line); font-size: var(--step--1); }
+  .hours div:first-child { border-block-start: 0; }
+  .hours div span:last-child { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+
+  form { display: grid; gap: var(--space-s); }
+  .field { display: grid; gap: var(--space-3xs); }
+  .field label { font-size: var(--step--2); letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--ink-3); }
+  .field input, .field select, .field textarea {
+    background: var(--paper);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-xs);
+    padding: 0.8rem 0.9rem;
+    font-size: var(--step-0);
+    transition: border-color var(--dur-1) linear;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); outline: none; }
+  .field textarea { min-block-size: 5.5rem; resize: vertical; }
+  .form-row { display: grid; gap: var(--space-s); }
+  @media (min-width: 30rem) { .form-row { grid-template-columns: 1fr 1fr; } }
+
+  .footer-grid { display: grid; gap: var(--space-l); }
+  @media (min-width: 48rem) { .footer-grid { grid-template-columns: 1.4fr 0.6fr; } }
+</style>
 </head>
-<body>
+<body data-theme="warm">
 <a class="skip" href="#main">Skip to content</a>
-<nav class="nav" aria-label="Main">
-<a class="logo" href="#top">AJs Bakery</a>
-<ul><li><a href="#bakes">What we bake</a></li><li><a href="#story">The bakery</a></li><li><a href="#visit">Visit</a></li></ul>
-<a class="btn sm" href="https://www.facebook.com/1613756918648883">Message us</a>
-</nav>
-<main id="main">
-<header class="hero" id="top">
-<img class="bgimg" src="hero.jpg" alt="A box of AJs Bakery cupcakes with chocolate, Oreo, Kinder and Jammie Dodger toppings" fetchpriority="high" onerror="this.remove()">
-<div class="hin">
-<p class="label rise">Bakery &middot; Templeogue &middot; since 2012</p>
-<h1><span class="ln"><span>Cakes for the</span></span><span class="ln"><span>days that <em>matter</em>.</span></span></h1>
-<p class="sub rise">Irish-owned, baked in Templeogue. Cupcakes, cheesecakes, brownies and celebration cakes.</p>
-<div class="ctas rise"><a class="btn" href="https://www.facebook.com/1613756918648883">Message the bakery <span class="ar">&#8599;</span></a><a class="btn ghost" href="#visit">Find us</a></div>
+
+<div style="background:#3a1f16;color:#f7ece2;font-size:0.78rem;letter-spacing:0.02em;text-align:center;padding:0.55rem 1rem">
+  <strong>Concept preview</strong> for AJs Bakery — not the bakery's live site.
 </div>
-<div class="bar rise"><span><b>Templeville Drive</b>, Templeogue, Dublin 6W</span><span>Mon&ndash;Fri 7am&ndash;5pm</span><span>Sat&ndash;Sun 8am&ndash;5pm</span><span>Gluten-free cakes available</span></div>
+
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="brand" href="#main">AJs <small>Bakery · Templeogue</small></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#cakes">Cakes</a>
+      <a href="#story">The bakery</a>
+      <a href="#visit">Order</a>
+      <a href="#preview">About this preview</a>
+    </nav>
+    <div class="header-actions">
+      <a class="link" href="tel:+353866686263">086 668 6263</a>
+      <a class="btn" href="tel:+353866686263" data-magnetic="6">Order a cake
+        <svg class="icon icon--directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
 </header>
-<div class="strip" aria-hidden="true"><div class="track"><div class="set"><span>Baked in Templeogue since 2012</span><span>Irish ingredients</span><span>Gluten-free cakes available</span><span>Birthdays, communions, confirmations</span><span>Order on Facebook</span></div><div class="set"><span>Baked in Templeogue since 2012</span><span>Irish ingredients</span><span>Gluten-free cakes available</span><span>Birthdays, communions, confirmations</span><span>Order on Facebook</span></div></div></div>
-<section class="s" id="bakes"><div class="wrap">
-<div class="head rv"><div><p class="label">01 &mdash; The counter</p><h2>What is on the <em>counter</em></h2></div><p class="lead">A wide range, baked for small parties and big days. Message the bakery to ask what is ready and to order for a date.</p></div>
-<div class="cards"><article class="card rv"><div><span class="n">01</span><h3>Cupcakes</h3></div><p>Piled with buttercream and toppings. Boxes for birthdays and parties.</p></article><article class="card rv"><div><span class="n">02</span><h3>Cheesecakes</h3></div><p>Baked in a wide range of flavours, whole or for sharing.</p></article><article class="card rv"><div><span class="n">03</span><h3>Cakes</h3></div><p>Strawberry Madeira, lemon, toffee, carrot, chocolate fudge and red velvet.</p></article><article class="card rv"><div><span class="n">04</span><h3>Brownies and traybakes</h3></div><p>For the tea tray, the school run and the office.</p></article></div>
-</div></section>
-<section class="s story" id="story"><div class="wrap">
-<p class="label rv">02 &mdash; The bakery</p>
-<p class="stmt">Founded in 2012 and Irish owned. AJs Bakery uses fresh local Irish ingredients and bakes for birthdays, communions, confirmations and every small party in between.</p>
-<div class="ph rv"><figure><img src="hero.jpg" alt="Cupcakes in a box, topped with Kinder, Oreo and Jammie Dodger biscuits" loading="lazy" onerror="this.parentNode.remove()"></figure><figure><img src="box.jpg" alt="Cupcakes topped with walnut and Ferrero Rocher in a white box" loading="lazy" onerror="this.parentNode.remove()"></figure></div>
-<div class="facts rv"><div class="fact"><b>2012</b><span>Founded in Dublin</span></div><div class="fact"><b>Gluten-free</b><span>Cakes available, ask when you order</span></div><div class="fact"><b>Facebook</b><span>Where orders and questions go</span></div></div>
-</div></section>
-<section class="s" id="visit"><div class="wrap close">
-<div class="rv"><p class="label">03 &mdash; Visit</p><h2>Come to the <em>counter</em></h2>
-<dl class="info"><dt>Address</dt><dd>Templeville Drive, Templeogue,<br>Dublin 6W</dd><dt>Hours</dt><dd>Mon&ndash;Fri 7am&ndash;5pm<br>Sat&ndash;Sun 8am&ndash;5pm</dd><dt>Phone</dt><dd><a href="tel:+353866686263">086 668 6263</a></dd><dt>Facebook</dt><dd><a href="https://www.facebook.com/1613756918648883">AJs Bakery</a></dd></dl>
-<p class="note">Hours and phone are from the bakery&rsquo;s public listings. Check the Facebook page before a special trip.</p></div>
-<div class="offer rv"><p class="label">Ordering</p><h3>Tell them the date. They will tell you what is possible.</h3><ul><li>Message on Facebook with the occasion and the date</li><li>Say if you need gluten-free</li><li>Collect from the bakery in Templeogue</li></ul><a class="btn" href="https://www.facebook.com/1613756918648883">Message us on Facebook <span class="ar">&#8599;</span></a></div>
-</div></section>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="stack stack--l page-enter">
+        <p class="eyebrow">Templeville Drive · Templeogue, Dublin 6W</p>
+        <h1>Cakes for<br><em>the occasion.</em></h1>
+        <p class="lede">A traditional Irish bakery in Templeogue since 2012: Madeira, red velvet, carrot, toffee and chocolate fudge, cheesecakes and cupcakes — gluten-free included.</p>
+        <div class="hero__actions" style="display:flex; flex-wrap:wrap; gap: var(--space-s) var(--space-m); align-items:center">
+          <a class="btn" href="tel:+353866686263" data-magnetic="8">Call 086 668 6263
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6.5 3h3l1.5 4.5-2 1.5a11 11 0 0 0 6 6l1.5-2 4.5 1.5v3A2.5 2.5 0 0 1 18.5 21C10.5 21 3 13.5 3 5.5A2.5 2.5 0 0 1 6.5 3Z"/></svg>
+          </a>
+          <a class="link" href="#cakes">See the cakes</a>
+        </div>
+      </div>
+      <div class="hero__media" data-reveal="scale">
+        <img src="https://images.unsplash.com/photo-1567042661848-7161ce446f85?auto=format&fit=crop&w=1400&q=80"
+             srcset="https://images.unsplash.com/photo-1567042661848-7161ce446f85?auto=format&fit=crop&w=800&q=80 800w,
+                     https://images.unsplash.com/photo-1567042661848-7161ce446f85?auto=format&fit=crop&w=1400&q=80 1400w"
+             sizes="(min-width: 62rem) 48vw, 92vw" width="1400" height="1680"
+             alt="A baker holding a freshly baked loaf — illustrative photography" fetchpriority="high">
+        <span class="hero__caption">Templeogue · illustrative photography</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="strip" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>Strawberry Madeira</span><span class="dot"></span><span>Red velvet</span><span class="dot"></span><span>Carrot</span><span class="dot"></span><span>Toffee</span><span class="dot"></span><span>Chocolate fudge</span><span class="dot"></span><span>Cheesecakes</span><span class="dot"></span><span>Gluten-free</span><span class="dot"></span>
+      </div>
+      <div class="marquee__track">
+        <span>Strawberry Madeira</span><span class="dot"></span><span>Red velvet</span><span class="dot"></span><span>Carrot</span><span class="dot"></span><span>Toffee</span><span class="dot"></span><span>Chocolate fudge</span><span class="dot"></span><span>Cheesecakes</span><span class="dot"></span><span>Gluten-free</span><span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAKES -->
+  <section class="section" id="cakes">
+    <div class="wrap bake">
+      <div class="bake__head stack">
+        <p class="eyebrow">Cakes</p>
+        <h2 class="display-3">Six sponges, one counter.</h2>
+        <p class="muted measure">The range the bakery lists itself: sponge cakes, cheesecakes and cupcakes, with gluten-free cakes alongside. A page like this turns that list into something you can order from a phone.</p>
+      </div>
+
+      <div class="bake__list" data-stagger="70">
+        <article class="bake__item" data-reveal>
+          <h3>Strawberry Madeira</h3>
+          <span class="bake__price">Sponge</span>
+          <p>The traditional one, and the one most birthdays in Templeogue still ask for.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Red velvet</h3>
+          <span class="bake__price">Sponge</span>
+          <p>Deep red crumb, cream cheese finish.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Carrot cake</h3>
+          <span class="bake__price">Sponge</span>
+          <p>Spiced, with the frosting on the side of generous.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Toffee</h3>
+          <span class="bake__price">Sponge</span>
+          <p>Sticky, sweet, the one that goes first at a party.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Chocolate fudge</h3>
+          <span class="bake__price">Sponge</span>
+          <p>For the chocolate people, and there are always chocolate people.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Cheesecakes &amp; cupcakes</h3>
+          <span class="bake__price">Counter</span>
+          <p>Smaller things for the table, made alongside the cakes.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Gluten-free cakes</h3>
+          <span class="bake__price">On request</span>
+          <p>Baked so nobody at the party has to skip dessert.</p>
+        </article>
+        <article class="bake__item" data-reveal>
+          <h3>Parties &amp; occasions</h3>
+          <span class="bake__price">Order ahead</span>
+          <p>Birthdays, communions, confirmations and small parties — ring the bakery and talk it through.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story" id="story">
+    <div class="wrap story__grid">
+      <div class="story__media" data-reveal="fade">
+        <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=1000&q=80"
+             width="1000" height="1333" loading="lazy"
+             alt="Cakes and bakes on a bakery shelf — illustrative photography">
+      </div>
+      <div class="stack stack--l">
+        <p class="eyebrow">The bakery</p>
+        <h2>Irish owned, baking in Templeogue since 2012.</h2>
+        <p class="muted measure">AJs is a traditional Irish-owned bakery on Templeville Drive. It bakes to order as much as it bakes for the counter: cakes for birthdays, communions and confirmations, and small parties where the cake is the point.</p>
+        <p class="muted measure">The current online presence is a directory listing and a Facebook page. This page gives the bakery one address of its own, with the phone number at the top and the cake list where a customer can actually read it.</p>
+        <blockquote>“We bake a wide range of cakes, cheesecakes and cupcakes.”<br><span class="small" style="font-style:normal; font-family: var(--font-text); color: var(--ink-3)">AJs Bakery, from its own listing</span></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / ORDER -->
+  <section class="section" id="visit" style="background: var(--paper-2)">
+    <div class="wrap visit">
+      <div class="stack stack--l">
+        <div class="stack">
+          <p class="eyebrow">Order</p>
+          <h2 class="display-3">Ring the bakery, talk to a person.</h2>
+          <p class="muted measure">Cakes are made to order, so the phone call is where it starts: what the occasion is, how many it feeds, and when you need it. The page just makes that call one tap away.</p>
+        </div>
+        <a class="btn" href="tel:+353866686263" data-magnetic="8">Call 086 668 6263
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6.5 3h3l1.5 4.5-2 1.5a11 11 0 0 0 6 6l1.5-2 4.5 1.5v3A2.5 2.5 0 0 1 18.5 21C10.5 21 3 13.5 3 5.5A2.5 2.5 0 0 1 6.5 3Z"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="mailto:ajbakeries@gmail.com?subject=Cake%20order">Email the bakery</a>
+      </div>
+
+      <div class="stack stack--l">
+        <div class="stack">
+          <p class="eyebrow">Find us</p>
+          <h2 class="display-3">Templeville Drive, Templeogue.</h2>
+          <p class="muted">150 Templeville Drive, Templeogue Village, Dublin 6W. <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=AJs+Bakery+150+Templeville+Drive+Templeogue+Dublin+6W" rel="noopener">Open in maps</a></p>
+        </div>
+        <div class="hours">
+          <div><span>Telephone</span><span>086 668 6263</span></div>
+          <div><span>Email</span><span>ajbakeries@gmail.com</span></div>
+          <div><span>Collection</span><span>By arrangement</span></div>
+        </div>
+        <p class="small muted">Opening hours are not published by the bakery, so this page does not invent them. One line here once they tell us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVIEW NOTE -->
+  <section class="section section--tight" id="preview">
+    <div class="wrap grid grid--split" style="--gap: var(--space-2xl)">
+      <div class="stack">
+        <p class="eyebrow">About this preview</p>
+        <h2 class="display-3">What is real, and what waits for you.</h2>
+      </div>
+      <div class="stack stack--s">
+        <p class="small"><strong>Real:</strong> the name, the address, the phone, the email, the cake range and the occasions, all from the bakery's own listing.</p>
+        <p class="small"><strong>Illustrative:</strong> the photography. Photos of the bakery's own cakes drop into the same crops before launch.</p>
+        <p class="small"><strong>Waiting for you:</strong> opening hours, prices, and photos of the cakes you actually sell most of.</p>
+        <p class="tiny muted">Built on the Ansy Design Kit. Photography from Unsplash under the Unsplash License — Mae Mu, Yeh Xintong.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer><div class="wrap"><span>AJs Bakery &middot; Templeogue, Dublin 6W</span><span>Preview website by Stash Camp. Photographs from the bakery&rsquo;s public listing.</span></div></footer>
-<script src="script.js"></script>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="brand" href="#main">AJs <small>Bakery · Templeogue</small></a>
+      <p class="small" style="margin-block-start: var(--space-s)">150 Templeville Drive, Templeogue Village<br>Dublin 6W<br>086 668 6263 · ajbakeries@gmail.com</p>
+    </div>
+    <div>
+      <h2>Cakes</h2>
+      <p class="small">Madeira, red velvet, carrot, toffee, chocolate fudge, cheesecakes, cupcakes, gluten-free</p>
+    </div>
+    <div>
+      <h2>On this page</h2>
+      <p class="small"><a href="#cakes">Cakes</a><br><a href="#story">The bakery</a><br><a href="#visit">Order</a><br><a href="#preview">About this preview</a></p>
+    </div>
+  </div>
+  <div class="wrap" style="margin-block-start: var(--space-l)">
+    <hr class="rule">
+    <p class="tiny" style="margin-block-start: var(--space-s)">Concept preview prepared for AJs Bakery · not the bakery's live site · built on the Ansy Design Kit.</p>
+  </div>
+</footer>
+
+<script src="../_kit/js/motion.js" defer></script>
 </body>
 </html>
